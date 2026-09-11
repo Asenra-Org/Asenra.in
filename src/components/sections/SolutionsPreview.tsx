@@ -68,31 +68,43 @@ export function SolutionsPreview() {
               key={capability.title}
               className={index === 0 ? "flex lg:col-span-2" : "flex"}
             >
-              <Panel className="w-full justify-between">
-                <div>
-                  <div className="flex items-center justify-between gap-4">
-                    <PanelIcon icon={capability.icon} />
-                    <PanelLabel>{capability.tag}</PanelLabel>
+              <Panel className="relative w-full overflow-hidden">
+                <div className="relative z-10 flex h-full flex-col justify-between">
+                  <div>
+                    <div className="flex items-center justify-between gap-4">
+                      <PanelIcon icon={capability.icon} />
+                      <PanelLabel>{capability.tag}</PanelLabel>
+                    </div>
+
+                    <h3 className="mt-8 text-xl font-medium tracking-tight text-white sm:text-2xl">
+                      {capability.title}
+                    </h3>
+                    <p className="mt-4 max-w-lg text-sm leading-relaxed text-white/45 text-pretty">
+                      {capability.description}
+                    </p>
                   </div>
 
-                  <h3 className="mt-8 text-xl font-medium tracking-tight text-white sm:text-2xl">
-                    {capability.title}
-                  </h3>
-                  <p className="mt-4 max-w-lg text-sm leading-relaxed text-white/45 text-pretty">
-                    {capability.description}
-                  </p>
+                  <CtaButton
+                    href="/solutions"
+                    variant="quiet"
+                    size="sm"
+                    className="mt-8 self-start"
+                    aria-label={`Learn more about ${capability.title}`}
+                  >
+                    Learn more
+                    <ArrowRight className="size-3.5" />
+                  </CtaButton>
                 </div>
-
-                <CtaButton
-                  href="/solutions"
-                  variant="quiet"
-                  size="sm"
-                  className="mt-8 self-start"
-                  aria-label={`Learn more about ${capability.title}`}
-                >
-                  Learn more
-                  <ArrowRight className="size-3.5" />
-                </CtaButton>
+                
+                {index === 0 && (
+                  <div className="absolute -right-20 -bottom-20 z-0 h-[120%] w-[60%] opacity-40 transition-transform duration-700 ease-out hover:scale-105 sm:-right-10 sm:-bottom-10 lg:w-[50%]">
+                    <img
+                      src="/ai_dashboard_ui.jpg"
+                      alt="Enterprise AI Dashboard"
+                      className="h-full w-full rounded-tl-xl object-cover [mask-image:linear-gradient(to_right,transparent,black_30%,black_70%,transparent)]"
+                    />
+                  </div>
+                )}
               </Panel>
             </RevealItem>
           ))}

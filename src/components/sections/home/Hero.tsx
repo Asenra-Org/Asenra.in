@@ -36,6 +36,16 @@ const HERO = {
 export function Hero() {
   return (
     <section className="relative isolate flex min-h-[88svh] items-center overflow-hidden border-b border-white/5 bg-black">
+      <div className="absolute inset-0 z-0">
+        <img
+          src="/hero_bg_abstract.jpg"
+          alt=""
+          className="h-full w-full object-cover opacity-40 mix-blend-screen"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-transparent to-black/80" />
+      </div>
+
       <HeroBackdrop />
       <HeroCanvas />
       <GridBackdrop />
