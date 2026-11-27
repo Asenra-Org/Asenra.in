@@ -1,0 +1,7 @@
+/* Scopes out ASENRA global marketing chrome on standalone /demo/* previews
+   without modifying any existing ASENRA layout or navigation files. */
+body:has([data-demo-shell]) > header,
+body:has([data-demo-shell]) > footer,
+body:has([data-demo-shell]) > [role="dialog"][aria-label="Cookie consent"] {
+  display: none !important;
+}
