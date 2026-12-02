@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import {
   ArrowUpRight,
+  Clock,
   Dumbbell,
   Flame,
   HeartPulse,
@@ -15,102 +16,103 @@ import {
 import { DemoInquiryForm } from "@/components/demo/DemoInquiryForm";
 
 export const metadata: Metadata = {
-  title: "US Fitness Factory | Strength, CrossFit & Indoor Track Gym in Warje, Pune",
+  title:
+    "Monty's Fitness Studio | Strength, Cross-Functional Training & Group Classes in Ahmedabad",
   description:
-    "US Fitness Factory near Jijai Garden on Tapodham Road, Warje, Pune offers strength training, CrossFit conditioning, an indoor track, yoga classes, and personal coaching.",
+    "Monty's Fitness Studio in Prahlad Nagar and Satellite, Ahmedabad offers unisex strength training, cross-functional conditioning, personal coaching, Zumba, aerobics, and yoga.",
 };
 
 const PROGRAMS = [
   {
     code: "01",
-    title: "Strength & Hypertrophy Training",
+    title: "Strength & Resistance Training",
     description:
-      "Heavy-duty free weights, squat racks, cable machines, and progressive overload setups built for serious muscle and strength gains.",
+      "Full free-weight bays, compound lifting stations, and progressive resistance machines tailored for muscle building, body recomposition, and athletic strength.",
   },
   {
     code: "02",
-    title: "CrossFit Conditioning Zone",
+    title: "Cross-Functional Conditioning",
     description:
-      "Dedicated functional training area with rigs, kettlebells, battle ropes, and high-output athletic conditioning circuits.",
+      "High-output functional training circuits engineered to boost endurance, core stability, agility, and calorie burn under structured supervision.",
   },
   {
     code: "03",
-    title: "Indoor Sprint & Warm-Up Track",
+    title: "One-on-One Personal Training",
     description:
-      "Purpose-built indoor track supporting sled pushes, agility drills, warm-up sprints, and year-round cardio conditioning.",
+      "Dedicated coaching focused on lifting biomechanics, customized weekly progression, injury prevention, and measurable transformation milestones.",
   },
   {
     code: "04",
-    title: "Certified Personal Training",
+    title: "Zumba & Group Cardio",
     description:
-      "One-on-one coaching from certified trainers focused on lifting technique, injury-free progression, and consistent accountability.",
+      "High-energy group Zumba sessions led by experienced instructors to keep cardiovascular conditioning engaging, social, and consistent.",
   },
   {
     code: "05",
-    title: "Yoga & Mobility Sessions",
+    title: "Aerobics & Mobility Sessions",
     description:
-      "Guided yoga classes designed to complement heavy resistance sessions with improved posture, joint mobility, and recovery.",
+      "Rhythmic aerobic conditioning and guided floor mobility classes built to improve stamina, flexibility, and daily energy levels.",
   },
   {
     code: "06",
-    title: "Goal-Oriented Diet Guidance",
+    title: "Yoga & Recovery Practices",
     description:
-      "Practical nutrition and meal-planning advice aligned with fat loss, lean muscle gain, or athletic stamina goals.",
+      "Balanced yoga batches that complement heavy resistance workouts with posture alignment, breath control, and joint recovery.",
   },
 ];
 
 const DIFFERENTIATORS = [
   {
     icon: Dumbbell,
-    title: "Spacious Hardcore & Unisex Floor",
+    title: "Two Prime West Ahmedabad Hubs",
     detail:
-      "Expansive Warje layout combining heavy strength stations, a CrossFit zone, and an indoor track without cramped walkways.",
+      "Convenient access across Corporate Road in Prahlad Nagar and Prernatirth Derasar Cross Road in Satellite for daily pre-work or evening sessions.",
   },
   {
     icon: Users,
-    title: "Certified Trainers & Active Ownership",
+    title: "Community Energy & Hands-On Coaching",
     detail:
-      "Members highlight attentive floor trainers and personal owner involvement in keeping form, discipline, and floor standards high.",
+      "Members highlight a welcoming unisex workout environment paired with attentive coaches who keep form and consistency front and center.",
   },
   {
     icon: Zap,
-    title: "Modern, Well-Maintained Equipment",
+    title: "Strength + Group Formats Under One Roof",
     detail:
-      "Clean, well-kept machines and full dumbbell runs suited for both first-time gym-goers and experienced lifters.",
+      "Combines serious free-weight and cross-functional training with vibrant Zumba, aerobics, and yoga classes without needing separate studio memberships.",
   },
   {
     icon: ShieldCheck,
-    title: "4.6-Star Warje Reputation",
+    title: "4.9-Star Rated Studio Reputation",
     detail:
-      "Trusted across 180+ Justdial reviews and 82+ Magicpin ratings for value-for-money memberships and supportive coaching.",
+      "Earned 4.9 out of 5 across 95+ verified local ratings on Justdial and GYMQOR for spacious floors, instructor quality, and tangible results.",
   },
 ];
 
 const MEMBER_REVIEWS = [
   {
-    category: "Facility Space & Equipment",
+    category: "Training & Coaching Quality",
     quote:
-      "Members praise the spacious training floor, variety of modern machines, dedicated CrossFit area, and indoor running track in Warje.",
-    source: "Magicpin Member Review Summary",
+      "Members consistently praise the experienced trainers, structured cross-functional workouts, and motivating personal guidance across sessions.",
+    source: "Justdial & GYMQOR Review Summary",
   },
   {
-    category: "Coaching & Owner Involvement",
+    category: "Zumba & Group Vibe",
     quote:
-      "Reviews consistently recognize the certified trainers and active personal involvement from gym management to guide member progress.",
-    source: "Justdial Pune Fitness Reviews",
+      "Reviewers highlight the energetic community atmosphere, spacious training floor, and engaging Zumba and aerobics classes.",
+    source: "Ahmedabad Member Feedback",
   },
   {
-    category: "180+ Local Member Reviews",
+    category: "4.9 Stars · 95+ Local Reviews",
     quote:
-      "Maintains a 4.6 to 4.7 rating across 180+ Justdial reviews and 82+ Magicpin ratings for clean upkeep and strong membership value.",
+      "Maintains a 4.9 out of 5 rating across 95+ verified reviews in Prahlad Nagar and Satellite for consistent cleanliness and member support.",
     source: "Verified Directory Benchmark",
   },
 ];
 
 const MAPS_URL =
-  "https://www.google.com/maps/search/?api=1&query=US+Fitness+Factory+Jijai+Garden+Tapodham+Road+Warje+Pune";
+  "https://www.google.com/maps/search/?api=1&query=Monty%27s+Fitness+Studio+Ashirwad+Paras+Corporate+Road+Prahlad+Nagar+Ahmedabad";
 
-export default function UsFitnessFactoryPage() {
+export default function MontysFitnessStudioPage() {
   return (
     <div
       className="min-h-screen bg-[#090A0C] text-zinc-100 antialiased selection:bg-[#FF5A1F] selection:text-white"
@@ -124,13 +126,13 @@ export default function UsFitnessFactoryPage() {
               className="text-xl font-bold uppercase tracking-wider text-white"
               style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
             >
-              US Fitness Factory
+              Monty&apos;s Fitness Studio
             </span>
             <span
               className="text-[10px] uppercase tracking-[0.22em] text-zinc-400"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Tapodham Road · Warje · Pune
+              Prahlad Nagar &amp; Satellite · Ahmedabad
             </span>
           </a>
 
@@ -142,7 +144,7 @@ export default function UsFitnessFactoryPage() {
               Programs
             </a>
             <a href="#why-us" className="hover:text-white transition-colors">
-              Facility
+              Why Us
             </a>
             <a href="#reviews" className="hover:text-white transition-colors">
               Reviews
@@ -153,11 +155,11 @@ export default function UsFitnessFactoryPage() {
           </nav>
 
           <a
-            href="tel:+918669585007"
+            href="tel:+919099912191"
             className="inline-flex items-center gap-2 rounded-xl bg-[#FF5A1F] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-[#FF7340] transition-colors"
           >
             <Phone className="h-3.5 w-3.5" />
-            <span>+91 86695 85007</span>
+            <span>+91 90999 12191</span>
           </a>
         </div>
       </header>
@@ -169,21 +171,21 @@ export default function UsFitnessFactoryPage() {
           <div className="lg:col-span-7 flex flex-col justify-center">
             <div className="mb-6 inline-flex w-fit items-center gap-2.5 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-medium text-zinc-300">
               <Star className="h-3.5 w-3.5 fill-[#FF5A1F] text-[#FF5A1F]" />
-              <span>4.6 / 5 Rating · 180+ Reviews · Warje, Pune</span>
+              <span>4.9 / 5 Rating · 95+ Reviews · Prahlad Nagar &amp; Satellite</span>
             </div>
 
             <h1
               className="text-4xl font-bold uppercase leading-[1.02] tracking-tight text-white sm:text-6xl"
               style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
             >
-              Serious Training Floor In{" "}
-              <span className="text-[#FF5A1F]">Warje &amp; Manik Baug.</span>
+              High-Energy Fitness In{" "}
+              <span className="text-[#FF5A1F]">Prahlad Nagar &amp; Satellite.</span>
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">
-              Located near Jijai Garden and Bombay Cambridge School on Tapodham Road, US
-              Fitness Factory delivers a spacious strength floor, CrossFit zone, indoor
-              track, yoga sessions, and certified personal coaching.
+              Monty&apos;s Fitness Studio brings together unisex strength training,
+              cross-functional conditioning, personal coaching, Zumba, aerobics, and yoga
+              across two accessible West Ahmedabad locations.
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-4">
@@ -191,15 +193,15 @@ export default function UsFitnessFactoryPage() {
                 href="#contact"
                 className="inline-flex items-center gap-2 rounded-xl bg-[#FF5A1F] px-7 py-3.5 text-sm font-bold uppercase tracking-wider text-white hover:bg-[#FF7340] transition-colors"
               >
-                <span>Book a Gym Tour</span>
+                <span>Book a Trial Session</span>
                 <ArrowUpRight className="h-4 w-4" />
               </a>
               <a
-                href="tel:+918669585007"
+                href="tel:+918153002888"
                 className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white hover:bg-white/10 transition-colors"
               >
                 <Phone className="h-4 w-4 text-[#FF5A1F]" />
-                <span>Call +91 86695 85007</span>
+                <span>Satellite: +91 81530 02888</span>
               </a>
             </div>
 
@@ -209,7 +211,7 @@ export default function UsFitnessFactoryPage() {
                   className="text-2xl font-bold text-white sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
                 >
-                  4.6 / 5
+                  4.9 / 5
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-zinc-400">
                   Member Rating
@@ -220,10 +222,10 @@ export default function UsFitnessFactoryPage() {
                   className="text-2xl font-bold text-white sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
                 >
-                  180+
+                  95+
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-zinc-400">
-                  Justdial Reviews
+                  Verified Reviews
                 </p>
               </div>
               <div>
@@ -231,10 +233,10 @@ export default function UsFitnessFactoryPage() {
                   className="text-2xl font-bold text-white sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
                 >
-                  CrossFit
+                  2 Hubs
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-zinc-400">
-                  + Indoor Track
+                  West Ahmedabad
                 </p>
               </div>
             </div>
@@ -248,13 +250,13 @@ export default function UsFitnessFactoryPage() {
                     className="text-xs uppercase tracking-[0.2em] text-[#FF5A1F]"
                     style={{ fontFamily: "var(--font-demo-mono), monospace" }}
                   >
-                    Training Zones
+                    Studio Breakdown
                   </p>
                   <h2
                     className="mt-1 text-xl font-bold text-white"
                     style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
                   >
-                    Facility Breakdown
+                    Training Formats
                   </h2>
                 </div>
                 <Flame className="h-6 w-6 text-[#FF5A1F]" />
@@ -264,23 +266,23 @@ export default function UsFitnessFactoryPage() {
                 {[
                   {
                     icon: Dumbbell,
-                    label: "Strength & Free Weights",
-                    meta: "Modern machines + heavy racks",
+                    label: "Unisex Strength Floor",
+                    meta: "Free weights, racks & resistance stations",
                   },
                   {
                     icon: Zap,
-                    label: "CrossFit & Functional Area",
-                    meta: "Athletic circuits + sled drills",
+                    label: "Cross-Functional Training",
+                    meta: "Conditioning circuits & athletic drills",
                   },
                   {
                     icon: HeartPulse,
-                    label: "Indoor Track & Yoga",
-                    meta: "Sprint conditioning + mobility",
+                    label: "Zumba, Aerobics & Yoga",
+                    meta: "Instructor-led group fitness batches",
                   },
                   {
                     icon: Target,
-                    label: "Certified Personal Trainers",
-                    meta: "Form coaching + diet guidance",
+                    label: "Personal Coaching",
+                    meta: "Goal-aligned 1-on-1 training plans",
                   },
                 ].map((item) => {
                   const Icon = item.icon;
@@ -302,7 +304,7 @@ export default function UsFitnessFactoryPage() {
                         className="text-[11px] uppercase tracking-wider text-zinc-500"
                         style={{ fontFamily: "var(--font-demo-mono), monospace" }}
                       >
-                        Warje
+                        Studio
                       </span>
                     </div>
                   );
@@ -310,8 +312,8 @@ export default function UsFitnessFactoryPage() {
               </div>
 
               <div className="mt-6 rounded-2xl border border-[#FF5A1F]/25 bg-[#FF5A1F]/10 p-4 text-xs leading-relaxed text-zinc-200">
-                Jijai Garden, Tapodham Road, Near Bombay Cambridge School, Warje, Pune,
-                Maharashtra 411058
+                Prahlad Nagar: 403, Ashirwad Paras, Corporate Rd · Satellite: 12, Ratnadeep
+                Complex, Prernatirth Derasar Cross Rd
               </div>
             </div>
           </div>
@@ -326,26 +328,27 @@ export default function UsFitnessFactoryPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#FF5A1F]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              About The Gym
+              About The Studio
             </p>
             <h2
               className="mt-3 text-3xl font-bold uppercase tracking-tight text-white sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
             >
-              Spacious Equipment, Certified Coaches & Zero Shortcuts.
+              Built For Consistency, Community Energy &amp; Real Progression.
             </h2>
           </div>
 
           <div className="lg:col-span-7 space-y-5 text-base leading-relaxed text-zinc-300">
             <p>
-              Serving Warje, Tapodham, Anand Colony, and Manik Baug, US Fitness Factory is
-              built for members who want room to train properly across strength
-              machines, Olympic lifting stations, CrossFit rigs, and an indoor track.
+              Serving residents and working professionals across Corporate Road, Prahlad
+              Nagar, Jodhpur, and Satellite, Monty&apos;s Fitness Studio offers a spacious,
+              well-equipped training floor designed for every fitness starting point.
             </p>
             <p>
-              With certified floor trainers, yoga classes, unisex programs, and hands-on
-              guidance from gym leadership, both beginners and experienced athletes find
-              consistent structure and measurable progression under one roof.
+              Whether your goal is structured strength progression, fat loss through
+              cross-functional conditioning, or staying active with high-energy Zumba,
+              aerobics, and yoga batches, experienced instructors guide every session with
+              hands-on accountability.
             </p>
           </div>
         </div>
@@ -359,13 +362,13 @@ export default function UsFitnessFactoryPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#FF5A1F]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Training Programs
+              Programs &amp; Coaching
             </p>
             <h2
               className="mt-3 text-3xl font-bold uppercase tracking-tight text-white sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
             >
-              Strength, Conditioning, Mobility & Personal Coaching.
+              Strength, Functional Training &amp; Group Fitness.
             </h2>
           </div>
 
@@ -373,7 +376,7 @@ export default function UsFitnessFactoryPage() {
             {PROGRAMS.map((program) => (
               <div
                 key={program.code}
-                className="rounded-2xl border border-white/10 bg-[#121419] p-7 transition-colors hover:border-[#FF5A1F]/45"
+                className="rounded-2xl border border-white/10 bg-[#121419] p-7 transition-colors hover:border-[#FF5A1F]"
               >
                 <span
                   className="text-xs font-semibold text-[#FF5A1F]"
@@ -404,13 +407,13 @@ export default function UsFitnessFactoryPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#FF5A1F]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Why Members Train Here
+              Why Monty&apos;s Fitness Studio
             </p>
             <h2
               className="mt-3 text-3xl font-bold uppercase tracking-tight text-white sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
             >
-              Built For Results Without Overcrowded Compromises.
+              Serious Workouts Backed By A Supportive Studio Culture.
             </h2>
           </div>
 
@@ -432,7 +435,9 @@ export default function UsFitnessFactoryPage() {
                     >
                       {item.title}
                     </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-zinc-400">{item.detail}</p>
+                    <p className="mt-2 text-sm leading-relaxed text-zinc-400">
+                      {item.detail}
+                    </p>
                   </div>
                 </div>
               );
@@ -450,18 +455,18 @@ export default function UsFitnessFactoryPage() {
                 className="text-xs font-semibold uppercase tracking-[0.22em] text-[#FF5A1F]"
                 style={{ fontFamily: "var(--font-demo-mono), monospace" }}
               >
-                Member Feedback
+                Member Reviews
               </p>
               <h2
                 className="mt-3 text-3xl font-bold uppercase tracking-tight text-white sm:text-4xl"
                 style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
               >
-                4.6 Stars Across 180+ Warje Member Reviews.
+                4.9 Stars Across 95+ Ahmedabad Member Ratings.
               </h2>
             </div>
             <div className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-[#121419] px-4 py-2.5 text-sm font-semibold text-white">
               <Star className="h-4 w-4 fill-[#FF5A1F] text-[#FF5A1F]" />
-              <span>Verified Justdial & Magicpin Listings</span>
+              <span>Verified Justdial &amp; GYMQOR Rating</span>
             </div>
           </div>
 
@@ -499,44 +504,57 @@ export default function UsFitnessFactoryPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#FF5A1F]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Visit Or Call
+              Start Training
             </p>
             <h2
               className="text-3xl font-bold uppercase tracking-tight text-white sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
             >
-              Tour US Fitness Factory In Warje.
+              Visit Monty&apos;s Fitness Studio In Prahlad Nagar Or Satellite.
             </h2>
             <p className="text-sm leading-relaxed text-zinc-400">
-              Call the front desk or submit an inquiry to check membership plans,
-              personal training availability, and CrossFit / yoga batch schedules.
+              Call either branch directly or submit an inquiry below to schedule a studio
+              walkthrough, check Zumba and yoga batch timings, or explore membership plans.
             </p>
 
             <div className="space-y-4 pt-2">
               <div className="flex items-start gap-3.5 rounded-2xl border border-white/10 bg-[#121419] p-4">
                 <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#FF5A1F]" />
-                <div className="text-sm text-zinc-300">
-                  <p className="font-semibold text-white">Gym Address</p>
+                <div className="text-sm">
+                  <p className="font-semibold text-white">Studio Addresses</p>
                   <p className="mt-1 leading-relaxed text-zinc-400">
-                    Jijai Garden, Tapodham Road, Near Bombay Cambridge School &amp; Awale
-                    Petrol Pump, Warje, Pune, Maharashtra 411058
+                    Prahlad Nagar: 403, Ashirwad Paras, Behind Sales India, Corporate
+                    Road, Ahmedabad, Gujarat 380015
                   </p>
+                  <p className="mt-1.5 leading-relaxed text-zinc-400">
+                    Satellite: 12, Ratnadeep Complex, Above Planet Health, Prernatirth
+                    Derasar Cross Road, Jodhpur, Ahmedabad 380015
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3.5 rounded-2xl border border-white/10 bg-[#121419] p-4">
+                <Clock className="mt-0.5 h-5 w-5 shrink-0 text-[#FF5A1F]" />
+                <div className="text-sm">
+                  <p className="font-semibold text-white">Direct Contact Lines</p>
+                  <p className="mt-1 text-zinc-400">Prahlad Nagar: +91 90999 12191</p>
+                  <p className="text-zinc-400">Satellite: +91 81530 02888</p>
                 </div>
               </div>
 
               <div className="flex flex-wrap gap-3 pt-2">
                 <a
-                  href="tel:+918669585007"
-                  className="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-xs font-bold uppercase tracking-wider text-[#090A0C] hover:bg-zinc-200 transition-colors"
+                  href="tel:+919099912191"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#FF5A1F] px-5 py-3 text-xs font-bold uppercase tracking-wider text-white hover:bg-[#FF7340] transition-colors"
                 >
                   <Phone className="h-4 w-4" />
-                  <span>+91 86695 85007</span>
+                  <span>+91 90999 12191</span>
                 </a>
                 <a
                   href={MAPS_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-white/20 px-5 py-3 text-xs font-bold uppercase tracking-wider text-white hover:bg-white/10 transition-colors"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white hover:bg-white/10 transition-colors"
                 >
                   <span>Open in Maps</span>
                   <ArrowUpRight className="h-4 w-4" />
@@ -547,13 +565,14 @@ export default function UsFitnessFactoryPage() {
 
           <div className="lg:col-span-7">
             <DemoInquiryForm
-              businessName="US Fitness Factory"
-              phone="+91 86695 85007"
-              submitLabel="Request Membership & Trial Details"
+              businessName="Monty's Fitness Studio"
+              phone="+91 90999 12191"
+              submitLabel="Request Trial & Membership Details"
               serviceOptions={[
-                "General Gym & Strength Membership",
-                "Certified Personal Training",
-                "CrossFit & Indoor Track Conditioning",
+                "Strength & Gym Membership",
+                "Cross-Functional Training",
+                "Personal Training Coaching",
+                "Zumba & Aerobics Batches",
                 "Yoga & Mobility Classes",
               ]}
               theme="carbon"
@@ -563,7 +582,7 @@ export default function UsFitnessFactoryPage() {
       </section>
 
       <footer className="border-t border-white/10 py-8 text-center text-xs text-zinc-500">
-        <p>US Fitness Factory · Jijai Garden, Tapodham Road, Warje, Pune 411058</p>
+        <p>Monty&apos;s Fitness Studio · Prahlad Nagar &amp; Satellite, Ahmedabad 380015</p>
       </footer>
     </div>
   );

@@ -3,7 +3,6 @@ import {
   ArrowUpRight,
   Award,
   BookOpenCheck,
-  Calculator,
   CheckCircle2,
   ClipboardCheck,
   Clock,
@@ -17,102 +16,102 @@ import { DemoInquiryForm } from "@/components/demo/DemoInquiryForm";
 
 export const metadata: Metadata = {
   title:
-    "Om Coaching Classes | School Tuitions & Board Exam Preparation in Scheme No. 51, Indore",
+    "Omnium Coaching & Training | K-12 Academics & Competitive Exam Prep on Kolar Road, Bhopal",
   description:
-    "Om Coaching Classes at Avantika Nagar, Scheme No. 51, Indore offers structured school tuitions, board exam coaching, regular assessments, and personal mentorship.",
+    "Omnium Coaching & Training at Sarvadharm Sector B, Kolar Road, Bhopal offers Classes 5 to 12 CBSE/State Board coaching, IIT-JEE, NEET, CLAT, SSC, and Spoken English in small batches.",
 };
 
 const PROGRAMS = [
   {
     code: "01",
-    title: "Middle & High School Foundation",
+    title: "Classes 5 to 12 School Coaching",
     description:
-      "Strong conceptual groundwork in core subjects for school students building daily study discipline and exam confidence.",
+      "Structured CBSE and MP State Board tuition covering core Mathematics, Science, Science & Commerce streams with thorough syllabus mastery.",
   },
   {
     code: "02",
-    title: "Class 10 & 12 Board Preparation",
+    title: "IIT-JEE & NEET Foundation",
     description:
-      "Focused syllabus completion, structured answer-writing practice, and previous-year board paper drills for CBSE and MP Board students.",
+      "Concept-first engineering and medical entrance preparation emphasizing problem-solving speed, analytical depth, and regular mock testing.",
   },
   {
     code: "03",
-    title: "Mathematics & Science Coaching",
+    title: "CLAT, CET & Entrance Exams",
     description:
-      "Step-by-step problem solving in algebra, geometry, physics, chemistry, and biology with clear visual explanations.",
+      "Focused aptitude, legal reasoning, and quantitative guidance designed for students targeting national and state-level entrance tests.",
   },
   {
     code: "04",
-    title: "Weekly Tests & Performance Audits",
+    title: "SSC, Railways & CTET Preparation",
     description:
-      "Regular topic-wise assessments and score reviews so students spot weak chapters well ahead of school term exams.",
+      "Targeted government and teaching eligibility coaching built around quantitative shortcuts, reasoning drills, and timed test series.",
   },
   {
     code: "05",
-    title: "Dedicated Doubt-Clearing Sessions",
+    title: "Spoken English & Communication",
     description:
-      "Approachable faculty support ensuring every student resolves conceptual gaps without hesitation.",
+      "Practical grammar, vocabulary, and fluency training helping school students and job aspirants communicate with confidence.",
   },
   {
     code: "06",
-    title: "Small-Batch Academic Mentorship",
+    title: "Small-Batch Mentorship & Testing",
     description:
-      "Focused classroom batch sizes with consistent attendance tracking and direct parent progress updates.",
+      "Controlled classroom batch sizes paired with periodic assessments, dedicated doubt-clearing sessions, and parent progress updates.",
   },
 ];
 
 const DIFFERENTIATORS = [
   {
-    icon: Award,
-    title: "4.9-Star Student & Parent Trust",
+    icon: BookOpenCheck,
+    title: "Individual Attention In Small Batches",
     detail:
-      "Rated 4.9 out of 5 across 439 Justdial reviews and 94 Magicpin ratings for reliable academic guidance in Scheme No. 51.",
+      "Deliberately capped batch sizes on Kolar Road ensure teachers know every student's strengths, pace, and weak topics personally.",
   },
   {
-    icon: BookOpenCheck,
-    title: "Concept-First Teaching Method",
+    icon: GraduationCap,
+    title: "Experienced & Supportive Faculty",
     detail:
-      "Lessons focus on understanding fundamentals clearly rather than rote memorization, helping students handle tricky exam questions.",
+      "Students and parents highlight patient, accessible educators who explain complex concepts clearly across both school boards and entrance exams.",
   },
   {
     icon: ClipboardCheck,
-    title: "Disciplined Testing Cadence",
+    title: "School Boards + Competitive Readiness",
     detail:
-      "Scheduled unit tests, revision cycles, and answer-sheet feedback keep students exam-ready throughout the academic year.",
+      "Balanced study schedules align Class 5–12 board performance with early preparation for JEE, NEET, CLAT, and competitive tests.",
   },
   {
-    icon: Target,
-    title: "Accessible Neighbourhood Location",
+    icon: Award,
+    title: "4.9-Star Reputation Across 300+ Reviews",
     detail:
-      "Conveniently situated at 1282, Avantika Nagar in Scheme No. 51 with daily operating availability Monday through Sunday.",
+      "Maintains a 4.9 out of 5 rating across 300+ Justdial ratings and strong Magicpin reviews from families across Kolar Road, Bhopal.",
   },
 ];
 
 const STUDENT_REVIEWS = [
   {
-    category: "Faculty Support & Clarity",
+    category: "Faculty & Individual Care",
     quote:
-      "Students and parents in Scheme No. 51 consistently rate Om Coaching Classes highly for patient teaching and clear subject explanations.",
-    source: "Justdial Student Review Summary",
+      "Parents and students consistently commend the supportive faculty, disciplined classroom atmosphere, and personal attention inside small batches.",
+    source: "Justdial Bhopal Review Summary",
   },
   {
-    category: "Board & School Results",
+    category: "Conceptual Clarity",
     quote:
-      "Reviewers appreciate the structured classroom discipline, regular test series, and consistent personal attention across batches.",
-    source: "Indore Parent Feedback",
+      "Reviews highlight steady academic improvement across Mathematics, Science, and competitive exam fundamentals through structured practice.",
+    source: "Kolar Road Student Feedback",
   },
   {
-    category: "439+ Positive Local Reviews",
+    category: "4.9 Stars · 300+ Local Ratings",
     quote:
-      "Maintains a 4.9 out of 5 score across 439 Justdial reviews and 94 Magicpin ratings in Avantika Nagar, Indore.",
+      "Rated 4.9 out of 5 across 300+ customer ratings on Justdial as one of Kolar Road's most reliable coaching centers.",
     source: "Verified Directory Benchmark",
   },
 ];
 
 const MAPS_URL =
-  "https://www.google.com/maps/search/?api=1&query=Om+Coaching+Classes+1282+Avantika+Nagar+Scheme+No+51+Indore";
+  "https://www.google.com/maps/search/?api=1&query=Omnium+Coaching+Sarvadharm+Sector+B+Kolar+Road+Bhopal";
 
-export default function OmCoachingClassesPage() {
+export default function OmniumCoachingPage() {
   return (
     <div
       className="min-h-screen bg-[#FFFDF8] text-[#1E293B] antialiased selection:bg-[#D97706] selection:text-white"
@@ -126,13 +125,13 @@ export default function OmCoachingClassesPage() {
               className="text-2xl font-semibold tracking-tight text-[#1E293B]"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Om Coaching Classes
+              Omnium Coaching
             </span>
             <span
               className="text-[10px] uppercase tracking-[0.22em] text-[#B45309]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Scheme No. 51 · Avantika Nagar · Indore
+              Sarvadharm Sector B · Kolar Road · Bhopal
             </span>
           </a>
 
@@ -144,7 +143,7 @@ export default function OmCoachingClassesPage() {
               Courses
             </a>
             <a href="#why-us" className="hover:text-[#1E293B] transition-colors">
-              Why Us
+              Approach
             </a>
             <a href="#reviews" className="hover:text-[#1E293B] transition-colors">
               Reviews
@@ -155,37 +154,37 @@ export default function OmCoachingClassesPage() {
           </nav>
 
           <a
-            href="tel:+917000920972"
+            href="tel:+919406543764"
             className="inline-flex items-center gap-2 rounded-xl bg-[#1E293B] px-4 py-2.5 text-xs font-semibold text-white hover:bg-[#D97706] transition-colors"
           >
             <Phone className="h-3.5 w-3.5" />
-            <span>+91 70009 20972</span>
+            <span>+91 94065 43764</span>
           </a>
         </div>
       </header>
 
       {/* Hero Section */}
       <section id="top" className="relative overflow-hidden border-b border-[#E7DEC8]">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(217,119,6,0.12),_transparent_52%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(217,119,6,0.12),_transparent_55%)]" />
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-6 py-20 md:px-10 lg:grid-cols-12 lg:py-28">
           <div className="lg:col-span-7 flex flex-col justify-center">
             <div className="mb-6 inline-flex w-fit items-center gap-2.5 rounded-full border border-[#E2D6BC] bg-white px-4 py-1.5 text-xs font-medium text-[#475569]">
               <Star className="h-3.5 w-3.5 fill-[#D97706] text-[#D97706]" />
-              <span>4.9 / 5 Rating · 439+ Justdial Reviews · Indore</span>
+              <span>4.9 / 5 Rating · 300+ Reviews · Kolar Road, Bhopal</span>
             </div>
 
             <h1
-              className="text-4xl font-semibold leading-[1.06] tracking-tight text-[#1E293B] sm:text-6xl"
+              className="text-4xl font-semibold leading-[1.08] tracking-tight text-[#1E293B] sm:text-6xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Structured Academic Coaching Built For{" "}
-              <span className="italic text-[#B45309]">Confident Results.</span>
+              Small-Batch Mentorship For{" "}
+              <span className="italic text-[#B45309]">Boards &amp; Entrances.</span>
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#475569] sm:text-lg">
-              Serving students in Avantika Nagar and Scheme No. 51, Indore, Om Coaching
-              Classes combines clear conceptual instruction, regular practice tests, and
-              personal academic mentorship across school and board classes.
+              Located in Sarvadharm Sector B in front of Ramayan Garden on Kolar Road,
+              Omnium Coaching &amp; Training guides Classes 5–12, IIT-JEE, NEET, CLAT,
+              SSC, and Spoken English learners with dedicated faculty support.
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-4">
@@ -193,15 +192,15 @@ export default function OmCoachingClassesPage() {
                 href="#contact"
                 className="inline-flex items-center gap-2 rounded-xl bg-[#1E293B] px-7 py-3.5 text-sm font-semibold text-white hover:bg-[#D97706] transition-colors"
               >
-                <span>Enquire About New Batches</span>
+                <span>Enquire About Batches</span>
                 <ArrowUpRight className="h-4 w-4" />
               </a>
               <a
-                href="tel:+917000920972"
-                className="inline-flex items-center gap-2 rounded-xl border border-[#E2D6BC] bg-white px-6 py-3.5 text-sm font-semibold text-[#1E293B] hover:bg-[#FEF3C7]/40 transition-colors"
+                href="tel:+919406543764"
+                className="inline-flex items-center gap-2 rounded-xl border border-[#DFD2B7] bg-white px-6 py-3.5 text-sm font-semibold text-[#1E293B] hover:bg-[#FFF7E6] transition-colors"
               >
                 <Phone className="h-4 w-4 text-[#D97706]" />
-                <span>Call +91 70009 20972</span>
+                <span>Call +91 94065 43764</span>
               </a>
             </div>
 
@@ -222,7 +221,7 @@ export default function OmCoachingClassesPage() {
                   className="text-2xl font-semibold text-[#1E293B] sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-serif), serif" }}
                 >
-                  439+
+                  300+
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-[#64748B]">
                   Justdial Reviews
@@ -233,10 +232,10 @@ export default function OmCoachingClassesPage() {
                   className="text-2xl font-semibold text-[#1E293B] sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-serif), serif" }}
                 >
-                  7 Days
+                  Std 5–12
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-[#64748B]">
-                  Open Daily
+                  + JEE / NEET / SSC
                 </p>
               </div>
             </div>
@@ -244,67 +243,59 @@ export default function OmCoachingClassesPage() {
 
           <div className="lg:col-span-5 flex items-center">
             <div className="w-full rounded-3xl border border-[#E7DEC8] bg-white p-8 shadow-sm">
-              <div className="flex items-center justify-between border-b border-[#F1EBD9] pb-5">
+              <div className="flex items-center justify-between border-b border-[#EFE7D6] pb-5">
                 <div>
                   <p
                     className="text-xs uppercase tracking-[0.2em] text-[#B45309]"
                     style={{ fontFamily: "var(--font-demo-mono), monospace" }}
                   >
-                    Academic Framework
+                    Academic Tracks
                   </p>
                   <h2
                     className="mt-1 text-xl font-semibold text-[#1E293B]"
                     style={{ fontFamily: "var(--font-demo-serif), serif" }}
                   >
-                    Classroom Pillars
+                    Structured Programs
                   </h2>
                 </div>
-                <GraduationCap className="h-6 w-6 text-[#D97706]" />
+                <Target className="h-6 w-6 text-[#D97706]" />
               </div>
 
               <div className="mt-6 space-y-4">
                 {[
                   {
-                    icon: Calculator,
-                    title: "School & Board Syllabus Mastery",
-                    meta: "Structured chapter-by-chapter pacing",
+                    title: "Classes 5–12 (CBSE & MP Board)",
+                    meta: "Science, Mathematics & Commerce streams with regular tests",
                   },
                   {
-                    icon: ClipboardCheck,
-                    title: "Periodic Tests & Revision Cycles",
-                    meta: "Score tracking & exam-pattern practice",
+                    title: "IIT-JEE, NEET & CLAT Prep",
+                    meta: "Concept clarity, problem sets & entrance exam strategy",
                   },
                   {
-                    icon: CheckCircle2,
-                    title: "Personal Doubt Resolution",
-                    meta: "Direct faculty guidance for every learner",
+                    title: "SSC, Railways & CTET Batches",
+                    meta: "Focused coaching for government & teaching exams",
                   },
                   {
-                    icon: Clock,
-                    title: "Flexible Batch Schedules",
-                    meta: "Morning & evening slots in Scheme No. 51",
+                    title: "Small Batches & Spoken English",
+                    meta: "Personal faculty attention & communication fluency",
                   },
-                ].map((item) => {
-                  const Icon = item.icon;
-                  return (
-                    <div
-                      key={item.title}
-                      className="flex items-center gap-3.5 rounded-2xl border border-[#F1EBD9] bg-[#FFFDF8] px-4 py-3.5"
-                    >
-                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#D97706]/12 text-[#B45309]">
-                        <Icon className="h-5 w-5" />
-                      </div>
-                      <div>
-                        <p className="text-sm font-semibold text-[#1E293B]">{item.title}</p>
-                        <p className="text-xs text-[#64748B]">{item.meta}</p>
-                      </div>
+                ].map((item) => (
+                  <div
+                    key={item.title}
+                    className="flex items-start gap-3.5 rounded-2xl border border-[#EFE7D6] bg-[#FFFDF8] px-4 py-3.5"
+                  >
+                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#D97706]" />
+                    <div>
+                      <p className="text-sm font-semibold text-[#1E293B]">{item.title}</p>
+                      <p className="mt-0.5 text-xs text-[#64748B]">{item.meta}</p>
                     </div>
-                  );
-                })}
+                  </div>
+                ))}
               </div>
 
-              <div className="mt-6 rounded-2xl border border-[#E7DEC8] bg-[#FEF7E8] p-4 text-xs leading-relaxed text-[#475569]">
-                1282, Avantika Nagar, Scheme No. 51, Indore, Madhya Pradesh 452006
+              <div className="mt-6 rounded-2xl border border-[#E7DEC8] bg-[#FFF7E6] p-4 text-xs leading-relaxed text-[#475569]">
+                Building No. 363 C-D, Sarvadharm Sector B, In front of Ramayan Garden,
+                Kolar Road, Bhopal 462042
               </div>
             </div>
           </div>
@@ -319,26 +310,27 @@ export default function OmCoachingClassesPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#B45309]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              About The Institute
+              About Omnium Coaching
             </p>
             <h2
               className="mt-3 text-3xl font-semibold tracking-tight text-[#1E293B] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Consistent Guidance For Indore Students & Families.
+              Personal Academic Guidance In The Heart Of Kolar Road.
             </h2>
           </div>
 
           <div className="lg:col-span-7 space-y-5 text-base leading-relaxed text-[#475569]">
             <p>
-              Located at 1282, Avantika Nagar in Scheme No. 51, Om Coaching Classes has
-              built a long-standing reputation among Indore parents and students for
-              attentive classroom teaching and steady academic outcomes.
+              Situated on Colony Road near Milestone Public School in Sarvadharm Sector B,
+              Omnium Coaching &amp; Training serves school learners and competitive exam
+              aspirants across Kolar Road and South Bhopal.
             </p>
             <p>
-              Rather than overcrowding lecture halls, batches stay structured around clear
-              concept delivery, consistent homework follow-ups, weekly tests, and
-              dedicated revision ahead of school and board examinations.
+              Rather than overcrowding classrooms, the institute prioritizes small,
+              disciplined batches, experienced subject faculty, and regular assessments so
+              every learner builds deep conceptual understanding across board exams and
+              national entrances.
             </p>
           </div>
         </div>
@@ -352,13 +344,13 @@ export default function OmCoachingClassesPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#B45309]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Academic Programs
+              Courses Offered
             </p>
             <h2
               className="mt-3 text-3xl font-semibold tracking-tight text-[#1E293B] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Focused Batches Across Grades, Subjects & Board Exams.
+              From School Foundations To Competitive Exam Success.
             </h2>
           </div>
 
@@ -397,13 +389,13 @@ export default function OmCoachingClassesPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#B45309]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Why Parents Trust Us
+              Why Omnium Coaching
             </p>
             <h2
               className="mt-3 text-3xl font-semibold tracking-tight text-[#1E293B] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Disciplined Study Habits Backed By Approachable Faculty.
+              Disciplined Study Habits, Supportive Teachers &amp; Measurable Progress.
             </h2>
           </div>
 
@@ -415,7 +407,7 @@ export default function OmCoachingClassesPage() {
                   key={item.title}
                   className="flex gap-5 rounded-2xl border border-[#E7DEC8] bg-[#FFFDF8] p-7"
                 >
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#D97706]/12 text-[#B45309]">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#D97706]/15 text-[#B45309]">
                     <Icon className="h-6 w-6" />
                   </div>
                   <div>
@@ -425,7 +417,9 @@ export default function OmCoachingClassesPage() {
                     >
                       {item.title}
                     </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-[#475569]">{item.detail}</p>
+                    <p className="mt-2 text-sm leading-relaxed text-[#475569]">
+                      {item.detail}
+                    </p>
                   </div>
                 </div>
               );
@@ -443,18 +437,18 @@ export default function OmCoachingClassesPage() {
                 className="text-xs font-semibold uppercase tracking-[0.22em] text-[#B45309]"
                 style={{ fontFamily: "var(--font-demo-mono), monospace" }}
               >
-                Student & Parent Reviews
+                Student &amp; Parent Reviews
               </p>
               <h2
                 className="mt-3 text-3xl font-semibold tracking-tight text-[#1E293B] sm:text-4xl"
                 style={{ fontFamily: "var(--font-demo-serif), serif" }}
               >
-                4.9 Stars Across 439+ Verified Indore Reviews.
+                4.9 Stars Across 300+ Bhopal Parent &amp; Student Ratings.
               </h2>
             </div>
-            <div className="inline-flex items-center gap-2 rounded-xl border border-[#E2D6BC] bg-white px-4 py-2.5 text-sm font-semibold text-[#1E293B]">
+            <div className="inline-flex items-center gap-2 rounded-xl border border-[#E7DEC8] bg-white px-4 py-2.5 text-sm font-semibold text-[#1E293B]">
               <Star className="h-4 w-4 fill-[#D97706] text-[#D97706]" />
-              <span>Verified Justdial & Magicpin Ratings</span>
+              <span>Verified Justdial &amp; Magicpin Rating</span>
             </div>
           </div>
 
@@ -475,7 +469,7 @@ export default function OmCoachingClassesPage() {
                     &ldquo;{review.quote}&rdquo;
                   </p>
                 </div>
-                <p className="mt-6 border-t border-[#F1EBD9] pt-4 text-xs font-medium text-[#64748B]">
+                <p className="mt-6 border-t border-[#EFE7D6] pt-4 text-xs font-medium text-[#64748B]">
                   {review.source}
                 </p>
               </div>
@@ -492,17 +486,17 @@ export default function OmCoachingClassesPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#B45309]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Admissions & Batch Timings
+              Admissions &amp; Counseling
             </p>
             <h2
               className="text-3xl font-semibold tracking-tight text-[#1E293B] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Visit Om Coaching Classes In Scheme No. 51.
+              Visit Omnium Coaching &amp; Training On Kolar Road.
             </h2>
             <p className="text-sm leading-relaxed text-[#475569]">
-              Call ahead or send an admission inquiry to confirm current batch timings,
-              subject combinations, and seat availability for the upcoming term.
+              Call the academic desk directly or submit an inquiry below to check batch
+              schedules, fee structures, or book a counseling session for your child.
             </p>
 
             <div className="space-y-4 pt-2">
@@ -511,7 +505,8 @@ export default function OmCoachingClassesPage() {
                 <div className="text-sm">
                   <p className="font-semibold text-[#1E293B]">Institute Address</p>
                   <p className="mt-1 leading-relaxed text-[#475569]">
-                    1282, Avantika Nagar, Scheme No. 51, Indore, Madhya Pradesh 452006
+                    Building No. 363 C-D, Sarvadharm Sector B, In front of Ramayan Garden,
+                    Colony Road, Kolar Road, Bhopal, Madhya Pradesh 462042
                   </p>
                 </div>
               </div>
@@ -519,26 +514,25 @@ export default function OmCoachingClassesPage() {
               <div className="flex items-start gap-3.5 rounded-2xl border border-[#E7DEC8] bg-[#FFFDF8] p-4">
                 <Clock className="mt-0.5 h-5 w-5 shrink-0 text-[#D97706]" />
                 <div className="text-sm">
-                  <p className="font-semibold text-[#1E293B]">Schedule</p>
-                  <p className="mt-1 text-[#475569]">
-                    Open Monday through Sunday (Call for grade-wise batch timings)
-                  </p>
+                  <p className="font-semibold text-[#1E293B]">Admissions Desk</p>
+                  <p className="mt-1 text-[#475569]">Phone: +91 94065 43764</p>
+                  <p className="text-[#475569]">Morning &amp; Evening Batches Available</p>
                 </div>
               </div>
 
               <div className="flex flex-wrap gap-3 pt-2">
                 <a
-                  href="tel:+917000920972"
+                  href="tel:+919406543764"
                   className="inline-flex items-center gap-2 rounded-xl bg-[#1E293B] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white hover:bg-[#D97706] transition-colors"
                 >
                   <Phone className="h-4 w-4" />
-                  <span>+91 70009 20972</span>
+                  <span>+91 94065 43764</span>
                 </a>
                 <a
                   href={MAPS_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-[#E2D6BC] bg-white px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#1E293B] hover:bg-[#FFFDF8] transition-colors"
+                  className="inline-flex items-center gap-2 rounded-xl border border-[#E7DEC8] bg-white px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#1E293B] hover:bg-[#FFF7E6] transition-colors"
                 >
                   <span>Open in Maps</span>
                   <ArrowUpRight className="h-4 w-4" />
@@ -549,14 +543,15 @@ export default function OmCoachingClassesPage() {
 
           <div className="lg:col-span-7">
             <DemoInquiryForm
-              businessName="Om Coaching Classes"
-              phone="+91 70009 20972"
-              submitLabel="Request Batch & Fee Details"
+              businessName="Omnium Coaching & Training"
+              phone="+91 94065 43764"
+              submitLabel="Request Batch & Admission Info"
               serviceOptions={[
-                "Class 10 Board Preparation",
-                "Class 12 Board Coaching",
-                "Middle School Tuitions (Classes 6–9)",
-                "Mathematics & Science Batch",
+                "Classes 5–12 School Tuition (CBSE / State Board)",
+                "IIT-JEE & NEET Preparation",
+                "CLAT / CET Entrance Coaching",
+                "SSC / Railways / CTET Batches",
+                "Spoken English & Communication",
               ]}
               theme="ivory"
             />
@@ -565,7 +560,7 @@ export default function OmCoachingClassesPage() {
       </section>
 
       <footer className="border-t border-[#E7DEC8] py-8 text-center text-xs text-[#64748B]">
-        <p>Om Coaching Classes · 1282, Avantika Nagar, Scheme No. 51, Indore 452006</p>
+        <p>Omnium Coaching &amp; Training · Sarvadharm Sector B, Kolar Road, Bhopal 462042</p>
       </footer>
     </div>
   );

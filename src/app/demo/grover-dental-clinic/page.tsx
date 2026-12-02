@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import {
   ArrowUpRight,
-  CalendarClock,
+  Award,
   CheckCircle2,
   Clock,
-  HeartHandshake,
   MapPin,
   Phone,
   ShieldCheck,
@@ -16,108 +15,108 @@ import { DemoInquiryForm } from "@/components/demo/DemoInquiryForm";
 
 export const metadata: Metadata = {
   title:
-    "Vedic Dental Clinic | Gentle Family & Multispeciality Dentistry in Peer Muchalla, Zirakpur",
+    "Grover Dental Clinic | Four Generations of Dental Care in Adarsh Nagar & Raja Park, Jaipur",
   description:
-    "Vedic Dental Clinic led by Dr. Ankita on Peer Muchalla Road (adjoining Sector 20, Panchkula) provides painless root canals, dental implants, preventive care, and restorative dentistry.",
+    "Established in 1948, Grover Dental Clinic in Adarsh Nagar and Raja Park, Jaipur offers dental implants, braces, clear aligners, single-visit RCT, and restorative dentistry.",
 };
 
 const TREATMENTS = [
   {
     code: "01",
-    title: "Painless Root Canal Treatment",
+    title: "Dental Implants & Prosthodontics",
     description:
-      "Precision endodontic care designed to relieve acute toothache, preserve natural tooth structure, and keep anxious patients completely comfortable.",
+      "Precision single-tooth and full-arch dental implants planned by MDS prosthodontic specialists for natural chewing function and long-term durability.",
   },
   {
     code: "02",
-    title: "Dental Implants & Restorations",
+    title: "Braces & Clear Aligners",
     description:
-      "Durable single-tooth and multi-tooth implant solutions that restore natural chewing function, jaw alignment, and long-term confidence.",
+      "Modern orthodontic alignment programs including clear aligner trays and ceramic or metal braces tailored for teens and working adults.",
   },
   {
     code: "03",
-    title: "Wisdom Tooth & Gentle Extractions",
+    title: "Single-Visit Root Canal Treatment",
     description:
-      "Carefully planned surgical and simple extractions backed by clear pre-procedure explanations and calm chairside guidance.",
+      "Pain-free endodontic therapy designed to preserve natural teeth comfortably with sterilized instruments and calm chairside care.",
   },
   {
     code: "04",
-    title: "Crowns, Bridges & Prosthetics",
+    title: "Wisdom Tooth & Surgical Extractions",
     description:
-      "Custom-matched ceramic and zirconia crowns and bridges crafted for accurate bite fit, strength, and seamless aesthetics.",
+      "Carefully managed impacted wisdom tooth removals and gentle extractions backed by clear post-operative guidance.",
   },
   {
     code: "05",
-    title: "Preventive Scaling & Family Check-Ups",
+    title: "Post & Core Crowns and Bridges",
     description:
-      "Routine oral examinations, ultrasonic scaling, cavity fillings, and preventive guidance for children, adults, and senior family members.",
+      "Custom-fitted ceramic and zirconia crowns, bridges, and restorative work engineered for accurate bite comfort and natural aesthetics.",
   },
   {
     code: "06",
-    title: "Cosmetic Smile Care",
+    title: "Preventive & Family Dentistry",
     description:
-      "Tooth-colored composite restorations, enamel polishing, and tailored aesthetic dentistry planned around conservative care.",
+      "Comprehensive oral check-ups, ultrasonic scaling, tooth-colored fillings, and long-term preventive guidance across generations.",
   },
 ];
 
 const DIFFERENTIATORS = [
   {
-    icon: HeartHandshake,
-    title: "Dr. Ankita's Gentle, Pain-Free Approach",
+    icon: Award,
+    title: "Serving Jaipur Since 1948",
     detail:
-      "Patients across the Tricity consistently commend Dr. Ankita for calm communication, patient listening, and anxiety-free dental procedures.",
-  },
-  {
-    icon: Stethoscope,
-    title: "Clear Step-by-Step Diagnosis",
-    detail:
-      "Every treatment option, timeline, and expected cost is explained openly before any procedure begins so families can decide with clarity.",
+      "Founded by Dr. M.L. Grover and carried forward across four generations including Dr. K.D. Grover, Dr. Vandana Grover, Dr. Mihir Grover, Dr. Harshpreet Grover, and Dr. Ishan Grover.",
   },
   {
     icon: ShieldCheck,
-    title: "Transparent & Reasonable Fee Structure",
+    title: "Modern Sterilization & Pain-Free Protocols",
     detail:
-      "Built on honest clinical recommendations and fair neighbourhood pricing without unnecessary procedures or hidden surprises.",
+      "Patients consistently recognize the spotless clinical environment, sterilized instrumentation, and gentle execution during root canals and extractions.",
   },
   {
-    icon: CalendarClock,
-    title: "Extended 7-Day Tricity Hours",
+    icon: Stethoscope,
+    title: "Two Central Jaipur Clinics",
     detail:
-      "Open Monday to Saturday from 8:00 AM to 9:00 PM, plus Sunday clinic hours from 10:00 AM to 8:00 PM by appointment.",
+      "Conveniently accessible at Bees Dukan in Adarsh Nagar (Acharya Kriplani Marg) and Raja Park (Corner of Deepak Marg) for families across East and Central Jaipur.",
+  },
+  {
+    icon: Sparkles,
+    title: "5.0-Star Reputation Across 1,100+ Reviews",
+    detail:
+      "One of Jaipur's most trusted dental practices, maintaining a 5.0-star rating across over 1,100 patient reviews on Google and Justdial.",
   },
 ];
 
 const PATIENT_REVIEWS = [
   {
-    category: "Pain-Free Root Canal & Extractions",
+    category: "Gentle & Pain-Free Procedures",
     quote:
-      "Patients repeatedly praise Dr. Ankita for handling root canal treatments and wisdom tooth extractions gently while keeping nervous visitors completely at ease.",
-    source: "Justdial Patient Review Summary",
+      "Patients consistently praise the doctors for calm, unhurried consultations and painless root canal treatments, scaling, and wisdom tooth extractions.",
+    source: "Google & Justdial Review Summary",
   },
   {
-    category: "Honest Guidance & Fair Pricing",
+    category: "Four Generations of Trust",
     quote:
-      "Reviewers highlight how clearly every procedure is explained beforehand, paired with clean clinical hygiene and reasonable treatment charges.",
-    source: "Tricity Patient Feedback",
+      "Jaipur families highlight decades of multi-generational care, clear treatment explanations, and honest clinical recommendations without unnecessary procedures.",
+    source: "Jaipur Patient Feedback",
   },
   {
-    category: "4.9-Star Tricity Reputation",
+    category: "5.0 Stars · 1,100+ Verified Reviews",
     quote:
-      "Rated 4.9 out of 5 across 439+ verified ratings on Justdial and Magicpin from families in Peer Muchalla, Zirakpur, and Sector 20 Panchkula.",
+      "Maintains a 5.0 out of 5 rating across 1,100+ local reviews recognizing pristine hygiene, modern dental equipment, and attentive clinical staff.",
     source: "Verified Directory Benchmark",
   },
 ];
 
 const MAPS_URL =
-  "https://www.google.com/maps/search/?api=1&query=Vedic+Dental+Clinic+BR+Tower+Peer+Muchalla+Road+Zirakpur";
+  "https://www.google.com/maps/search/?api=1&query=Grover+Dental+Clinic+633+Acharya+Kriplani+Marg+Bees+Dukan+Adarsh+Nagar+Jaipur";
 
-export default function VedicDentalClinicPage() {
+export default function GroverDentalClinicPage() {
   return (
     <div
       className="min-h-screen bg-[#F5FAF9] text-[#0F2926] antialiased selection:bg-[#0D9488] selection:text-white"
       style={{ fontFamily: "var(--font-demo-jakarta), sans-serif" }}
     >
-      {/* Top Bar */}
+      {/* Header */}
       <header className="sticky top-0 z-40 border-b border-[#CBE0DB] bg-[#F5FAF9]/92 backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 md:px-10">
           <a href="#top" className="flex flex-col">
@@ -125,19 +124,19 @@ export default function VedicDentalClinicPage() {
               className="text-2xl font-semibold tracking-tight text-[#0F2926]"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Vedic Dental Clinic
+              Grover Dental Clinic
             </span>
             <span
               className="text-[10px] uppercase tracking-[0.22em] text-[#0D9488]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Peer Muchalla · Zirakpur · Tricity
+              Est. 1948 · Adarsh Nagar &amp; Raja Park · Jaipur
             </span>
           </a>
 
           <nav className="hidden items-center gap-8 text-xs font-semibold uppercase tracking-[0.15em] text-[#355A55] md:flex">
             <a href="#about" className="hover:text-[#0F2926] transition-colors">
-              About
+              Heritage
             </a>
             <a href="#services" className="hover:text-[#0F2926] transition-colors">
               Treatments
@@ -154,11 +153,11 @@ export default function VedicDentalClinicPage() {
           </nav>
 
           <a
-            href="tel:+918219210492"
+            href="tel:+917041539054"
             className="inline-flex items-center gap-2 rounded-xl bg-[#0F2926] px-4 py-2.5 text-xs font-semibold text-white hover:bg-[#0D9488] transition-colors"
           >
             <Phone className="h-3.5 w-3.5" />
-            <span>+91 82192 10492</span>
+            <span>+91 70415 39054</span>
           </a>
         </div>
       </header>
@@ -170,21 +169,21 @@ export default function VedicDentalClinicPage() {
           <div className="lg:col-span-7 flex flex-col justify-center">
             <div className="mb-6 inline-flex w-fit items-center gap-2.5 rounded-full border border-[#CBE0DB] bg-white px-4 py-1.5 text-xs font-medium text-[#284743]">
               <Star className="h-3.5 w-3.5 fill-[#0D9488] text-[#0D9488]" />
-              <span>4.9 / 5 Rating · 439+ Reviews · Led by Dr. Ankita</span>
+              <span>5.0 / 5 Rating · 1,100+ Reviews · Serving Jaipur Since 1948</span>
             </div>
 
             <h1
               className="text-4xl font-semibold leading-[1.08] tracking-tight text-[#0F2926] sm:text-6xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Calm, Pain-Free Dentistry For{" "}
-              <span className="italic text-[#0D9488]">Every Generation.</span>
+              Four Generations Of{" "}
+              <span className="italic text-[#0D9488]">Precision Dentistry</span> In Jaipur.
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#355A55] sm:text-lg">
-              Located at BR Tower on Peer Muchalla Road adjoining Sector 20 Panchkula,
-              Vedic Dental Clinic pairs Dr. Ankita&apos;s gentle chairside approach with
-              modern restorative, endodontic, and preventive dental care.
+              Founded in 1948 and trusted by Jaipur families across Adarsh Nagar and Raja
+              Park, Grover Dental Clinic pairs specialist prosthodontics, implants,
+              aligners, and single-visit root canals with gentle clinical care.
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-4">
@@ -192,15 +191,15 @@ export default function VedicDentalClinicPage() {
                 href="#contact"
                 className="inline-flex items-center gap-2 rounded-xl bg-[#0F2926] px-7 py-3.5 text-sm font-semibold text-white hover:bg-[#0D9488] transition-colors"
               >
-                <span>Schedule an Appointment</span>
+                <span>Book an Appointment</span>
                 <ArrowUpRight className="h-4 w-4" />
               </a>
               <a
-                href="tel:+918219210492"
+                href="tel:+919024717319"
                 className="inline-flex items-center gap-2 rounded-xl border border-[#B7D6CE] bg-white px-6 py-3.5 text-sm font-semibold text-[#0F2926] hover:bg-[#E7F4F1] transition-colors"
               >
                 <Phone className="h-4 w-4 text-[#0D9488]" />
-                <span>Call +91 82192 10492</span>
+                <span>Call +91 90247 17319</span>
               </a>
             </div>
 
@@ -210,7 +209,7 @@ export default function VedicDentalClinicPage() {
                   className="text-2xl font-semibold text-[#0F2926] sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-serif), serif" }}
                 >
-                  4.9 / 5
+                  5.0 / 5
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-[#4D6D68]">
                   Patient Rating
@@ -221,7 +220,7 @@ export default function VedicDentalClinicPage() {
                   className="text-2xl font-semibold text-[#0F2926] sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-serif), serif" }}
                 >
-                  439+
+                  1,100+
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-[#4D6D68]">
                   Verified Reviews
@@ -232,10 +231,10 @@ export default function VedicDentalClinicPage() {
                   className="text-2xl font-semibold text-[#0F2926] sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-serif), serif" }}
                 >
-                  7 Days
+                  Est. 1948
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-[#4D6D68]">
-                  8 AM – 9 PM Mon–Sat
+                  4th Gen Legacy
                 </p>
               </div>
             </div>
@@ -255,7 +254,7 @@ export default function VedicDentalClinicPage() {
                     className="mt-1 text-xl font-semibold text-[#0F2926]"
                     style={{ fontFamily: "var(--font-demo-serif), serif" }}
                   >
-                    Patient Care Standards
+                    Multi-Specialty Dental Team
                   </h2>
                 </div>
                 <Sparkles className="h-6 w-6 text-[#0D9488]" />
@@ -264,20 +263,20 @@ export default function VedicDentalClinicPage() {
               <div className="mt-6 space-y-4">
                 {[
                   {
-                    title: "Dr. Ankita · Lead Dental Surgeon",
-                    meta: "Known across Peer Muchalla & Sector 20 for gentle, reassuring care",
+                    title: "4 Generations of Dental Specialists",
+                    meta: "Dr. K.D., Dr. Vandana, Dr. Mihir (MDS), Dr. Harshpreet & Dr. Ishan Grover",
                   },
                   {
-                    title: "Endodontics & Implant Dentistry",
-                    meta: "Root canals, crowns, bridges, and missing tooth replacement",
+                    title: "Implants, Braces & Clear Aligners",
+                    meta: "Specialist restorative, orthodontic, and prosthodontic care",
                   },
                   {
-                    title: "Sterilized & Hygienic Clinical Setup",
-                    meta: "Strict instrument sterilization and clean operatory standards",
+                    title: "Single-Visit Root Canal & Extractions",
+                    meta: "Comfort-focused procedures with high sterilization standards",
                   },
                   {
-                    title: "Flexible Morning & Evening Timings",
-                    meta: "8:00 AM – 9:00 PM (Mon–Sat) · Sunday by appointment",
+                    title: "Open 7 Days in Central Jaipur",
+                    meta: "Mon–Sat: 9:30 AM – 1:30 PM & 5:30 PM – 8:00 PM · Sun: 11 AM – 1:30 PM",
                   },
                 ].map((item) => (
                   <div
@@ -294,8 +293,8 @@ export default function VedicDentalClinicPage() {
               </div>
 
               <div className="mt-6 rounded-2xl border border-[#CBE0DB] bg-[#EBF7F4] p-4 text-xs leading-relaxed text-[#284743]">
-                BR Tower, Peer Muchalla Road, Adjoining Sector 20 Panchkula, Zirakpur,
-                Punjab 160104
+                Adarsh Nagar: 633, Acharya Kriplani Marg, Bees Dukan · Raja Park: 362/1,
+                Corner of Deepak Marg, Jaipur 302004
               </div>
             </div>
           </div>
@@ -316,21 +315,21 @@ export default function VedicDentalClinicPage() {
               className="mt-3 text-3xl font-semibold tracking-tight text-[#0F2926] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Trusted Family Oral Care On The Panchkula–Zirakpur Border.
+              A 75+ Year Jaipur Legacy Built On Honest Clinical Excellence.
             </h2>
           </div>
 
           <div className="lg:col-span-7 space-y-5 text-base leading-relaxed text-[#355A55]">
             <p>
-              Vedic Dental Clinic serves families, working professionals, and senior
-              residents across Peer Muchalla, Sector 20 Panchkula, and the broader
-              Chandigarh Tricity with attentive, ethical dentistry.
+              Originally established in 1948 by Dr. M.L. Grover, Grover Dental Clinic &amp;
+              Smile Improvement Centre has cared for multiple generations of Jaipur
+              households across Adarsh Nagar, Bees Dukan, and Raja Park.
             </p>
             <p>
-              Led by Dr. Ankita, the clinic has earned a 4.9-star reputation across more
-              than 439 patient reviews by keeping appointments unhurried, explaining
-              clinical X-rays and treatment choices in plain language, and delivering
-              dependable pain-free care at transparent prices.
+              Today, a multidisciplinary family team led by senior doctors and fourth-generation
+              specialists combines conservative diagnosis, digital precision, and strict
+              sterilization protocols across implants, clear aligners, single-visit RCTs,
+              and comprehensive family dentistry.
             </p>
           </div>
         </div>
@@ -350,7 +349,7 @@ export default function VedicDentalClinicPage() {
               className="mt-3 text-3xl font-semibold tracking-tight text-[#0F2926] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Preventive, Restorative & Implant Care Under One Roof.
+              Comprehensive Dental &amp; Smile Care Under One Roof.
             </h2>
           </div>
 
@@ -389,13 +388,13 @@ export default function VedicDentalClinicPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#0D9488]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Why Choose Vedic Dental
+              Why Choose Grover Dental
             </p>
             <h2
               className="mt-3 text-3xl font-semibold tracking-tight text-[#0F2926] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Built Around Comfort, Clinical Precision & Honesty.
+              Legacy Trust Paired With Modern Specialist Dentistry.
             </h2>
           </div>
 
@@ -417,7 +416,9 @@ export default function VedicDentalClinicPage() {
                     >
                       {item.title}
                     </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-[#4D6D68]">{item.detail}</p>
+                    <p className="mt-2 text-sm leading-relaxed text-[#4D6D68]">
+                      {item.detail}
+                    </p>
                   </div>
                 </div>
               );
@@ -441,12 +442,12 @@ export default function VedicDentalClinicPage() {
                 className="mt-3 text-3xl font-semibold tracking-tight text-[#0F2926] sm:text-4xl"
                 style={{ fontFamily: "var(--font-demo-serif), serif" }}
               >
-                4.9 Stars Across 439+ Tricity Patient Ratings.
+                5.0 Stars Across 1,100+ Jaipur Patient Ratings.
               </h2>
             </div>
             <div className="inline-flex items-center gap-2 rounded-xl border border-[#CBE0DB] bg-white px-4 py-2.5 text-sm font-semibold text-[#0F2926]">
               <Star className="h-4 w-4 fill-[#0D9488] text-[#0D9488]" />
-              <span>Verified Justdial & Magicpin Reviews</span>
+              <span>Verified Google &amp; Justdial Rating</span>
             </div>
           </div>
 
@@ -490,21 +491,24 @@ export default function VedicDentalClinicPage() {
               className="text-3xl font-semibold tracking-tight text-[#0F2926] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Visit Vedic Dental Clinic In Peer Muchalla.
+              Visit Grover Dental Clinic In Adarsh Nagar Or Raja Park.
             </h2>
             <p className="text-sm leading-relaxed text-[#4D6D68]">
-              Call the clinic desk directly or submit an appointment request below for
-              root canal evaluations, implant consultations, or routine dental check-ups.
+              Call the clinic desk directly or submit an appointment request for dental
+              implants, braces and clear aligners, root canals, or family oral care.
             </p>
 
             <div className="space-y-4 pt-2">
               <div className="flex items-start gap-3.5 rounded-2xl border border-[#D8E7E3] bg-[#F5FAF9] p-4">
                 <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#0D9488]" />
                 <div className="text-sm">
-                  <p className="font-semibold text-[#0F2926]">Clinic Address</p>
+                  <p className="font-semibold text-[#0F2926]">Jaipur Clinic Locations</p>
                   <p className="mt-1 leading-relaxed text-[#4D6D68]">
-                    BR Tower, Peer Muchalla Road (Adjoining Sector 20 Panchkula),
-                    Zirakpur, Punjab 160104
+                    Adarsh Nagar: 633, Acharya Kriplani Marg, Anand Puri, Bees Dukan,
+                    Jaipur 302004
+                  </p>
+                  <p className="mt-1 leading-relaxed text-[#4D6D68]">
+                    Raja Park: 362/1, Raja Park, Corner of Deepak Marg, Jaipur 302004
                   </p>
                 </div>
               </div>
@@ -512,19 +516,21 @@ export default function VedicDentalClinicPage() {
               <div className="flex items-start gap-3.5 rounded-2xl border border-[#D8E7E3] bg-[#F5FAF9] p-4">
                 <Clock className="mt-0.5 h-5 w-5 shrink-0 text-[#0D9488]" />
                 <div className="text-sm">
-                  <p className="font-semibold text-[#0F2926]">Consultation Hours</p>
-                  <p className="mt-1 text-[#4D6D68]">Mon – Sat: 8:00 AM – 9:00 PM</p>
-                  <p className="text-[#4D6D68]">Sunday: 10:00 AM – 8:00 PM (By Appointment)</p>
+                  <p className="font-semibold text-[#0F2926]">Clinic Timings</p>
+                  <p className="mt-1 text-[#4D6D68]">
+                    Mon – Sat: 9:30 AM – 1:30 PM &amp; 5:30 PM – 8:00 PM
+                  </p>
+                  <p className="text-[#4D6D68]">Sunday: 11:00 AM – 1:30 PM</p>
                 </div>
               </div>
 
               <div className="flex flex-wrap gap-3 pt-2">
                 <a
-                  href="tel:+918219210492"
+                  href="tel:+917041539054"
                   className="inline-flex items-center gap-2 rounded-xl bg-[#0F2926] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white hover:bg-[#0D9488] transition-colors"
                 >
                   <Phone className="h-4 w-4" />
-                  <span>+91 82192 10492</span>
+                  <span>+91 70415 39054</span>
                 </a>
                 <a
                   href={MAPS_URL}
@@ -535,21 +541,30 @@ export default function VedicDentalClinicPage() {
                   <span>Open in Maps</span>
                   <ArrowUpRight className="h-4 w-4" />
                 </a>
+                <a
+                  href="https://www.instagram.com/grover.dental.clinic/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-xl border border-[#CBE0DB] bg-white px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#0F2926] hover:bg-[#EBF7F4] transition-colors"
+                >
+                  <span>Instagram (@grover.dental.clinic)</span>
+                  <ArrowUpRight className="h-4 w-4 text-[#0D9488]" />
+                </a>
               </div>
             </div>
           </div>
 
           <div className="lg:col-span-7">
             <DemoInquiryForm
-              businessName="Vedic Dental Clinic"
-              phone="+91 82192 10492"
+              businessName="Grover Dental Clinic"
+              phone="+91 70415 39054"
               submitLabel="Request Dental Appointment"
               serviceOptions={[
-                "Routine Check-Up & Scaling",
-                "Painless Root Canal Consultation",
-                "Dental Implants & Crowns",
+                "Dental Implants & Prosthodontics",
+                "Braces & Clear Aligners",
+                "Single-Visit Root Canal Treatment",
                 "Wisdom Tooth & Extraction Care",
-                "Cosmetic & Family Dentistry",
+                "Preventive Check-Up & Scaling",
               ]}
               theme="clinical"
             />
@@ -558,7 +573,7 @@ export default function VedicDentalClinicPage() {
       </section>
 
       <footer className="border-t border-[#CBE0DB] py-8 text-center text-xs text-[#5B7B76]">
-        <p>Vedic Dental Clinic · Peer Muchalla, Zirakpur, Punjab 160104</p>
+        <p>Grover Dental Clinic · Est. 1948 · Adarsh Nagar &amp; Raja Park, Jaipur</p>
       </footer>
     </div>
   );
