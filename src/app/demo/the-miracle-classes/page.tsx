@@ -5,113 +5,112 @@ import {
   BookOpenCheck,
   CheckCircle2,
   ClipboardCheck,
-  Clock,
   GraduationCap,
+  Mail,
   MapPin,
   Phone,
   Star,
-  Target,
 } from "lucide-react";
 import { DemoInquiryForm } from "@/components/demo/DemoInquiryForm";
 
 export const metadata: Metadata = {
   title:
-    "Omnium Coaching & Training | K-12 Academics & Competitive Exam Prep on Kolar Road, Bhopal",
+    "The Miracle Classes | Class 10–12 Board, IIT-JEE & NEET Coaching in Kankarbagh, Patna",
   description:
-    "Omnium Coaching & Training at Sarvadharm Sector B, Kolar Road, Bhopal offers Classes 5 to 12 CBSE/State Board coaching, IIT-JEE, NEET, CLAT, SSC, and Spoken English in small batches.",
+    "The Miracle Classes led by L.K. Rai in Hanuman Nagar, Kankarbagh, Patna offers focused coaching for Class 10, 11 & 12 board exams alongside IIT-JEE and NEET entrance preparation.",
 };
 
 const PROGRAMS = [
   {
     code: "01",
-    title: "Classes 5 to 12 School Coaching",
+    title: "Class 11 & 12 Science Coaching",
     description:
-      "Structured CBSE and MP State Board tuition covering core Mathematics, Science, Science & Commerce streams with thorough syllabus mastery.",
+      "In-depth board and conceptual preparation across Physics, Chemistry, Mathematics, and Biology built for strong Class 11–12 mastery.",
   },
   {
     code: "02",
-    title: "IIT-JEE & NEET Foundation",
+    title: "IIT-JEE (Main & Advanced) Track",
     description:
-      "Concept-first engineering and medical entrance preparation emphasizing problem-solving speed, analytical depth, and regular mock testing.",
+      "Analytical problem-solving workshops, graded numerical drills, and full-length timed mock tests tailored for engineering aspirants.",
   },
   {
     code: "03",
-    title: "CLAT, CET & Entrance Exams",
+    title: "NEET-UG Medical Entrance Prep",
     description:
-      "Focused aptitude, legal reasoning, and quantitative guidance designed for students targeting national and state-level entrance tests.",
+      "NCERT-aligned Biology, Chemistry, and Physics instruction paired with high-frequency MCQ practice and accuracy improvement tracking.",
   },
   {
     code: "04",
-    title: "SSC, Railways & CTET Preparation",
+    title: "Class 10 Foundation Batch",
     description:
-      "Targeted government and teaching eligibility coaching built around quantitative shortcuts, reasoning drills, and timed test series.",
+      "Structured Science and Mathematics foundation modules designed to strengthen board scores and bridge smoothly into Class 11–12 streams.",
   },
   {
     code: "05",
-    title: "Spoken English & Communication",
+    title: "Dedicated Doubt-Clearing Routines",
     description:
-      "Practical grammar, vocabulary, and fluency training helping school students and job aspirants communicate with confidence.",
+      "Regular one-on-one concept review sessions led by L.K. Rai and core faculty so students never carry unresolved doubts forward.",
   },
   {
     code: "06",
-    title: "Small-Batch Mentorship & Testing",
+    title: "Controlled Small-Batch Mentoring",
     description:
-      "Controlled classroom batch sizes paired with periodic assessments, dedicated doubt-clearing sessions, and parent progress updates.",
+      "Disciplined classroom sizes ensuring every learner receives direct faculty attention, weekly performance checks, and steady mentorship.",
   },
 ];
 
 const DIFFERENTIATORS = [
   {
-    icon: BookOpenCheck,
-    title: "Individual Attention In Small Batches",
+    icon: GraduationCap,
+    title: "Guided By L.K. Rai & Core Faculty",
     detail:
-      "Deliberately capped batch sizes on Kolar Road ensure teachers know every student's strengths, pace, and weak topics personally.",
+      "Students consistently highlight L.K. Rai's clear teaching methodology that breaks down complex Science and Mathematics concepts step by step.",
   },
   {
-    icon: GraduationCap,
-    title: "Experienced & Supportive Faculty",
+    icon: BookOpenCheck,
+    title: "Controlled Batch Sizes In Kankarbagh",
     detail:
-      "Students and parents highlight patient, accessible educators who explain complex concepts clearly across both school boards and entrance exams.",
+      "Unlike overcrowded test-prep halls, small structured batches ensure faculty track individual comprehension and attendance closely.",
   },
   {
     icon: ClipboardCheck,
-    title: "School Boards + Competitive Readiness",
+    title: "Regular Tests & Doubt Resolution",
     detail:
-      "Balanced study schedules align Class 5–12 board performance with early preparation for JEE, NEET, CLAT, and competitive tests.",
+      "Periodic chapter assessments and dedicated doubt-clearing routines build exam temperament for both board exams and JEE/NEET.",
   },
   {
     icon: Award,
-    title: "4.9-Star Reputation Across 300+ Reviews",
+    title: "4.9-Star Rating Across 206+ Reviews",
     detail:
-      "Maintains a 4.9 out of 5 rating across 300+ Justdial ratings and strong Magicpin reviews from families across Kolar Road, Bhopal.",
+      "Trusted by Patna families with a 4.9 out of 5 rating across 206+ verified reviews on Justdial.",
   },
 ];
 
 const STUDENT_REVIEWS = [
   {
-    category: "Faculty & Individual Care",
+    category: "Concept Clarity & Faculty Support",
     quote:
-      "Parents and students consistently commend the supportive faculty, disciplined classroom atmosphere, and personal attention inside small batches.",
-    source: "Justdial Bhopal Review Summary",
+      "Students and parents praise L.K. Rai and the teaching team for simplifying difficult Physics, Chemistry, and Math chapters with patient doubt clearing.",
+    source: "Justdial Patna Review Summary",
   },
   {
-    category: "Conceptual Clarity",
+    category: "Focused Small-Batch Environment",
     quote:
-      "Reviews highlight steady academic improvement across Mathematics, Science, and competitive exam fundamentals through structured practice.",
-    source: "Kolar Road Student Feedback",
+      "Reviewers appreciate the disciplined study atmosphere in Hanuman Nagar, Kankarbagh and regular test feedback that keeps students consistent.",
+    source: "Kankarbagh Student Feedback",
   },
   {
-    category: "4.9 Stars · 300+ Local Ratings",
+    category: "4.9 Stars · 206+ Verified Reviews",
     quote:
-      "Rated 4.9 out of 5 across 300+ customer ratings on Justdial as one of Kolar Road's most reliable coaching centers.",
+      "Maintains a 4.9 out of 5 rating across more than 200 Justdial reviews as a dependable center for Classes 10–12, JEE, and NEET preparation.",
     source: "Verified Directory Benchmark",
   },
 ];
 
 const MAPS_URL =
-  "https://www.google.com/maps/search/?api=1&query=Omnium+Coaching+Sarvadharm+Sector+B+Kolar+Road+Bhopal";
+  "https://www.google.com/maps/search/?api=1&query=The+Miracle+Classes+Shiv+Jaynandan+Complex+Hanuman+Nagar+Kankarbagh+Patna";
 
-export default function OmniumCoachingPage() {
+export default function TheMiracleClassesPage() {
   return (
     <div
       className="min-h-screen bg-[#FFFDF8] text-[#1E293B] antialiased selection:bg-[#D97706] selection:text-white"
@@ -125,13 +124,13 @@ export default function OmniumCoachingPage() {
               className="text-2xl font-semibold tracking-tight text-[#1E293B]"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Omnium Coaching
+              The Miracle Classes
             </span>
             <span
               className="text-[10px] uppercase tracking-[0.22em] text-[#B45309]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Sarvadharm Sector B · Kolar Road · Bhopal
+              Hanuman Nagar · Kankarbagh · Patna
             </span>
           </a>
 
@@ -143,7 +142,7 @@ export default function OmniumCoachingPage() {
               Courses
             </a>
             <a href="#why-us" className="hover:text-[#1E293B] transition-colors">
-              Approach
+              Why Us
             </a>
             <a href="#reviews" className="hover:text-[#1E293B] transition-colors">
               Reviews
@@ -154,37 +153,38 @@ export default function OmniumCoachingPage() {
           </nav>
 
           <a
-            href="tel:+919406543764"
+            href="tel:+918579003281"
             className="inline-flex items-center gap-2 rounded-xl bg-[#1E293B] px-4 py-2.5 text-xs font-semibold text-white hover:bg-[#D97706] transition-colors"
           >
             <Phone className="h-3.5 w-3.5" />
-            <span>+91 94065 43764</span>
+            <span>+91 85790 03281</span>
           </a>
         </div>
       </header>
 
       {/* Hero Section */}
       <section id="top" className="relative overflow-hidden border-b border-[#E7DEC8]">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(217,119,6,0.12),_transparent_55%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(217,119,6,0.10),_transparent_55%)]" />
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-6 py-20 md:px-10 lg:grid-cols-12 lg:py-28">
           <div className="lg:col-span-7 flex flex-col justify-center">
-            <div className="mb-6 inline-flex w-fit items-center gap-2.5 rounded-full border border-[#E2D6BC] bg-white px-4 py-1.5 text-xs font-medium text-[#475569]">
+            <div className="mb-6 inline-flex w-fit items-center gap-2.5 rounded-full border border-[#E7DEC8] bg-white px-4 py-1.5 text-xs font-medium text-[#475569]">
               <Star className="h-3.5 w-3.5 fill-[#D97706] text-[#D97706]" />
-              <span>4.9 / 5 Rating · 300+ Reviews · Kolar Road, Bhopal</span>
+              <span>4.9 / 5 Rating · 206+ Reviews · Kankarbagh, Patna</span>
             </div>
 
             <h1
               className="text-4xl font-semibold leading-[1.08] tracking-tight text-[#1E293B] sm:text-6xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Small-Batch Mentorship For{" "}
-              <span className="italic text-[#B45309]">Boards &amp; Entrances.</span>
+              Concept-First{" "}
+              <span className="italic text-[#B45309]">Board, JEE &amp; NEET</span>{" "}
+              Mentorship In Patna.
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#475569] sm:text-lg">
-              Located in Sarvadharm Sector B in front of Ramayan Garden on Kolar Road,
-              Omnium Coaching &amp; Training guides Classes 5–12, IIT-JEE, NEET, CLAT,
-              SSC, and Spoken English learners with dedicated faculty support.
+              Led by L.K. Rai in Hanuman Nagar, Kankarbagh, The Miracle Classes equips
+              Classes 10, 11, and 12 students with crystal-clear Science and Mathematics
+              fundamentals, controlled batch sizes, and structured competitive test prep.
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-4">
@@ -192,15 +192,15 @@ export default function OmniumCoachingPage() {
                 href="#contact"
                 className="inline-flex items-center gap-2 rounded-xl bg-[#1E293B] px-7 py-3.5 text-sm font-semibold text-white hover:bg-[#D97706] transition-colors"
               >
-                <span>Enquire About Batches</span>
+                <span>Enquire For Admissions</span>
                 <ArrowUpRight className="h-4 w-4" />
               </a>
               <a
-                href="tel:+919406543764"
-                className="inline-flex items-center gap-2 rounded-xl border border-[#DFD2B7] bg-white px-6 py-3.5 text-sm font-semibold text-[#1E293B] hover:bg-[#FFF7E6] transition-colors"
+                href="tel:+919006589350"
+                className="inline-flex items-center gap-2 rounded-xl border border-[#DFD2B6] bg-white px-6 py-3.5 text-sm font-semibold text-[#1E293B] hover:bg-[#FBF6E8] transition-colors"
               >
-                <Phone className="h-4 w-4 text-[#D97706]" />
-                <span>Call +91 94065 43764</span>
+                <Phone className="h-4 w-4 text-[#B45309]" />
+                <span>Call +91 90065 89350</span>
               </a>
             </div>
 
@@ -221,7 +221,7 @@ export default function OmniumCoachingPage() {
                   className="text-2xl font-semibold text-[#1E293B] sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-serif), serif" }}
                 >
-                  300+
+                  206+
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-[#64748B]">
                   Justdial Reviews
@@ -232,10 +232,10 @@ export default function OmniumCoachingPage() {
                   className="text-2xl font-semibold text-[#1E293B] sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-serif), serif" }}
                 >
-                  Std 5–12
+                  10th – 12th
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-[#64748B]">
-                  + JEE / NEET / SSC
+                  Boards, JEE &amp; NEET
                 </p>
               </div>
             </div>
@@ -243,48 +243,48 @@ export default function OmniumCoachingPage() {
 
           <div className="lg:col-span-5 flex items-center">
             <div className="w-full rounded-3xl border border-[#E7DEC8] bg-white p-8 shadow-sm">
-              <div className="flex items-center justify-between border-b border-[#EFE7D6] pb-5">
+              <div className="flex items-center justify-between border-b border-[#EFE8D6] pb-5">
                 <div>
                   <p
                     className="text-xs uppercase tracking-[0.2em] text-[#B45309]"
                     style={{ fontFamily: "var(--font-demo-mono), monospace" }}
                   >
-                    Academic Tracks
+                    Academic Snapshot
                   </p>
                   <h2
                     className="mt-1 text-xl font-semibold text-[#1E293B]"
                     style={{ fontFamily: "var(--font-demo-serif), serif" }}
                   >
-                    Structured Programs
+                    Focused Kankarbagh Center
                   </h2>
                 </div>
-                <Target className="h-6 w-6 text-[#D97706]" />
+                <GraduationCap className="h-6 w-6 text-[#B45309]" />
               </div>
 
               <div className="mt-6 space-y-4">
                 {[
                   {
-                    title: "Classes 5–12 (CBSE & MP Board)",
-                    meta: "Science, Mathematics & Commerce streams with regular tests",
+                    title: "Mentorship Under L.K. Rai",
+                    meta: "Direct faculty guidance across Physics, Chemistry, Math & Biology",
                   },
                   {
-                    title: "IIT-JEE, NEET & CLAT Prep",
-                    meta: "Concept clarity, problem sets & entrance exam strategy",
+                    title: "Classes 10, 11 & 12 Boards",
+                    meta: "Strong conceptual foundations & exam-oriented writing practice",
                   },
                   {
-                    title: "SSC, Railways & CTET Batches",
-                    meta: "Focused coaching for government & teaching exams",
+                    title: "IIT-JEE & NEET Preparation",
+                    meta: "Problem-solving drills, NCERT mastery & periodic test series",
                   },
                   {
-                    title: "Small Batches & Spoken English",
-                    meta: "Personal faculty attention & communication fluency",
+                    title: "Small Batches Near Malahi Pakari",
+                    meta: "Personal attention & regular doubt-clearing sessions",
                   },
                 ].map((item) => (
                   <div
                     key={item.title}
-                    className="flex items-start gap-3.5 rounded-2xl border border-[#EFE7D6] bg-[#FFFDF8] px-4 py-3.5"
+                    className="flex items-start gap-3.5 rounded-2xl border border-[#EFE8D6] bg-[#FFFDF8] px-4 py-3.5"
                   >
-                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#D97706]" />
+                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#B45309]" />
                     <div>
                       <p className="text-sm font-semibold text-[#1E293B]">{item.title}</p>
                       <p className="mt-0.5 text-xs text-[#64748B]">{item.meta}</p>
@@ -293,9 +293,9 @@ export default function OmniumCoachingPage() {
                 ))}
               </div>
 
-              <div className="mt-6 rounded-2xl border border-[#E7DEC8] bg-[#FFF7E6] p-4 text-xs leading-relaxed text-[#475569]">
-                Building No. 363 C-D, Sarvadharm Sector B, In front of Ramayan Garden,
-                Kolar Road, Bhopal 462042
+              <div className="mt-6 rounded-2xl border border-[#E7DEC8] bg-[#FBF6E8] p-4 text-xs leading-relaxed text-[#475569]">
+                3rd Floor, Shiv Jaynandan Complex, Above Girja Khadi Collection, Main Road
+                Hanuman Nagar, Near Malahi Pakari Chowk, Kankarbagh, Patna 800020
               </div>
             </div>
           </div>
@@ -310,27 +310,27 @@ export default function OmniumCoachingPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#B45309]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              About Omnium Coaching
+              About The Institute
             </p>
             <h2
               className="mt-3 text-3xl font-semibold tracking-tight text-[#1E293B] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Personal Academic Guidance In The Heart Of Kolar Road.
+              Structured Mentoring Where Every Student Is Known By Name.
             </h2>
           </div>
 
           <div className="lg:col-span-7 space-y-5 text-base leading-relaxed text-[#475569]">
             <p>
-              Situated on Colony Road near Milestone Public School in Sarvadharm Sector B,
-              Omnium Coaching &amp; Training serves school learners and competitive exam
-              aspirants across Kolar Road and South Bhopal.
+              Located at Shiv Jaynandan Complex in Hanuman Nagar, Kankarbagh, The Miracle
+              Classes has built a 4.9-star reputation in Patna by prioritizing conceptual
+              clarity over rote memorization.
             </p>
             <p>
-              Rather than overcrowding classrooms, the institute prioritizes small,
-              disciplined batches, experienced subject faculty, and regular assessments so
-              every learner builds deep conceptual understanding across board exams and
-              national entrances.
+              Led by L.K. Rai and dedicated subject educators, the institute pairs
+              disciplined Class 10, 11, and 12 board preparation with targeted IIT-JEE and
+              NEET coaching inside manageable classroom batches and regular doubt-clearing
+              clinics.
             </p>
           </div>
         </div>
@@ -344,13 +344,13 @@ export default function OmniumCoachingPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#B45309]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Courses Offered
+              Courses &amp; Programs
             </p>
             <h2
               className="mt-3 text-3xl font-semibold tracking-tight text-[#1E293B] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              From School Foundations To Competitive Exam Success.
+              Academic Batches Built For Board &amp; Entrance Success.
             </h2>
           </div>
 
@@ -372,7 +372,7 @@ export default function OmniumCoachingPage() {
                 >
                   {program.title}
                 </h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#475569]">
+                <p className="mt-3 text-sm leading-relaxed text-[#64748B]">
                   {program.description}
                 </p>
               </div>
@@ -389,13 +389,13 @@ export default function OmniumCoachingPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#B45309]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Why Omnium Coaching
+              Why Choose The Miracle Classes
             </p>
             <h2
               className="mt-3 text-3xl font-semibold tracking-tight text-[#1E293B] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Disciplined Study Habits, Supportive Teachers &amp; Measurable Progress.
+              Personal Attention Backed By Consistent Testing.
             </h2>
           </div>
 
@@ -407,7 +407,7 @@ export default function OmniumCoachingPage() {
                   key={item.title}
                   className="flex gap-5 rounded-2xl border border-[#E7DEC8] bg-[#FFFDF8] p-7"
                 >
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#D97706]/15 text-[#B45309]">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#D97706]/12 text-[#B45309]">
                     <Icon className="h-6 w-6" />
                   </div>
                   <div>
@@ -417,7 +417,7 @@ export default function OmniumCoachingPage() {
                     >
                       {item.title}
                     </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-[#475569]">
+                    <p className="mt-2 text-sm leading-relaxed text-[#64748B]">
                       {item.detail}
                     </p>
                   </div>
@@ -443,12 +443,12 @@ export default function OmniumCoachingPage() {
                 className="mt-3 text-3xl font-semibold tracking-tight text-[#1E293B] sm:text-4xl"
                 style={{ fontFamily: "var(--font-demo-serif), serif" }}
               >
-                4.9 Stars Across 300+ Bhopal Parent &amp; Student Ratings.
+                4.9 Stars Across 206+ Kankarbagh Student Ratings.
               </h2>
             </div>
             <div className="inline-flex items-center gap-2 rounded-xl border border-[#E7DEC8] bg-white px-4 py-2.5 text-sm font-semibold text-[#1E293B]">
               <Star className="h-4 w-4 fill-[#D97706] text-[#D97706]" />
-              <span>Verified Justdial &amp; Magicpin Rating</span>
+              <span>Verified Justdial Rating</span>
             </div>
           </div>
 
@@ -469,7 +469,7 @@ export default function OmniumCoachingPage() {
                     &ldquo;{review.quote}&rdquo;
                   </p>
                 </div>
-                <p className="mt-6 border-t border-[#EFE7D6] pt-4 text-xs font-medium text-[#64748B]">
+                <p className="mt-6 border-t border-[#EFE8D6] pt-4 text-xs font-medium text-[#64748B]">
                   {review.source}
                 </p>
               </div>
@@ -492,47 +492,50 @@ export default function OmniumCoachingPage() {
               className="text-3xl font-semibold tracking-tight text-[#1E293B] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Visit Omnium Coaching &amp; Training On Kolar Road.
+              Visit The Miracle Classes In Kankarbagh, Patna.
             </h2>
-            <p className="text-sm leading-relaxed text-[#475569]">
-              Call the academic desk directly or submit an inquiry below to check batch
-              schedules, fee structures, or book a counseling session for your child.
+            <p className="text-sm leading-relaxed text-[#64748B]">
+              Call the institute desk directly or submit an admission inquiry for upcoming
+              Class 10, Class 11–12 Science, IIT-JEE, and NEET batches.
             </p>
 
             <div className="space-y-4 pt-2">
               <div className="flex items-start gap-3.5 rounded-2xl border border-[#E7DEC8] bg-[#FFFDF8] p-4">
-                <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#D97706]" />
+                <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#B45309]" />
                 <div className="text-sm">
                   <p className="font-semibold text-[#1E293B]">Institute Address</p>
-                  <p className="mt-1 leading-relaxed text-[#475569]">
-                    Building No. 363 C-D, Sarvadharm Sector B, In front of Ramayan Garden,
-                    Colony Road, Kolar Road, Bhopal, Madhya Pradesh 462042
+                  <p className="mt-1 leading-relaxed text-[#64748B]">
+                    3rd Floor, Shiv Jaynandan Complex, Above Girja Khadi Collection, Main
+                    Road Hanuman Nagar, Near Malahi Pakari Chowk, Kankarbagh, Patna,
+                    Bihar 800020
                   </p>
                 </div>
               </div>
 
               <div className="flex items-start gap-3.5 rounded-2xl border border-[#E7DEC8] bg-[#FFFDF8] p-4">
-                <Clock className="mt-0.5 h-5 w-5 shrink-0 text-[#D97706]" />
+                <Mail className="mt-0.5 h-5 w-5 shrink-0 text-[#B45309]" />
                 <div className="text-sm">
-                  <p className="font-semibold text-[#1E293B]">Admissions Desk</p>
-                  <p className="mt-1 text-[#475569]">Phone: +91 94065 43764</p>
-                  <p className="text-[#475569]">Morning &amp; Evening Batches Available</p>
+                  <p className="font-semibold text-[#1E293B]">Direct Contact</p>
+                  <p className="mt-1 text-[#64748B]">
+                    Phones: +91 85790 03281 · +91 90065 89350
+                  </p>
+                  <p className="text-[#64748B]">Email: lav24id@gmail.com</p>
                 </div>
               </div>
 
               <div className="flex flex-wrap gap-3 pt-2">
                 <a
-                  href="tel:+919406543764"
+                  href="tel:+918579003281"
                   className="inline-flex items-center gap-2 rounded-xl bg-[#1E293B] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white hover:bg-[#D97706] transition-colors"
                 >
                   <Phone className="h-4 w-4" />
-                  <span>+91 94065 43764</span>
+                  <span>+91 85790 03281</span>
                 </a>
                 <a
                   href={MAPS_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-[#E7DEC8] bg-white px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#1E293B] hover:bg-[#FFF7E6] transition-colors"
+                  className="inline-flex items-center gap-2 rounded-xl border border-[#E7DEC8] bg-white px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#1E293B] hover:bg-[#FBF6E8] transition-colors"
                 >
                   <span>Open in Maps</span>
                   <ArrowUpRight className="h-4 w-4" />
@@ -543,15 +546,15 @@ export default function OmniumCoachingPage() {
 
           <div className="lg:col-span-7">
             <DemoInquiryForm
-              businessName="Omnium Coaching & Training"
-              phone="+91 94065 43764"
-              submitLabel="Request Batch & Admission Info"
+              businessName="The Miracle Classes"
+              phone="+91 85790 03281"
+              submitLabel="Request Batch Details"
               serviceOptions={[
-                "Classes 5–12 School Tuition (CBSE / State Board)",
-                "IIT-JEE & NEET Preparation",
-                "CLAT / CET Entrance Coaching",
-                "SSC / Railways / CTET Batches",
-                "Spoken English & Communication",
+                "Class 11 & 12 Science Board Coaching",
+                "IIT-JEE Preparation Batch",
+                "NEET-UG Medical Entrance Batch",
+                "Class 10 Foundation Batch",
+                "Doubt-Clearing & Academic Counseling",
               ]}
               theme="ivory"
             />
@@ -560,7 +563,7 @@ export default function OmniumCoachingPage() {
       </section>
 
       <footer className="border-t border-[#E7DEC8] py-8 text-center text-xs text-[#64748B]">
-        <p>Omnium Coaching &amp; Training · Sarvadharm Sector B, Kolar Road, Bhopal 462042</p>
+        <p>The Miracle Classes · Hanuman Nagar, Kankarbagh · Patna, Bihar</p>
       </footer>
     </div>
   );

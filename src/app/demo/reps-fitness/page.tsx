@@ -1,118 +1,117 @@
 import type { Metadata } from "next";
 import {
+  Activity,
   ArrowUpRight,
   Clock,
   Dumbbell,
   Flame,
-  HeartPulse,
   MapPin,
   Phone,
   ShieldCheck,
   Star,
   Target,
   Users,
-  Zap,
 } from "lucide-react";
 import { DemoInquiryForm } from "@/components/demo/DemoInquiryForm";
 
 export const metadata: Metadata = {
   title:
-    "Monty's Fitness Studio | Strength, Cross-Functional Training & Group Classes in Ahmedabad",
+    "Reps Fitness | Multi-Floor Strength, Personal Training & Conditioning in Ramdaspeth, Nagpur",
   description:
-    "Monty's Fitness Studio in Prahlad Nagar and Satellite, Ahmedabad offers unisex strength training, cross-functional conditioning, personal coaching, Zumba, aerobics, and yoga.",
+    "Reps Fitness near Anil Golhar Hospital in Ramdaspeth, Nagpur offers multi-floor strength training, cardio conditioning, personal coaching, group classes, and nutrition guidance.",
 };
 
 const PROGRAMS = [
   {
     code: "01",
-    title: "Strength & Resistance Training",
+    title: "Strength & Hypertrophy Training",
     description:
-      "Full free-weight bays, compound lifting stations, and progressive resistance machines tailored for muscle building, body recomposition, and athletic strength.",
+      "Dedicated free-weight racks, compound lifting stations, and ergonomic resistance machines designed for progressive muscle gain and strength development.",
   },
   {
     code: "02",
-    title: "Cross-Functional Conditioning",
+    title: "Cardio & Endurance Conditioning",
     description:
-      "High-output functional training circuits engineered to boost endurance, core stability, agility, and calorie burn under structured supervision.",
+      "Structured cardiovascular zones built to elevate aerobic capacity, accelerate fat loss, and support sustainable metabolic conditioning.",
   },
   {
     code: "03",
-    title: "One-on-One Personal Training",
+    title: "One-on-One Personal Coaching",
     description:
-      "Dedicated coaching focused on lifting biomechanics, customized weekly progression, injury prevention, and measurable transformation milestones.",
+      "Certified personal trainers tracking lifting mechanics, weekly overload targets, posture correction, and consistent transformation milestones.",
   },
   {
     code: "04",
-    title: "Zumba & Group Cardio",
+    title: "Group Classes & Functional Batches",
     description:
-      "High-energy group Zumba sessions led by experienced instructors to keep cardiovascular conditioning engaging, social, and consistent.",
+      "High-energy group training formats including Zumba and functional circuits engineered to keep workouts dynamic and community-driven.",
   },
   {
     code: "05",
-    title: "Aerobics & Mobility Sessions",
+    title: "Fitness Assessments & Body Composition",
     description:
-      "Rhythmic aerobic conditioning and guided floor mobility classes built to improve stamina, flexibility, and daily energy levels.",
+      "Baseline body fat analysis and movement screening so members train against measurable benchmarks rather than guesswork.",
   },
   {
     code: "06",
-    title: "Yoga & Recovery Practices",
+    title: "Nutrition Guidance & Recovery Support",
     description:
-      "Balanced yoga batches that complement heavy resistance workouts with posture alignment, breath control, and joint recovery.",
+      "Practical Indian meal structuring alongside mobility and physiotherapy-informed recovery protocols tailored to your schedule.",
   },
 ];
 
 const DIFFERENTIATORS = [
   {
     icon: Dumbbell,
-    title: "Two Prime West Ahmedabad Hubs",
+    title: "Multi-Floor Ramdaspeth Training Space",
     detail:
-      "Convenient access across Corporate Road in Prahlad Nagar and Prernatirth Derasar Cross Road in Satellite for daily pre-work or evening sessions.",
+      "Spanning the 1st and 2nd floors in central Ramdaspeth with dedicated separation between free weights, selectorized machines, and cardio zones.",
   },
   {
     icon: Users,
-    title: "Community Energy & Hands-On Coaching",
+    title: "Attentive, Certified Floor Trainers",
     detail:
-      "Members highlight a welcoming unisex workout environment paired with attentive coaches who keep form and consistency front and center.",
+      "Members frequently highlight knowledgeable, motivating trainers who actively monitor form and support beginners and experienced lifters alike.",
   },
   {
-    icon: Zap,
-    title: "Strength + Group Formats Under One Roof",
+    icon: Activity,
+    title: "Clean, Well-Sanitized Equipment",
     detail:
-      "Combines serious free-weight and cross-functional training with vibrant Zumba, aerobics, and yoga classes without needing separate studio memberships.",
+      "Consistent upkeep, hygienic workout floors, and ergonomic modern machines ensure every early-morning or late-evening session runs smoothly.",
   },
   {
     icon: ShieldCheck,
-    title: "4.9-Star Rated Studio Reputation",
+    title: "4.9-Star Rating Across 180+ Reviews",
     detail:
-      "Earned 4.9 out of 5 across 95+ verified local ratings on Justdial and GYMQOR for spacious floors, instructor quality, and tangible results.",
+      "Maintains a 4.9 out of 5 rating across 180+ verified Google and Justdial reviews as one of Ramdaspeth's top-rated independent gyms.",
   },
 ];
 
 const MEMBER_REVIEWS = [
   {
-    category: "Training & Coaching Quality",
+    category: "Coaching & Floor Support",
     quote:
-      "Members consistently praise the experienced trainers, structured cross-functional workouts, and motivating personal guidance across sessions.",
-    source: "Justdial & GYMQOR Review Summary",
+      "Members consistently praise the motivating trainers, individualized workout plans, and approachable coaching atmosphere on every shift.",
+    source: "Google & Justdial Review Summary",
   },
   {
-    category: "Zumba & Group Vibe",
+    category: "Hygiene & Equipment Quality",
     quote:
-      "Reviewers highlight the energetic community atmosphere, spacious training floor, and engaging Zumba and aerobics classes.",
-    source: "Ahmedabad Member Feedback",
+      "Reviewers across Nagpur highlight the spotless workout floor, well-maintained machines, and balanced pricing for serious daily training.",
+    source: "Ramdaspeth Member Feedback",
   },
   {
-    category: "4.9 Stars · 95+ Local Reviews",
+    category: "4.9 Stars · 180+ Verified Reviews",
     quote:
-      "Maintains a 4.9 out of 5 rating across 95+ verified reviews in Prahlad Nagar and Satellite for consistent cleanliness and member support.",
+      "Rated 4.9 out of 5 across 180+ local reviews for community energy, dependable trainer guidance, and visible transformation results.",
     source: "Verified Directory Benchmark",
   },
 ];
 
 const MAPS_URL =
-  "https://www.google.com/maps/search/?api=1&query=Monty%27s+Fitness+Studio+Ashirwad+Paras+Corporate+Road+Prahlad+Nagar+Ahmedabad";
+  "https://www.google.com/maps/search/?api=1&query=Reps+Fitness+135+Ramdaspeth+Near+Anil+Golhar+Hospital+Nagpur";
 
-export default function MontysFitnessStudioPage() {
+export default function RepsFitnessPage() {
   return (
     <div
       className="min-h-screen bg-[#090A0C] text-zinc-100 antialiased selection:bg-[#FF5A1F] selection:text-white"
@@ -126,19 +125,19 @@ export default function MontysFitnessStudioPage() {
               className="text-xl font-bold uppercase tracking-wider text-white"
               style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
             >
-              Monty&apos;s Fitness Studio
+              Reps Fitness
             </span>
             <span
               className="text-[10px] uppercase tracking-[0.22em] text-zinc-400"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Prahlad Nagar &amp; Satellite · Ahmedabad
+              Ramdaspeth · Nagpur
             </span>
           </a>
 
           <nav className="hidden items-center gap-8 text-xs font-semibold uppercase tracking-[0.16em] text-zinc-400 md:flex">
             <a href="#about" className="hover:text-white transition-colors">
-              About
+              Facility
             </a>
             <a href="#services" className="hover:text-white transition-colors">
               Programs
@@ -155,11 +154,11 @@ export default function MontysFitnessStudioPage() {
           </nav>
 
           <a
-            href="tel:+919099912191"
-            className="inline-flex items-center gap-2 rounded-xl bg-[#FF5A1F] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-[#FF7340] transition-colors"
+            href="tel:+917397872218"
+            className="inline-flex items-center gap-2 rounded-xl bg-[#FF5A1F] px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-white hover:bg-[#FF7340] transition-colors"
           >
             <Phone className="h-3.5 w-3.5" />
-            <span>+91 90999 12191</span>
+            <span>+91 73978 72218</span>
           </a>
         </div>
       </header>
@@ -171,37 +170,37 @@ export default function MontysFitnessStudioPage() {
           <div className="lg:col-span-7 flex flex-col justify-center">
             <div className="mb-6 inline-flex w-fit items-center gap-2.5 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-medium text-zinc-300">
               <Star className="h-3.5 w-3.5 fill-[#FF5A1F] text-[#FF5A1F]" />
-              <span>4.9 / 5 Rating · 95+ Reviews · Prahlad Nagar &amp; Satellite</span>
+              <span>4.9 / 5 Rating · 180+ Reviews · Ramdaspeth, Nagpur</span>
             </div>
 
             <h1
-              className="text-4xl font-bold uppercase leading-[1.02] tracking-tight text-white sm:text-6xl"
+              className="text-4xl font-bold uppercase leading-[1.03] tracking-tight text-white sm:text-6xl"
               style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
             >
-              High-Energy Fitness In{" "}
-              <span className="text-[#FF5A1F]">Prahlad Nagar &amp; Satellite.</span>
+              Train With Purpose At{" "}
+              <span className="text-[#FF5A1F]">Reps Fitness</span> Nagpur.
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">
-              Monty&apos;s Fitness Studio brings together unisex strength training,
-              cross-functional conditioning, personal coaching, Zumba, aerobics, and yoga
-              across two accessible West Ahmedabad locations.
+              Located near Anil Golhar Hospital in Ramdaspeth, Reps Fitness pairs a clean
+              two-floor strength and cardio setup with certified coaches, personal
+              training, fitness assessments, and daily hours from 6:00 AM to 10:30 PM.
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 rounded-xl bg-[#FF5A1F] px-7 py-3.5 text-sm font-bold uppercase tracking-wider text-white hover:bg-[#FF7340] transition-colors"
+                className="inline-flex items-center gap-2 rounded-xl bg-[#FF5A1F] px-7 py-3.5 text-sm font-semibold uppercase tracking-wider text-white hover:bg-[#FF7340] transition-colors"
               >
-                <span>Book a Trial Session</span>
+                <span>Book A Trial Pass</span>
                 <ArrowUpRight className="h-4 w-4" />
               </a>
               <a
-                href="tel:+918153002888"
-                className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white hover:bg-white/10 transition-colors"
+                href="tel:+917397872218"
+                className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white hover:bg-white/10 transition-colors"
               >
                 <Phone className="h-4 w-4 text-[#FF5A1F]" />
-                <span>Satellite: +91 81530 02888</span>
+                <span>Call +91 73978 72218</span>
               </a>
             </div>
 
@@ -222,7 +221,7 @@ export default function MontysFitnessStudioPage() {
                   className="text-2xl font-bold text-white sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
                 >
-                  95+
+                  180+
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-zinc-400">
                   Verified Reviews
@@ -233,30 +232,30 @@ export default function MontysFitnessStudioPage() {
                   className="text-2xl font-bold text-white sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
                 >
-                  2 Hubs
+                  6 AM – 10:30
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-zinc-400">
-                  West Ahmedabad
+                  Open 7 Days
                 </p>
               </div>
             </div>
           </div>
 
           <div className="lg:col-span-5 flex items-center">
-            <div className="w-full rounded-3xl border border-white/10 bg-[#121419] p-8 shadow-2xl">
+            <div className="w-full rounded-3xl border border-white/10 bg-[#121419] p-8">
               <div className="flex items-center justify-between border-b border-white/10 pb-5">
                 <div>
                   <p
                     className="text-xs uppercase tracking-[0.2em] text-[#FF5A1F]"
                     style={{ fontFamily: "var(--font-demo-mono), monospace" }}
                   >
-                    Studio Breakdown
+                    Floor Overview
                   </p>
                   <h2
                     className="mt-1 text-xl font-bold text-white"
                     style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
                   >
-                    Training Formats
+                    Ramdaspeth Training Hub
                   </h2>
                 </div>
                 <Flame className="h-6 w-6 text-[#FF5A1F]" />
@@ -265,55 +264,38 @@ export default function MontysFitnessStudioPage() {
               <div className="mt-6 space-y-4">
                 {[
                   {
-                    icon: Dumbbell,
-                    label: "Unisex Strength Floor",
-                    meta: "Free weights, racks & resistance stations",
+                    title: "2-Floor Strength & Cardio Layout",
+                    meta: "1st & 2nd floor zones with modern machines & free weights",
                   },
                   {
-                    icon: Zap,
-                    label: "Cross-Functional Training",
-                    meta: "Conditioning circuits & athletic drills",
+                    title: "Personal Training & Diet Plans",
+                    meta: "Structured fat loss, strength & body composition tracking",
                   },
                   {
-                    icon: HeartPulse,
-                    label: "Zumba, Aerobics & Yoga",
-                    meta: "Instructor-led group fitness batches",
+                    title: "Group Conditioning & Functional Sessions",
+                    meta: "Dynamic group classes alongside individualized gym floor plans",
                   },
                   {
-                    icon: Target,
-                    label: "Personal Coaching",
-                    meta: "Goal-aligned 1-on-1 training plans",
+                    title: "Open All 7 Days in Central Nagpur",
+                    meta: "Monday – Sunday: 6:00 AM – 10:30 PM",
                   },
-                ].map((item) => {
-                  const Icon = item.icon;
-                  return (
-                    <div
-                      key={item.label}
-                      className="flex items-center justify-between rounded-2xl border border-white/10 bg-[#090A0C] px-4 py-3.5"
-                    >
-                      <div className="flex items-center gap-3.5">
-                        <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#FF5A1F]/15 text-[#FF5A1F]">
-                          <Icon className="h-5 w-5" />
-                        </div>
-                        <div>
-                          <p className="text-sm font-semibold text-white">{item.label}</p>
-                          <p className="text-xs text-zinc-400">{item.meta}</p>
-                        </div>
-                      </div>
-                      <span
-                        className="text-[11px] uppercase tracking-wider text-zinc-500"
-                        style={{ fontFamily: "var(--font-demo-mono), monospace" }}
-                      >
-                        Studio
-                      </span>
+                ].map((item) => (
+                  <div
+                    key={item.title}
+                    className="flex items-start gap-3.5 rounded-2xl border border-white/10 bg-[#090A0C] px-4 py-3.5"
+                  >
+                    <Target className="mt-0.5 h-5 w-5 shrink-0 text-[#FF5A1F]" />
+                    <div>
+                      <p className="text-sm font-semibold text-white">{item.title}</p>
+                      <p className="mt-0.5 text-xs text-zinc-400">{item.meta}</p>
                     </div>
-                  );
-                })}
+                  </div>
+                ))}
               </div>
 
-              <div className="mt-6 rounded-2xl border border-[#FF5A1F]/25 bg-[#FF5A1F]/10 p-4 text-xs leading-relaxed text-zinc-200">
-                Prahlad Nagar: 403, Ashirwad Paras, Corporate Rd · Satellite: 12, Ratnadeep
-                Complex, Prernatirth Derasar Cross Rd
+              <div className="mt-6 rounded-2xl border border-[#FF5A1F]/30 bg-[#FF5A1F]/10 p-4 text-xs leading-relaxed text-zinc-200">
+                135, 1st &amp; 2nd Floor, Tinayas Hotel Building, Near Anil Golhar
+                Hospital, Ramdaspeth, Nagpur 440010
               </div>
             </div>
           </div>
@@ -321,54 +303,53 @@ export default function MontysFitnessStudioPage() {
       </section>
 
       {/* About Section */}
-      <section id="about" className="border-b border-white/10 py-20 md:py-24">
+      <section id="about" className="border-b border-white/10 bg-[#0E1014] py-20 md:py-24">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-6 md:px-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <p
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#FF5A1F]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              About The Studio
+              About Reps Fitness
             </p>
             <h2
-              className="mt-3 text-3xl font-bold uppercase tracking-tight text-white sm:text-4xl"
+              className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
             >
-              Built For Consistency, Community Energy &amp; Real Progression.
+              Built For Consistency, Clean Form &amp; Real Progress.
             </h2>
           </div>
 
           <div className="lg:col-span-7 space-y-5 text-base leading-relaxed text-zinc-300">
             <p>
-              Serving residents and working professionals across Corporate Road, Prahlad
-              Nagar, Jodhpur, and Satellite, Monty&apos;s Fitness Studio offers a spacious,
-              well-equipped training floor designed for every fitness starting point.
+              Situated in the heart of Ramdaspeth near Anil Golhar Hospital, Reps Fitness
+              is an independent neighborhood gym built around spacious training zones,
+              well-maintained equipment, and hands-on trainer guidance.
             </p>
             <p>
-              Whether your goal is structured strength progression, fat loss through
-              cross-functional conditioning, or staying active with high-energy Zumba,
-              aerobics, and yoga batches, experienced instructors guide every session with
-              hands-on accountability.
+              Whether you train early at 6:00 AM before work or prefer evening strength and
+              cardio sessions, our coaches support every goal with structured assessments,
+              form supervision, and practical nutrition advice.
             </p>
           </div>
         </div>
       </section>
 
       {/* Services Section */}
-      <section id="services" className="border-b border-white/10 bg-[#0D0F13] py-20 md:py-24">
+      <section id="services" className="border-b border-white/10 py-20 md:py-24">
         <div className="mx-auto max-w-7xl px-6 md:px-10">
           <div className="max-w-2xl">
             <p
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#FF5A1F]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Programs &amp; Coaching
+              Training Programs
             </p>
             <h2
-              className="mt-3 text-3xl font-bold uppercase tracking-tight text-white sm:text-4xl"
+              className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
             >
-              Strength, Functional Training &amp; Group Fitness.
+              Every Tool You Need To Build Strength &amp; Stamina.
             </h2>
           </div>
 
@@ -376,7 +357,7 @@ export default function MontysFitnessStudioPage() {
             {PROGRAMS.map((program) => (
               <div
                 key={program.code}
-                className="rounded-2xl border border-white/10 bg-[#121419] p-7 transition-colors hover:border-[#FF5A1F]"
+                className="rounded-2xl border border-white/10 bg-[#121419] p-7 transition-colors hover:border-[#FF5A1F]/50"
               >
                 <span
                   className="text-xs font-semibold text-[#FF5A1F]"
@@ -400,20 +381,20 @@ export default function MontysFitnessStudioPage() {
       </section>
 
       {/* Why Choose Us */}
-      <section id="why-us" className="border-b border-white/10 py-20 md:py-24">
+      <section id="why-us" className="border-b border-white/10 bg-[#0E1014] py-20 md:py-24">
         <div className="mx-auto max-w-7xl px-6 md:px-10">
           <div className="max-w-2xl">
             <p
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#FF5A1F]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Why Monty&apos;s Fitness Studio
+              Why Choose Reps Fitness
             </p>
             <h2
-              className="mt-3 text-3xl font-bold uppercase tracking-tight text-white sm:text-4xl"
+              className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
             >
-              Serious Workouts Backed By A Supportive Studio Culture.
+              A Focused Training Environment In Central Nagpur.
             </h2>
           </div>
 
@@ -447,7 +428,7 @@ export default function MontysFitnessStudioPage() {
       </section>
 
       {/* Reviews Section */}
-      <section id="reviews" className="border-b border-white/10 bg-[#0D0F13] py-20 md:py-24">
+      <section id="reviews" className="border-b border-white/10 py-20 md:py-24">
         <div className="mx-auto max-w-7xl px-6 md:px-10">
           <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <div>
@@ -458,15 +439,15 @@ export default function MontysFitnessStudioPage() {
                 Member Reviews
               </p>
               <h2
-                className="mt-3 text-3xl font-bold uppercase tracking-tight text-white sm:text-4xl"
+                className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl"
                 style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
               >
-                4.9 Stars Across 95+ Ahmedabad Member Ratings.
+                4.9 Stars Across 180+ Nagpur Member Ratings.
               </h2>
             </div>
             <div className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-[#121419] px-4 py-2.5 text-sm font-semibold text-white">
               <Star className="h-4 w-4 fill-[#FF5A1F] text-[#FF5A1F]" />
-              <span>Verified Justdial &amp; GYMQOR Rating</span>
+              <span>Verified Google &amp; Justdial Rating</span>
             </div>
           </div>
 
@@ -497,7 +478,7 @@ export default function MontysFitnessStudioPage() {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-20 md:py-24">
+      <section id="contact" className="bg-[#0E1014] py-20 md:py-24">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-6 md:px-10 lg:grid-cols-12">
           <div className="lg:col-span-5 space-y-6">
             <p
@@ -507,28 +488,24 @@ export default function MontysFitnessStudioPage() {
               Start Training
             </p>
             <h2
-              className="text-3xl font-bold uppercase tracking-tight text-white sm:text-4xl"
+              className="text-3xl font-bold tracking-tight text-white sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-display), sans-serif" }}
             >
-              Visit Monty&apos;s Fitness Studio In Prahlad Nagar Or Satellite.
+              Visit Reps Fitness In Ramdaspeth, Nagpur.
             </h2>
             <p className="text-sm leading-relaxed text-zinc-400">
-              Call either branch directly or submit an inquiry below to schedule a studio
-              walkthrough, check Zumba and yoga batch timings, or explore membership plans.
+              Call the front desk or book a gym tour and trial workout to explore our
+              two-floor strength and cardio zones with a certified trainer.
             </p>
 
             <div className="space-y-4 pt-2">
               <div className="flex items-start gap-3.5 rounded-2xl border border-white/10 bg-[#121419] p-4">
                 <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#FF5A1F]" />
                 <div className="text-sm">
-                  <p className="font-semibold text-white">Studio Addresses</p>
+                  <p className="font-semibold text-white">Gym Address</p>
                   <p className="mt-1 leading-relaxed text-zinc-400">
-                    Prahlad Nagar: 403, Ashirwad Paras, Behind Sales India, Corporate
-                    Road, Ahmedabad, Gujarat 380015
-                  </p>
-                  <p className="mt-1.5 leading-relaxed text-zinc-400">
-                    Satellite: 12, Ratnadeep Complex, Above Planet Health, Prernatirth
-                    Derasar Cross Road, Jodhpur, Ahmedabad 380015
+                    135, 1st &amp; 2nd Floor, Tinayas Hotel Building, Near Anil Golhar
+                    Hospital, Ramdaspeth, Nagpur, Maharashtra 440010
                   </p>
                 </div>
               </div>
@@ -536,25 +513,26 @@ export default function MontysFitnessStudioPage() {
               <div className="flex items-start gap-3.5 rounded-2xl border border-white/10 bg-[#121419] p-4">
                 <Clock className="mt-0.5 h-5 w-5 shrink-0 text-[#FF5A1F]" />
                 <div className="text-sm">
-                  <p className="font-semibold text-white">Direct Contact Lines</p>
-                  <p className="mt-1 text-zinc-400">Prahlad Nagar: +91 90999 12191</p>
-                  <p className="text-zinc-400">Satellite: +91 81530 02888</p>
+                  <p className="font-semibold text-white">Operating Hours</p>
+                  <p className="mt-1 text-zinc-400">
+                    Monday – Sunday: 6:00 AM – 10:30 PM
+                  </p>
                 </div>
               </div>
 
               <div className="flex flex-wrap gap-3 pt-2">
                 <a
-                  href="tel:+919099912191"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#FF5A1F] px-5 py-3 text-xs font-bold uppercase tracking-wider text-white hover:bg-[#FF7340] transition-colors"
+                  href="tel:+917397872218"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#FF5A1F] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white hover:bg-[#FF7340] transition-colors"
                 >
                   <Phone className="h-4 w-4" />
-                  <span>+91 90999 12191</span>
+                  <span>+91 73978 72218</span>
                 </a>
                 <a
                   href={MAPS_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white hover:bg-white/10 transition-colors"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-[#121419] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white hover:bg-white/10 transition-colors"
                 >
                   <span>Open in Maps</span>
                   <ArrowUpRight className="h-4 w-4" />
@@ -565,15 +543,15 @@ export default function MontysFitnessStudioPage() {
 
           <div className="lg:col-span-7">
             <DemoInquiryForm
-              businessName="Monty's Fitness Studio"
-              phone="+91 90999 12191"
-              submitLabel="Request Trial & Membership Details"
+              businessName="Reps Fitness"
+              phone="+91 73978 72218"
+              submitLabel="Book Trial Session"
               serviceOptions={[
-                "Strength & Gym Membership",
-                "Cross-Functional Training",
-                "Personal Training Coaching",
-                "Zumba & Aerobics Batches",
-                "Yoga & Mobility Classes",
+                "Monthly / Annual Gym Membership",
+                "One-on-One Personal Training",
+                "Fat Loss & Conditioning Program",
+                "Strength & Muscle Building",
+                "Fitness Assessment & Diet Guidance",
               ]}
               theme="carbon"
             />
@@ -582,7 +560,7 @@ export default function MontysFitnessStudioPage() {
       </section>
 
       <footer className="border-t border-white/10 py-8 text-center text-xs text-zinc-500">
-        <p>Monty&apos;s Fitness Studio · Prahlad Nagar &amp; Satellite, Ahmedabad 380015</p>
+        <p>Reps Fitness · Ramdaspeth · Nagpur, Maharashtra</p>
       </footer>
     </div>
   );

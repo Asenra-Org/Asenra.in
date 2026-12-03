@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import {
   ArrowUpRight,
-  Clock,
   Compass,
   Layers,
   LayoutGrid,
@@ -15,102 +14,102 @@ import { DemoInquiryForm } from "@/components/demo/DemoInquiryForm";
 
 export const metadata: Metadata = {
   title:
-    "Idees Interior Gallery | Architectural Hardware, Veneers & Laminates Showroom in Surat",
+    "Designit Interior Designer | Residential, Commercial & Turnkey Interiors in Bavdhan, Pune",
   description:
-    "Idees Interior Gallery on Udhna-Magdalla Road near Sosyo Circle, Surat showcases 6,000+ interior products across 6,500 sq. ft. including Hettich, Dorset & Enox hardware, veneers, laminates, and wardrobe systems.",
+    "Designit Interior Designer (Designit Intratech Services) in Patil Nagar, Bavdhan, Pune delivers residential interiors, corporate office fit-outs, retail showrooms, modular kitchens, and 3D interior design.",
 };
 
-const COLLECTIONS = [
+const SERVICES = [
   {
     code: "01",
-    title: "Architectural & Furniture Hardware",
+    title: "Residential Home & Apartment Interiors",
     description:
-      "Authorized display of precision hinges, soft-close channels, handles, and fittings from leading brands including Hettich, Dorset, and Enox.",
+      "End-to-end apartment and villa design covering spatial planning, custom woodwork, storage cabinetry, lighting layouts, and material selection.",
   },
   {
     code: "02",
-    title: "Designer Veneers & Laminates",
+    title: "Corporate Office & Glass Partition Fit-Outs",
     description:
-      "Curated textures, natural wood veneers, decorative laminates, and surface finishes ready for tactile side-by-side project selection.",
+      "Functional workstations, acoustic conference zones, modular glass partitions, and ergonomic office execution built on predictable timelines.",
   },
   {
     code: "03",
-    title: "Acrylic & ACP Interior Sheets",
+    title: "Retail, Salon & Play School Spaces",
     description:
-      "High-gloss acrylic panels, metallic accents, and architectural cladding surfaces tailored for modern kitchens, wardrobes, and commercial lobbies.",
+      "Bespoke commercial interiors tailored for optical showrooms, retail stores, salons, clinics, resorts, and early-learning play schools.",
   },
   {
     code: "04",
-    title: "Sliding Wardrobe & Storage Systems",
+    title: "Modular Kitchens & Custom Woodwork",
     description:
-      "Smooth-gliding wardrobe tracks, aluminum profiles, and modular organizer hardware engineered for space-efficient residential interiors.",
+      "Precision-crafted modular kitchens, sliding wardrobes, TV units, and durable site carpentry engineered for everyday functionality.",
   },
   {
     code: "05",
-    title: "Digital Locks & Smart Access",
+    title: "2D Drafting & 3D Interior Visualization",
     description:
-      "Modern biometric, keypad, and smart door lock hardware combining residential security with sleek architectural styling.",
+      "Detailed 2D floor plans, elevations, and photorealistic 3D design renders so homeowners and businesses preview every finish before execution.",
   },
   {
     code: "06",
-    title: "Architect & Homeowner Material Advisory",
+    title: "False Ceiling, Cladding & Civil Decor",
     description:
-      "Dedicated showroom specialists helping Surat architects, contractors, and homeowners compare finishes, hardware specs, and budgets in one visit.",
+      "Complete POP false ceiling work, architectural wall cladding panels, painting, and textured finishes managed under single-point supervision.",
   },
 ];
 
 const DIFFERENTIATORS = [
   {
     icon: LayoutGrid,
-    title: "6,500 Sq. Ft. Experiential Showroom",
+    title: "Residential + Commercial Execution",
     detail:
-      "Expansive multi-zone display gallery near Sosyo Circle allowing clients to inspect textures, hardware motion, and large sheet samples firsthand.",
-  },
-  {
-    icon: Layers,
-    title: "6,000+ Curated Interior Products",
-    detail:
-      "A comprehensive one-stop catalog spanning Hettich, Dorset, and Enox fittings, veneers, laminates, acrylic sheets, and digital locks.",
+      "From West Pune apartments to corporate offices, optical showrooms, salons, and play schools, every space is tailored to real usage.",
   },
   {
     icon: Ruler,
-    title: "Built For Architects & Homeowners",
+    title: "2D Drafting To Final Handover",
     detail:
-      "Cooperative, knowledgeable showroom staff support full specification walk-throughs for villas, apartments, and commercial offices across Surat.",
+      "Combines 3D design visualization, civil woodwork, modular partitions, false ceiling, and cladding under one accountable Bavdhan team.",
+  },
+  {
+    icon: Compass,
+    title: "Flexible Scheduling & Site Coordination",
+    detail:
+      "Clients highlight responsive consultations, transparent project estimates, and coordinated execution across Bavdhan, Kothrud, and Baner.",
   },
   {
     icon: ShieldCheck,
-    title: "Competitive Pricing & 148+ Local Ratings",
+    title: "4.9-Star Rating On Justdial",
     detail:
-      "Trusted across 148+ Magicpin and Justdial reviews (4.4/5) for genuine branded fittings, wide material variety, and transparent pricing.",
+      "Maintains a 4.9 out of 5 rating across nearly 40 verified customer reviews recognizing craftsmanship, finish quality, and prompt support.",
   },
 ];
 
 const CLIENT_REVIEWS = [
   {
-    category: "Unmatched Material Variety",
+    category: "Craftsmanship & Woodwork",
     quote:
-      "Visitors praise the spacious 6,500 sq. ft. gallery as a true one-stop destination in Surat for branded fittings, decorative laminates, and veneers.",
-    source: "Magicpin Showroom Review Summary",
+      "Clients consistently highlight clean carpentry finishing, practical modular storage planning, and reliable adherence to agreed layouts.",
+    source: "Justdial Pune Review Summary",
   },
   {
-    category: "Cooperative Staff & Fair Pricing",
+    category: "Responsive Site Coordination",
     quote:
-      "Customers and interior contractors highlight polite, helpful staff guidance during selection and reasonable rates across genuine architectural brands.",
-    source: "Surat Buyer Feedback",
+      "Homeowners and commercial clients in West Pune praise their flexible appointment scheduling and attentive communication from 3D concept to handover.",
+    source: "Bavdhan Client Feedback",
   },
   {
-    category: "4.4 Stars · 148+ Verified Ratings",
+    category: "4.9 Stars · Verified Pune Studio",
     quote:
-      "Consistently rated 4.4 out of 5 across 148+ local ratings on Justdial and Magicpin for organized product displays and dependable availability.",
+      "Rated 4.9 out of 5 across verified Justdial reviews for residential interiors, office partitions, and specialized retail showrooms.",
     source: "Verified Directory Benchmark",
   },
 ];
 
 const MAPS_URL =
-  "https://www.google.com/maps/search/?api=1&query=Idees+Interior+Gallery+Navjivan+Industrial+Estate+Sosyo+Circle+Udhna+Surat";
+  "https://www.google.com/maps/search/?api=1&query=Designit+Interior+Designer+Atharava+Bliss+Patil+Nagar+Bavdhan+Pune";
 
-export default function IdeesInteriorGalleryPage() {
+export default function DesignitInteriorPage() {
   return (
     <div
       className="min-h-screen bg-[#FAF8F5] text-[#181615] antialiased selection:bg-[#A47E4F] selection:text-white"
@@ -124,22 +123,22 @@ export default function IdeesInteriorGalleryPage() {
               className="text-2xl font-semibold tracking-tight text-[#181615]"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Idees Interior Gallery
+              Designit Interior Designer
             </span>
             <span
               className="text-[10px] uppercase tracking-[0.22em] text-[#8E6A3F]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Udhna–Magdalla Road · Sosyo Circle · Surat
+              Designit Intratech Services · Bavdhan · Pune
             </span>
           </a>
 
           <nav className="hidden items-center gap-8 text-xs font-semibold uppercase tracking-[0.15em] text-[#5C544B] md:flex">
             <a href="#about" className="hover:text-[#181615] transition-colors">
-              Showroom
+              Studio
             </a>
             <a href="#services" className="hover:text-[#181615] transition-colors">
-              Collections
+              Services
             </a>
             <a href="#why-us" className="hover:text-[#181615] transition-colors">
               Why Us
@@ -148,16 +147,16 @@ export default function IdeesInteriorGalleryPage() {
               Reviews
             </a>
             <a href="#contact" className="hover:text-[#181615] transition-colors">
-              Visit
+              Consult
             </a>
           </nav>
 
           <a
-            href="tel:+919687831314"
-            className="inline-flex items-center gap-2 rounded-xl bg-[#181615] px-4 py-2.5 text-xs font-semibold text-[#F7F4EF] hover:bg-[#A47E4F] transition-colors"
+            href="tel:+919890123735"
+            className="inline-flex items-center gap-2 rounded-xl bg-[#181615] px-4 py-2.5 text-xs font-semibold text-[#FAF8F5] hover:bg-[#A47E4F] hover:text-white transition-colors"
           >
             <Phone className="h-3.5 w-3.5" />
-            <span>+91 96878 31314</span>
+            <span>+91 98901 23735</span>
           </a>
         </div>
       </header>
@@ -169,38 +168,38 @@ export default function IdeesInteriorGalleryPage() {
           <div className="lg:col-span-7 flex flex-col justify-center">
             <div className="mb-6 inline-flex w-fit items-center gap-2.5 rounded-full border border-[#DDD5C9] bg-white px-4 py-1.5 text-xs font-medium text-[#5C544B]">
               <Star className="h-3.5 w-3.5 fill-[#A47E4F] text-[#A47E4F]" />
-              <span>4.4 / 5 Rating · 148+ Reviews · 6,500 Sq. Ft. Gallery · Surat</span>
+              <span>4.9 / 5 Rating · Bavdhan Khurd, Pune · Residential &amp; Commercial</span>
             </div>
 
             <h1
-              className="text-4xl font-semibold leading-[1.06] tracking-tight text-[#181615] sm:text-6xl"
+              className="text-4xl font-semibold leading-[1.08] tracking-tight text-[#181615] sm:text-6xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              6,000+ Architectural Surfaces &amp;{" "}
-              <span className="italic text-[#8E6A3F]">Hardware Fittings</span> In Surat.
+              Thoughtful{" "}
+              <span className="italic text-[#8E6A3F]">Interior Architecture</span> &amp;
+              Turnkey Fit-Outs In Pune.
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#5C544B] sm:text-lg">
-              Located near Sosyo Circle on Udhna-Magdalla Road, Idees Interior Gallery is
-              Surat&apos;s 6,500 sq. ft. destination for Hettich, Dorset, and Enox
-              architectural hardware, designer veneers, laminates, acrylic sheets, and
-              digital locks.
+              Based at Atharava Bliss in Bavdhan, Designit Interior Designer (Designit
+              Intratech Services) transforms homes, corporate offices, retail showrooms,
+              and modular kitchens from 3D visualization through finished handover.
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 rounded-xl bg-[#181615] px-7 py-3.5 text-sm font-semibold text-[#F7F4EF] hover:bg-[#A47E4F] transition-colors"
+                className="inline-flex items-center gap-2 rounded-xl bg-[#181615] px-7 py-3.5 text-sm font-semibold text-[#FAF8F5] hover:bg-[#A47E4F] hover:text-white transition-colors"
               >
-                <span>Schedule a Showroom Visit</span>
+                <span>Schedule Design Consultation</span>
                 <ArrowUpRight className="h-4 w-4" />
               </a>
               <a
-                href="tel:+919687831314"
-                className="inline-flex items-center gap-2 rounded-xl border border-[#DDD5C9] bg-white px-6 py-3.5 text-sm font-semibold text-[#181615] hover:bg-[#F3EEE6] transition-colors"
+                href="tel:+918792499611"
+                className="inline-flex items-center gap-2 rounded-xl border border-[#DDD5C9] bg-white px-6 py-3.5 text-sm font-semibold text-[#181615] hover:bg-[#F2EDE4] transition-colors"
               >
-                <Phone className="h-4 w-4 text-[#A47E4F]" />
-                <span>Call +91 96878 31314</span>
+                <Phone className="h-4 w-4 text-[#8E6A3F]" />
+                <span>Call +91 87924 99611</span>
               </a>
             </div>
 
@@ -210,10 +209,10 @@ export default function IdeesInteriorGalleryPage() {
                   className="text-2xl font-semibold text-[#181615] sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-serif), serif" }}
                 >
-                  6,500
+                  4.9 / 5
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-[#6E655B]">
-                  Sq. Ft. Display
+                  Justdial Rating
                 </p>
               </div>
               <div>
@@ -221,10 +220,10 @@ export default function IdeesInteriorGalleryPage() {
                   className="text-2xl font-semibold text-[#181615] sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-serif), serif" }}
                 >
-                  6,000+
+                  2D &amp; 3D
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-[#6E655B]">
-                  Interior Products
+                  Design To Build
                 </p>
               </div>
               <div>
@@ -232,10 +231,10 @@ export default function IdeesInteriorGalleryPage() {
                   className="text-2xl font-semibold text-[#181615] sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-serif), serif" }}
                 >
-                  148+
+                  Turnkey
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-[#6E655B]">
-                  Verified Ratings
+                  Home &amp; Commercial
                 </p>
               </div>
             </div>
@@ -243,56 +242,59 @@ export default function IdeesInteriorGalleryPage() {
 
           <div className="lg:col-span-5 flex items-center">
             <div className="w-full rounded-3xl border border-[#E5DFD5] bg-white p-8 shadow-sm">
-              <div className="flex items-center justify-between border-b border-[#EFEAE2] pb-5">
+              <div className="flex items-center justify-between border-b border-[#EFEAE0] pb-5">
                 <div>
                   <p
                     className="text-xs uppercase tracking-[0.2em] text-[#8E6A3F]"
                     style={{ fontFamily: "var(--font-demo-mono), monospace" }}
                   >
-                    Gallery Directory
+                    Studio Capabilities
                   </p>
                   <h2
                     className="mt-1 text-xl font-semibold text-[#181615]"
                     style={{ fontFamily: "var(--font-demo-serif), serif" }}
                   >
-                    Featured Categories
+                    End-To-End Interior Delivery
                   </h2>
                 </div>
-                <Compass className="h-6 w-6 text-[#A47E4F]" />
+                <Layers className="h-6 w-6 text-[#8E6A3F]" />
               </div>
 
               <div className="mt-6 space-y-4">
                 {[
                   {
-                    title: "Hettich, Dorset & Enox Hardware",
-                    meta: "Architectural fittings, hinges & soft-close mechanisms",
+                    title: "Apartments, Villas & Modular Kitchens",
+                    meta: "Bespoke residential layouts, wardrobes & site woodwork",
                   },
                   {
-                    title: "Veneers, Laminates & Acrylic Sheets",
-                    meta: "Large-format surface displays for residential & commercial specs",
+                    title: "Corporate Workspaces & Partitions",
+                    meta: "Glass partitions, modular desks & complete office fit-outs",
                   },
                   {
-                    title: "Sliding Wardrobe Systems",
-                    meta: "Space-saving modular storage & smooth-glide tracks",
+                    title: "Showrooms, Salons & Play Schools",
+                    meta: "Branded retail interiors designed for customer flow",
                   },
                   {
-                    title: "Digital Locks & Smart Fittings",
-                    meta: "Keyless security & contemporary door hardware",
+                    title: "False Ceiling, Cladding & 3D Renders",
+                    meta: "Visualized upfront and executed by a single Pune team",
                   },
                 ].map((item) => (
                   <div
                     key={item.title}
-                    className="rounded-2xl border border-[#EFEAE2] bg-[#FAF8F5] px-4 py-3.5"
+                    className="flex items-start gap-3.5 rounded-2xl border border-[#EFEAE0] bg-[#FAF8F5] px-4 py-3.5"
                   >
-                    <p className="text-sm font-semibold text-[#181615]">{item.title}</p>
-                    <p className="mt-0.5 text-xs text-[#6E655B]">{item.meta}</p>
+                    <Compass className="mt-0.5 h-5 w-5 shrink-0 text-[#8E6A3F]" />
+                    <div>
+                      <p className="text-sm font-semibold text-[#181615]">{item.title}</p>
+                      <p className="mt-0.5 text-xs text-[#6E655B]">{item.meta}</p>
+                    </div>
                   </div>
                 ))}
               </div>
 
-              <div className="mt-6 rounded-2xl border border-[#E5DFD5] bg-[#F4EFE7] p-4 text-xs leading-relaxed text-[#5C544B]">
-                25, 26, Navjivan Industrial Estate, Cross Road BRTS Road, Near Sosyo
-                Circle, Udhna, Surat, Gujarat
+              <div className="mt-6 rounded-2xl border border-[#E5DFD5] bg-[#F5F1EA] p-4 text-xs leading-relaxed text-[#5C544B]">
+                Atharava Bliss, Near Karnataka Bank, Patil Nagar, Bavdhan Khurd, Pune,
+                Maharashtra 411021
               </div>
             </div>
           </div>
@@ -307,28 +309,27 @@ export default function IdeesInteriorGalleryPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#8E6A3F]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              About The Gallery
+              About Designit
             </p>
             <h2
               className="mt-3 text-3xl font-semibold tracking-tight text-[#181615] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Surat&apos;s One-Stop Material Destination For Designers &amp; Homeowners.
+              Practical Design Backed By Reliable Site Execution.
             </h2>
           </div>
 
           <div className="lg:col-span-7 space-y-5 text-base leading-relaxed text-[#5C544B]">
             <p>
-              Spanning 6,500 square feet near Unique Hospital and Sosyo Circle along the
-              Udhna-Magdalla BRTS corridor, Idees Interior Gallery eliminates the need to
-              source hardware, veneers, and surface finishes from multiple vendors across
-              Surat.
+              Operating from Patil Nagar in Bavdhan, Designit Interior Designer (Designit
+              Intratech Services) bridges architectural aesthetics with practical on-site
+              contracting across West Pune and commercial corridors.
             </p>
             <p>
-              With over 6,000 displayed products and genuine architectural fittings from
-              Hettich, Dorset, and Enox, our showroom helps interior designers,
-              architects, turnkey contractors, and homeowners evaluate materials side by
-              side with informed guidance.
+              Whether designing a family apartment, modular kitchen, corporate office,
+              optical showroom, or play school, the team manages 2D drafting, 3D interior
+              renders, false ceilings, glass partitions, civil woodwork, and final surface
+              finishing under one cohesive workflow.
             </p>
           </div>
         </div>
@@ -342,36 +343,36 @@ export default function IdeesInteriorGalleryPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#8E6A3F]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Product Collections
+              Design &amp; Contracting Services
             </p>
             <h2
               className="mt-3 text-3xl font-semibold tracking-tight text-[#181615] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Hardware, Surfaces &amp; Architectural Systems In Stock.
+              Tailored Interiors Across Homes, Offices &amp; Retail Spaces.
             </h2>
           </div>
 
           <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {COLLECTIONS.map((item) => (
+            {SERVICES.map((service) => (
               <div
-                key={item.code}
+                key={service.code}
                 className="rounded-2xl border border-[#E5DFD5] bg-white p-7 transition-colors hover:border-[#A47E4F]"
               >
                 <span
                   className="text-xs font-semibold text-[#8E6A3F]"
                   style={{ fontFamily: "var(--font-demo-mono), monospace" }}
                 >
-                  /{item.code}
+                  /{service.code}
                 </span>
                 <h3
                   className="mt-3 text-xl font-semibold text-[#181615]"
                   style={{ fontFamily: "var(--font-demo-serif), serif" }}
                 >
-                  {item.title}
+                  {service.title}
                 </h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#5C544B]">
-                  {item.description}
+                <p className="mt-3 text-sm leading-relaxed text-[#6E655B]">
+                  {service.description}
                 </p>
               </div>
             ))}
@@ -387,13 +388,13 @@ export default function IdeesInteriorGalleryPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#8E6A3F]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Why Choose Idees Interior Gallery
+              Why Choose Designit
             </p>
             <h2
               className="mt-3 text-3xl font-semibold tracking-tight text-[#181615] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Scale, Authenticity &amp; Guided Material Selection.
+              Single-Point Accountability From Concept To Key Handover.
             </h2>
           </div>
 
@@ -415,7 +416,7 @@ export default function IdeesInteriorGalleryPage() {
                     >
                       {item.title}
                     </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-[#5C544B]">
+                    <p className="mt-2 text-sm leading-relaxed text-[#6E655B]">
                       {item.detail}
                     </p>
                   </div>
@@ -441,12 +442,12 @@ export default function IdeesInteriorGalleryPage() {
                 className="mt-3 text-3xl font-semibold tracking-tight text-[#181615] sm:text-4xl"
                 style={{ fontFamily: "var(--font-demo-serif), serif" }}
               >
-                4.4 Stars Across 148+ Verified Surat Ratings.
+                4.9 Stars Across Pune Interior &amp; Commercial Projects.
               </h2>
             </div>
             <div className="inline-flex items-center gap-2 rounded-xl border border-[#E5DFD5] bg-white px-4 py-2.5 text-sm font-semibold text-[#181615]">
               <Star className="h-4 w-4 fill-[#A47E4F] text-[#A47E4F]" />
-              <span>Verified Justdial &amp; Magicpin Reviews</span>
+              <span>Verified Justdial Rating</span>
             </div>
           </div>
 
@@ -467,7 +468,7 @@ export default function IdeesInteriorGalleryPage() {
                     &ldquo;{review.quote}&rdquo;
                   </p>
                 </div>
-                <p className="mt-6 border-t border-[#EFEAE2] pt-4 text-xs font-medium text-[#6E655B]">
+                <p className="mt-6 border-t border-[#EFEAE0] pt-4 text-xs font-medium text-[#6E655B]">
                   {review.source}
                 </p>
               </div>
@@ -484,54 +485,53 @@ export default function IdeesInteriorGalleryPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#8E6A3F]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Showroom Inquiry
+              Project Consultation
             </p>
             <h2
               className="text-3xl font-semibold tracking-tight text-[#181615] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Visit Idees Interior Gallery Near Sosyo Circle, Surat.
+              Discuss Your Space With Designit In Bavdhan, Pune.
             </h2>
-            <p className="text-sm leading-relaxed text-[#5C544B]">
-              Call our showroom desk or book a material selection walkthrough for
-              architectural hardware, veneers, laminates, or residential project quotes.
+            <p className="text-sm leading-relaxed text-[#6E655B]">
+              Call directly or submit your floor plan requirements to arrange a site
+              walkthrough, 3D concept review, and transparent turnkey quotation.
             </p>
 
             <div className="space-y-4 pt-2">
               <div className="flex items-start gap-3.5 rounded-2xl border border-[#E5DFD5] bg-[#FAF8F5] p-4">
-                <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#A47E4F]" />
+                <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#8E6A3F]" />
                 <div className="text-sm">
-                  <p className="font-semibold text-[#181615]">Showroom Address</p>
-                  <p className="mt-1 leading-relaxed text-[#5C544B]">
-                    25, 26, Navjivan Industrial Estate, Cross Road BRTS Road, Near
-                    Unique Hospital, Near Sosyo Circle, Laxmi Nagar, Udhna-Magdalla Road,
-                    Surat, Gujarat 395001
+                  <p className="font-semibold text-[#181615]">Studio Address</p>
+                  <p className="mt-1 leading-relaxed text-[#6E655B]">
+                    Atharava Bliss, Near Karnataka Bank, Patil Nagar, Bavdhan Khurd,
+                    Pune, Maharashtra 411021
                   </p>
                 </div>
               </div>
 
               <div className="flex items-start gap-3.5 rounded-2xl border border-[#E5DFD5] bg-[#FAF8F5] p-4">
-                <Clock className="mt-0.5 h-5 w-5 shrink-0 text-[#A47E4F]" />
+                <Phone className="mt-0.5 h-5 w-5 shrink-0 text-[#8E6A3F]" />
                 <div className="text-sm">
-                  <p className="font-semibold text-[#181615]">Showroom Hours</p>
-                  <p className="mt-1 text-[#5C544B]">Mon – Sat: 10:00 AM – 8:00 PM</p>
-                  <p className="text-[#6E655B]">Call +91 96878 31314 for appointments</p>
+                  <p className="font-semibold text-[#181615]">Direct Phone Lines</p>
+                  <p className="mt-1 text-[#6E655B]">Primary: +91 98901 23735</p>
+                  <p className="text-[#6E655B]">Alternate: +91 87924 99611</p>
                 </div>
               </div>
 
               <div className="flex flex-wrap gap-3 pt-2">
                 <a
-                  href="tel:+919687831314"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#181615] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#F7F4EF] hover:bg-[#A47E4F] transition-colors"
+                  href="tel:+919890123735"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#181615] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white hover:bg-[#A47E4F] transition-colors"
                 >
                   <Phone className="h-4 w-4" />
-                  <span>+91 96878 31314</span>
+                  <span>+91 98901 23735</span>
                 </a>
                 <a
                   href={MAPS_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-[#E5DFD5] bg-white px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#181615] hover:bg-[#FAF8F5] transition-colors"
+                  className="inline-flex items-center gap-2 rounded-xl border border-[#E5DFD5] bg-white px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#181615] hover:bg-[#F5F1EA] transition-colors"
                 >
                   <span>Open in Maps</span>
                   <ArrowUpRight className="h-4 w-4" />
@@ -542,15 +542,15 @@ export default function IdeesInteriorGalleryPage() {
 
           <div className="lg:col-span-7">
             <DemoInquiryForm
-              businessName="Idees Interior Gallery"
-              phone="+91 96878 31314"
-              submitLabel="Request Showroom Walkthrough"
+              businessName="Designit Interior Designer"
+              phone="+91 98901 23735"
+              submitLabel="Request Design Quote"
               serviceOptions={[
-                "Architectural Hardware (Hettich / Dorset / Enox)",
-                "Veneers, Laminates & Acrylic Sheets",
-                "Sliding Wardrobe Systems",
-                "Digital Locks & Smart Access",
-                "Architect / Bulk Project Quotation",
+                "Residential Home / Apartment Interiors",
+                "Modular Kitchen & Custom Woodwork",
+                "Corporate Office & Glass Partitions",
+                "Retail Showroom / Salon / Play School",
+                "2D Drafting & 3D Interior Design",
               ]}
               theme="stone"
             />
@@ -559,7 +559,7 @@ export default function IdeesInteriorGalleryPage() {
       </section>
 
       <footer className="border-t border-[#E5DFD5] py-8 text-center text-xs text-[#6E655B]">
-        <p>Idees Interior Gallery · Udhna-Magdalla Road, Near Sosyo Circle, Surat, Gujarat</p>
+        <p>Designit Interior Designer · Designit Intratech Services · Bavdhan, Pune</p>
       </footer>
     </div>
   );

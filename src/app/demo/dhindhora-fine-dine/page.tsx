@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import {
   ArrowUpRight,
+  CalendarCheck,
   Clock,
-  Coffee,
   Leaf,
   MapPin,
   Phone,
@@ -15,102 +15,102 @@ import { DemoInquiryForm } from "@/components/demo/DemoInquiryForm";
 
 export const metadata: Metadata = {
   title:
-    "The Aigiri Cafe | Pure Nandini Ghee South Indian Dining & Filter Coffee in Mysuru",
+    "Dhindhora Fine Dine | Pure-Veg Fine Dining & Banquet Halls in Chowk, Lucknow",
   description:
-    "The Aigiri Cafe near Apollo Hospital in Saraswathipuram & Kuvempunagar, Mysuru serves pure-vegetarian South Indian tiffins, ghee pudi masala dosa, idlis, and filter coffee.",
+    "Dhindhora Fine Dine at Bishambar Mansion, Khun Khun Ji Road, Chowk, Lucknow offers pure-vegetarian North Indian, Awadhi, and Chinese dining plus two private party & banquet halls.",
 };
 
-const SPECIALTIES = [
+const OFFERINGS = [
   {
     code: "01",
-    title: "Ghee Pudi Masala Dosa",
+    title: "Signature North Indian & Awadhi Mains",
     description:
-      "Crisp golden South Indian dosas roasted in pure Nandini ghee and finished with aromatic house-ground gunpowder pudi and traditional chutneys.",
+      "Rich pure-vegetarian classics crafted for family dinners, featuring guest favorites such as Tiranga Paneer, Paneer Lababdar, and Peas Pulao.",
   },
   {
     code: "02",
-    title: "Steamed Idli & Ghee Pudi Tiffins",
+    title: "Indo-Chinese & Sizzling Starters",
     description:
-      "Soft, pillowy steamed idlis, vadas, and morning tiffin plates served piping hot with comforting lentil sambar and fresh coconut chutney.",
+      "Crowd-pleasing soups, Chilli Paneer Gravy, Angaara Noodles, and Hakka Noodles prepared fresh for casual evenings and group tables.",
   },
   {
     code: "03",
-    title: "Bisi Bele Bath & Comfort Meals",
+    title: "100% Pure-Vegetarian Dining",
     description:
-      "Wholesome Karnataka heritage rice dishes, bisi bele bath, and pure-vegetarian family meals crafted with balanced spices and pure ghee.",
+      "Dedicated pure-veg kitchen spanning North Indian, Chinese, Continental, and South Indian selections around Rs. 1,000 for two.",
   },
   {
     code: "04",
-    title: "Authentic Mysuru Filter Coffee",
+    title: "Banquet & Party Hall 1 & Hall 2",
     description:
-      "Slow-brewed South Indian decoction coffee served frothy in traditional davara tumblers from morning opening until night.",
+      "Two dedicated indoor celebration halls in Chowk hosting 30 to 200 guests for birthdays, anniversaries, and pre-wedding functions.",
   },
   {
     code: "05",
-    title: "100% Pure-Vegetarian Kitchen",
+    title: "In-House Catering & Event Decor",
     description:
-      "Dedicated vegetarian kitchen focused on clean ingredients, pure Nandini ghee preparations, and dependable family dining standards.",
+      "Turnkey banquet packages combining customized multi-cuisine vegetarian menus with festive stage and hall decor.",
   },
   {
     code: "06",
-    title: "Family Dine-In & Quick Takeaways",
+    title: "Family Dine-In & Takeaway",
     description:
-      "Welcoming neighborhood cafe seating near Apollo Hospital ideal for early breakfasts, casual lunches, and evening coffee catch-ups.",
+      "Spacious 1st and 2nd floor seating in Bishambar Mansion open daily from 12:00 PM to 11:00 PM for lunch, dinner, and takeaways.",
   },
 ];
 
 const DIFFERENTIATORS = [
   {
     icon: Leaf,
-    title: "Prepared With Pure Nandini Ghee",
+    title: "100% Pure-Vegetarian Multi-Cuisine Kitchen",
     detail:
-      "Every signature dosa, idli, and traditional dish stays true to Karnataka flavors by using pure Nandini ghee and fresh local ingredients.",
+      "Thoughtfully curated vegetarian dining across North Indian, Awadhi, Chinese, and Continental dishes ideal for multi-generational Lucknow families.",
   },
   {
-    icon: Coffee,
-    title: "Early 7:00 AM Breakfast To 10:30 PM Dinner",
+    icon: CalendarCheck,
+    title: "Two Private Banquet Halls In Central Chowk",
     detail:
-      "Open daily across breakfast, lunch, evening tiffin, and dinner hours so Mysuru locals and travelers can drop in anytime.",
+      "Conveniently host intimate 30-guest family dinners or up to 200-guest celebrations with in-house catering and event styling.",
   },
   {
     icon: Users,
-    title: "Saraswathipuram & Kuvempunagar Landmark",
+    title: "Prime Bishambar Mansion Location",
     detail:
-      "Conveniently situated near Apollo Hospital at the Saraswathipuram–Kuvempunagar junction with approachable dining around Rs. 800 for two.",
+      "Easily reachable on Khun Khun Ji Road near Machchhi Bhavan in historic Chowk with comfortable 1st and 2nd floor seating.",
   },
   {
     icon: Sparkles,
-    title: "2,700+ Local Ratings Across Mysuru",
+    title: "1,800+ Local Customer Ratings",
     detail:
-      "A beloved neighborhood favorite backed by over 2,000 Swiggy Dineout/Google ratings and 2,700+ Justdial customer reviews.",
+      "Backed by over 1,800 ratings on Justdial (4.1/5) and active Swiggy Dineout & Magicpin bookings across Old Lucknow.",
   },
 ];
 
 const GUEST_REVIEWS = [
   {
-    category: "Signature Ghee Pudi Classics",
+    category: "Warm Family Dining Ambiance",
     quote:
-      "Diners repeatedly recommend the ghee pudi masala dosa, soft idlis, bisi bele bath, and aromatic filter coffee made with pure Nandini ghee.",
-    source: "Mysuru Diner Review Summary",
+      "Guests highlight the pleasant interior decor, clean seating layout, and welcoming space suited for family lunches and evening celebrations.",
+    source: "Justdial & Magicpin Review Summary",
   },
   {
-    category: "Clean Family Atmosphere",
+    category: "Celebration & Banquet Convenience",
     quote:
-      "Guests appreciate the warm, welcoming cafe atmosphere near Apollo Hospital, consistent taste quality, and friendly counter service.",
-    source: "Justdial & Swiggy Dineout Feedback",
+      "Families in Chowk appreciate having Hall 1 and Hall 2 right above the restaurant for birthdays, ring ceremonies, and group dinners.",
+    source: "Lucknow Event Feedback",
   },
   {
-    category: "2,700+ Local Reviews",
+    category: "4.1 Stars · 1,800+ Local Reviews",
     quote:
-      "Maintains strong 4.1 to 4.5 ratings across 2,000+ Dineout ratings and 2,700+ Justdial reviews as a go-to South Indian spot in Mysuru.",
+      "Maintains a 4.1 rating across more than 1,800 Justdial ratings as a trusted pure-veg restaurant and party venue in Chowk, Lucknow.",
     source: "Verified Directory Benchmark",
   },
 ];
 
 const MAPS_URL =
-  "https://www.google.com/maps/search/?api=1&query=The+Aigiri+Cafe+Apollo+Hospital+Saraswathipuram+Kuvempunagar+Mysuru";
+  "https://www.google.com/maps/search/?api=1&query=Dhindhora+Fine+Dine+Bishambar+Mansion+Khun+Khun+Ji+Road+Chowk+Lucknow";
 
-export default function TheAigiriCafePage() {
+export default function DhindhoraFineDinePage() {
   return (
     <div
       className="min-h-screen bg-[#0E1611] text-[#F5EFE6] antialiased selection:bg-[#C89B54] selection:text-[#111A14]"
@@ -124,22 +124,22 @@ export default function TheAigiriCafePage() {
               className="text-2xl font-semibold tracking-tight text-[#F5EFE6]"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              The Aigiri Cafe
+              Dhindhora Fine Dine
             </span>
             <span
               className="text-[10px] uppercase tracking-[0.22em] text-[#C89B54]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Saraswathipuram · Kuvempunagar · Mysuru
+              Khun Khun Ji Road · Chowk · Lucknow
             </span>
           </a>
 
           <nav className="hidden items-center gap-8 text-xs font-medium uppercase tracking-[0.16em] text-[#B6C4B8] md:flex">
             <a href="#about" className="hover:text-[#F5EFE6] transition-colors">
-              Story
+              About
             </a>
             <a href="#services" className="hover:text-[#F5EFE6] transition-colors">
-              Menu
+              Menu &amp; Halls
             </a>
             <a href="#why-us" className="hover:text-[#F5EFE6] transition-colors">
               Highlights
@@ -153,11 +153,11 @@ export default function TheAigiriCafePage() {
           </nav>
 
           <a
-            href="tel:+918861536905"
+            href="tel:+919305651059"
             className="inline-flex items-center gap-2 rounded-xl bg-[#C89B54] px-4 py-2.5 text-xs font-semibold text-[#111A14] hover:bg-[#D9B170] transition-colors"
           >
             <Phone className="h-3.5 w-3.5" />
-            <span>+91 88615 36905</span>
+            <span>+91 93056 51059</span>
           </a>
         </div>
       </header>
@@ -169,21 +169,23 @@ export default function TheAigiriCafePage() {
           <div className="lg:col-span-7 flex flex-col justify-center">
             <div className="mb-6 inline-flex w-fit items-center gap-2.5 rounded-full border border-[#C89B54]/30 bg-[#17231B] px-4 py-1.5 text-xs font-medium text-[#E6DEC8]">
               <Star className="h-3.5 w-3.5 fill-[#C89B54] text-[#C89B54]" />
-              <span>4.5 / 5 Rating · 2,700+ Reviews · Mysuru, Karnataka</span>
+              <span>4.1 / 5 Rating · 1,800+ Reviews · Pure-Veg Fine Dine &amp; Banquets</span>
             </div>
 
             <h1
               className="text-4xl font-semibold leading-[1.08] tracking-tight text-[#F5EFE6] sm:text-6xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Pure Nandini Ghee{" "}
-              <span className="italic text-[#C89B54]">South Indian Craft</span> In Mysuru.
+              Pure-Vegetarian{" "}
+              <span className="italic text-[#C89B54]">Fine Dining &amp; Celebrations</span>{" "}
+              In Chowk, Lucknow.
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#B6C4B8] sm:text-lg">
-              Located near Apollo Hospital on the Saraswathipuram–Kuvempunagar corridor,
-              The Aigiri Cafe serves crisp ghee pudi masala dosas, soft idlis, bisi bele
-              bath, and freshly brewed Mysuru filter coffee from 7:00 AM daily.
+              Set across the 1st and 2nd floors of Bishambar Mansion on Khun Khun Ji Road,
+              Dhindhora Fine Dine brings Lucknow families together for North Indian,
+              Awadhi, and Indo-Chinese dining alongside private event halls for 30 to 200
+              guests.
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-4">
@@ -191,15 +193,15 @@ export default function TheAigiriCafePage() {
                 href="#contact"
                 className="inline-flex items-center gap-2 rounded-xl bg-[#C89B54] px-7 py-3.5 text-sm font-semibold text-[#111A14] hover:bg-[#D9B170] transition-colors"
               >
-                <span>Plan a Table or Group Order</span>
+                <span>Reserve Table Or Banquet Hall</span>
                 <ArrowUpRight className="h-4 w-4" />
               </a>
               <a
-                href="tel:+918861536905"
-                className="inline-flex items-center gap-2 rounded-xl border border-[#C89B54]/35 bg-[#17231B] px-6 py-3.5 text-sm font-semibold text-[#F5EFE6] hover:bg-[#1E2E24] transition-colors"
+                href="tel:+918470804805"
+                className="inline-flex items-center gap-2 rounded-xl border border-[#2D4234] bg-[#17231B] px-6 py-3.5 text-sm font-semibold text-[#F5EFE6] hover:border-[#C89B54]/50 transition-colors"
               >
                 <Phone className="h-4 w-4 text-[#C89B54]" />
-                <span>Call +91 88615 36905</span>
+                <span>Events: +91 84708 04805</span>
               </a>
             </div>
 
@@ -209,10 +211,10 @@ export default function TheAigiriCafePage() {
                   className="text-2xl font-semibold text-[#F5EFE6] sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-serif), serif" }}
                 >
-                  4.5 / 5
+                  1,800+
                 </p>
-                <p className="mt-1 text-xs uppercase tracking-wider text-[#92A696]">
-                  Diner Rating
+                <p className="mt-1 text-xs uppercase tracking-wider text-[#8CA090]">
+                  Local Ratings
                 </p>
               </div>
               <div>
@@ -220,10 +222,10 @@ export default function TheAigiriCafePage() {
                   className="text-2xl font-semibold text-[#F5EFE6] sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-serif), serif" }}
                 >
-                  2,700+
+                  30 – 200
                 </p>
-                <p className="mt-1 text-xs uppercase tracking-wider text-[#92A696]">
-                  Local Reviews
+                <p className="mt-1 text-xs uppercase tracking-wider text-[#8CA090]">
+                  Banquet Capacity
                 </p>
               </div>
               <div>
@@ -233,28 +235,28 @@ export default function TheAigiriCafePage() {
                 >
                   100% Veg
                 </p>
-                <p className="mt-1 text-xs uppercase tracking-wider text-[#92A696]">
-                  Pure Nandini Ghee
+                <p className="mt-1 text-xs uppercase tracking-wider text-[#8CA090]">
+                  Fine Dine Kitchen
                 </p>
               </div>
             </div>
           </div>
 
           <div className="lg:col-span-5 flex items-center">
-            <div className="w-full rounded-3xl border border-[#C89B54]/25 bg-[#17231B] p-8 shadow-2xl">
-              <div className="flex items-center justify-between border-b border-[#C89B54]/20 pb-5">
+            <div className="w-full rounded-3xl border border-[#C89B54]/25 bg-[#17231B] p-8">
+              <div className="flex items-center justify-between border-b border-[#2D4234] pb-5">
                 <div>
                   <p
                     className="text-xs uppercase tracking-[0.2em] text-[#C89B54]"
                     style={{ fontFamily: "var(--font-demo-mono), monospace" }}
                   >
-                    House Favorites
+                    Dining &amp; Venues
                   </p>
                   <h2
                     className="mt-1 text-xl font-semibold text-[#F5EFE6]"
                     style={{ fontFamily: "var(--font-demo-serif), serif" }}
                   >
-                    Daily Tiffin &amp; Coffee Menu
+                    Chowk Family Hospitality
                   </h2>
                 </div>
                 <UtensilsCrossed className="h-6 w-6 text-[#C89B54]" />
@@ -263,43 +265,38 @@ export default function TheAigiriCafePage() {
               <div className="mt-6 space-y-4">
                 {[
                   {
-                    title: "Ghee Pudi Masala Dosa",
-                    meta: "Crisp dosa finished with pure Nandini ghee & spiced pudi",
+                    title: "Pure-Veg Multi-Cuisine Menu",
+                    meta: "North Indian, Awadhi, Indo-Chinese, Continental & South Indian",
                   },
                   {
-                    title: "Ghee Pudi Idli & Vada",
-                    meta: "Freshly steamed tiffins with hot sambar and chutneys",
+                    title: "Two Indoor Party & Banquet Halls",
+                    meta: "Hall 1 & Hall 2 for birthdays, anniversaries & pre-wedding events",
                   },
                   {
-                    title: "Bisi Bele Bath & Meals",
-                    meta: "Traditional Karnataka comfort plates served all day",
+                    title: "Guest Favorite Plates",
+                    meta: "Tiranga Paneer, Paneer Lababdar, Chilli Paneer & Brownie Shakes",
                   },
                   {
-                    title: "Mysuru Filter Coffee",
-                    meta: "Aromatic decoction brew poured fresh from 7:00 AM – 10:30 PM",
+                    title: "Open Daily In Old Lucknow",
+                    meta: "12:00 PM – 11:00 PM · Approx. Rs. 1,000 for two",
                   },
                 ].map((item) => (
                   <div
                     key={item.title}
-                    className="flex items-start justify-between gap-4 rounded-2xl border border-[#2D4234] bg-[#0E1611] px-4 py-3.5"
+                    className="flex items-start gap-3.5 rounded-2xl border border-[#2D4234] bg-[#0E1611] px-4 py-3.5"
                   >
+                    <Leaf className="mt-0.5 h-5 w-5 shrink-0 text-[#C89B54]" />
                     <div>
                       <p className="text-sm font-semibold text-[#F5EFE6]">{item.title}</p>
-                      <p className="mt-0.5 text-xs text-[#92A696]">{item.meta}</p>
+                      <p className="mt-0.5 text-xs text-[#8CA090]">{item.meta}</p>
                     </div>
-                    <span
-                      className="shrink-0 text-[11px] uppercase tracking-wider text-[#C89B54]"
-                      style={{ fontFamily: "var(--font-demo-mono), monospace" }}
-                    >
-                      Fresh
-                    </span>
                   </div>
                 ))}
               </div>
 
-              <div className="mt-6 rounded-2xl border border-[#C89B54]/25 bg-[#0E1611] p-4 text-xs leading-relaxed text-[#E6DEC8]">
-                Near Apollo Hospital, Saraswathipuram / Kuvempunagar, Mysuru, Karnataka
-                570009
+              <div className="mt-6 rounded-2xl border border-[#C89B54]/25 bg-[#0E1611] p-4 text-xs leading-relaxed text-[#D8CBB0]">
+                313/54, 1st &amp; 2nd Floor, Bishambar Mansion, Khun Khun Ji Road, Chowk,
+                Near Machchhi Bhavan, Lucknow 226003
               </div>
             </div>
           </div>
@@ -314,27 +311,27 @@ export default function TheAigiriCafePage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#C89B54]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              About The Cafe
+              Our Hospitality
             </p>
             <h2
               className="mt-3 text-3xl font-semibold tracking-tight text-[#F5EFE6] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Authentic Karnataka Flavors Crafted For Families &amp; Morning Regulars.
+              A Warm Pure-Veg Gathering Place In The Heart Of Chowk.
             </h2>
           </div>
 
           <div className="lg:col-span-7 space-y-5 text-base leading-relaxed text-[#B6C4B8]">
             <p>
-              Set along the bustling Saraswathipuram and Kuvempunagar stretch near Apollo
-              Hospital, The Aigiri Cafe has earned a loyal following across Mysuru as a
-              warm, dependable pure-vegetarian cafe and family restaurant.
+              Located at Bishambar Mansion on Khun Khun Ji Road near Machchhi Bhavan,
+              Dhindhora Fine Dine pairs welcoming indoor family dining with dedicated
+              banquet spaces tailored for Old Lucknow&apos;s social celebrations.
             </p>
             <p>
-              By preparing signature dosas, idlis, and traditional dishes exclusively with
-              pure Nandini ghee alongside aromatic filter coffee, the kitchen brings
-              timeless South Indian hospitality to quick morning stops and relaxed family
-              dinners alike.
+              From everyday lunches and weekend family dinners to birthday gatherings,
+              anniversaries, and pre-wedding functions of up to 200 guests, our in-house
+              kitchen and event team deliver dependable pure-vegetarian hospitality under
+              one roof.
             </p>
           </div>
         </div>
@@ -348,21 +345,21 @@ export default function TheAigiriCafePage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#C89B54]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Menu &amp; Dining
+              Dining &amp; Banquet Offerings
             </p>
             <h2
               className="mt-3 text-3xl font-semibold tracking-tight text-[#F5EFE6] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Traditional Tiffins, Heritage Meals &amp; Filter Coffee.
+              Signature Vegetarian Dishes &amp; Private Celebration Halls.
             </h2>
           </div>
 
           <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {SPECIALTIES.map((item) => (
+            {OFFERINGS.map((item) => (
               <div
                 key={item.code}
-                className="rounded-2xl border border-[#2D4234] bg-[#17231B] p-7 transition-colors hover:border-[#C89B54]"
+                className="rounded-2xl border border-[#2D4234] bg-[#17231B] p-7 transition-colors hover:border-[#C89B54]/60"
               >
                 <span
                   className="text-xs font-semibold text-[#C89B54]"
@@ -393,13 +390,13 @@ export default function TheAigiriCafePage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#C89B54]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Why Guests Return
+              Why Guests Choose Us
             </p>
             <h2
               className="mt-3 text-3xl font-semibold tracking-tight text-[#F5EFE6] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Pure Ingredients, Warm Service &amp; Everyday Mysuru Value.
+              Designed For Everyday Family Meals &amp; Milestone Events.
             </h2>
           </div>
 
@@ -409,7 +406,7 @@ export default function TheAigiriCafePage() {
               return (
                 <div
                   key={item.title}
-                  className="flex gap-5 rounded-2xl border border-[#2D4234] bg-[#0E1611] p-7"
+                  className="flex gap-5 rounded-2xl border border-[#2D4234] bg-[#17231B] p-7"
                 >
                   <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#C89B54]/15 text-[#C89B54]">
                     <Icon className="h-6 w-6" />
@@ -441,18 +438,18 @@ export default function TheAigiriCafePage() {
                 className="text-xs font-semibold uppercase tracking-[0.22em] text-[#C89B54]"
                 style={{ fontFamily: "var(--font-demo-mono), monospace" }}
               >
-                Guest Feedback
+                Guest Reviews
               </p>
               <h2
                 className="mt-3 text-3xl font-semibold tracking-tight text-[#F5EFE6] sm:text-4xl"
                 style={{ fontFamily: "var(--font-demo-serif), serif" }}
               >
-                Trusted Across 2,700+ Mysuru Reviews.
+                Trusted By Over 1,800 Diners Across Lucknow.
               </h2>
             </div>
             <div className="inline-flex items-center gap-2 rounded-xl border border-[#C89B54]/30 bg-[#17231B] px-4 py-2.5 text-sm font-semibold text-[#F5EFE6]">
               <Star className="h-4 w-4 fill-[#C89B54] text-[#C89B54]" />
-              <span>Verified Justdial &amp; Dineout Reviews</span>
+              <span>Verified Justdial &amp; Magicpin Rating</span>
             </div>
           </div>
 
@@ -473,7 +470,7 @@ export default function TheAigiriCafePage() {
                     &ldquo;{review.quote}&rdquo;
                   </p>
                 </div>
-                <p className="mt-6 border-t border-[#2D4234] pt-4 text-xs font-medium text-[#92A696]">
+                <p className="mt-6 border-t border-[#2D4234] pt-4 text-xs font-medium text-[#8CA090]">
                   {review.source}
                 </p>
               </div>
@@ -490,65 +487,58 @@ export default function TheAigiriCafePage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#C89B54]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Visit &amp; Inquiries
+              Tables &amp; Banquets
             </p>
             <h2
               className="text-3xl font-semibold tracking-tight text-[#F5EFE6] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Dine With Us In Saraswathipuram, Mysuru.
+              Visit Dhindhora Fine Dine In Chowk, Lucknow.
             </h2>
             <p className="text-sm leading-relaxed text-[#B6C4B8]">
-              Call the cafe directly for family table availability, morning tiffin
-              pickups, or bulk South Indian catering orders across Mysuru.
+              Reserve a family table or inquire about Hall 1 and Hall 2 packages for
+              birthdays, anniversaries, and custom pure-vegetarian event catering.
             </p>
 
             <div className="space-y-4 pt-2">
-              <div className="flex items-start gap-3.5 rounded-2xl border border-[#2D4234] bg-[#0E1611] p-4">
+              <div className="flex items-start gap-3.5 rounded-2xl border border-[#2D4234] bg-[#17231B] p-4">
                 <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#C89B54]" />
                 <div className="text-sm">
-                  <p className="font-semibold text-[#F5EFE6]">Cafe Location</p>
+                  <p className="font-semibold text-[#F5EFE6]">Restaurant Address</p>
                   <p className="mt-1 leading-relaxed text-[#B6C4B8]">
-                    Near Apollo Hospital, Saraswathipuram / Kuvempunagar, Mysuru,
-                    Karnataka 570009
+                    313/54, 1st &amp; 2nd Floor, Bishambar Mansion, Khun Khun Ji Road,
+                    Chowk, Near Machchhi Bhavan, Lucknow, Uttar Pradesh 226003
                   </p>
                 </div>
               </div>
 
-              <div className="flex items-start gap-3.5 rounded-2xl border border-[#2D4234] bg-[#0E1611] p-4">
+              <div className="flex items-start gap-3.5 rounded-2xl border border-[#2D4234] bg-[#17231B] p-4">
                 <Clock className="mt-0.5 h-5 w-5 shrink-0 text-[#C89B54]" />
                 <div className="text-sm">
-                  <p className="font-semibold text-[#F5EFE6]">Opening Hours</p>
-                  <p className="mt-1 text-[#B6C4B8]">Daily: 7:00 AM – 10:30 PM</p>
-                  <p className="text-[#92A696]">Pure Vegetarian · Approx. Rs. 800 for two</p>
+                  <p className="font-semibold text-[#F5EFE6]">Timings &amp; Booking Lines</p>
+                  <p className="mt-1 text-[#B6C4B8]">Daily: 12:00 PM – 11:00 PM</p>
+                  <p className="text-[#B6C4B8]">
+                    Dine-In: +91 93056 51059 · Banquets: +91 84708 04805
+                  </p>
                 </div>
               </div>
 
               <div className="flex flex-wrap gap-3 pt-2">
                 <a
-                  href="tel:+918861536905"
+                  href="tel:+919305651059"
                   className="inline-flex items-center gap-2 rounded-xl bg-[#C89B54] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#111A14] hover:bg-[#D9B170] transition-colors"
                 >
                   <Phone className="h-4 w-4" />
-                  <span>+91 88615 36905</span>
+                  <span>+91 93056 51059</span>
                 </a>
                 <a
                   href={MAPS_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-[#C89B54]/35 bg-[#0E1611] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#F5EFE6] hover:bg-[#17231B] transition-colors"
+                  className="inline-flex items-center gap-2 rounded-xl border border-[#2D4234] bg-[#17231B] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#F5EFE6] hover:border-[#C89B54]/50 transition-colors"
                 >
                   <span>Open in Maps</span>
                   <ArrowUpRight className="h-4 w-4" />
-                </a>
-                <a
-                  href="https://www.instagram.com/theaigiricafe/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-[#C89B54]/35 bg-[#0E1611] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#F5EFE6] hover:bg-[#17231B] transition-colors"
-                >
-                  <span>Instagram (@theaigiricafe)</span>
-                  <ArrowUpRight className="h-4 w-4 text-[#C89B54]" />
                 </a>
               </div>
             </div>
@@ -556,15 +546,15 @@ export default function TheAigiriCafePage() {
 
           <div className="lg:col-span-7">
             <DemoInquiryForm
-              businessName="The Aigiri Cafe"
-              phone="+91 88615 36905"
-              submitLabel="Request Table or Catering Inquiry"
+              businessName="Dhindhora Fine Dine"
+              phone="+91 93056 51059"
+              submitLabel="Request Reservation Or Banquet Quote"
               serviceOptions={[
-                "Family Table Reservation",
-                "Bulk Morning Tiffin / Breakfast Box",
-                "Group Dining & Celebration",
-                "Corporate South Indian Catering",
-                "Takeaway Order Inquiry",
+                "Family Table Reservation (Pure-Veg)",
+                "Banquet Hall Booking (30–200 Guests)",
+                "Birthday / Anniversary Party Package",
+                "Pre-Wedding Function & In-House Catering",
+                "Group Takeaway / Bulk Order",
               ]}
               theme="botanical"
             />
@@ -572,8 +562,8 @@ export default function TheAigiriCafePage() {
         </div>
       </section>
 
-      <footer className="border-t border-[#C89B54]/20 py-8 text-center text-xs text-[#92A696]">
-        <p>The Aigiri Cafe · Saraswathipuram &amp; Kuvempunagar, Mysuru 570009</p>
+      <footer className="border-t border-[#C89B54]/20 py-8 text-center text-xs text-[#8CA090]">
+        <p>Dhindhora Fine Dine · Bishambar Mansion, Chowk · Lucknow, Uttar Pradesh</p>
       </footer>
     </div>
   );

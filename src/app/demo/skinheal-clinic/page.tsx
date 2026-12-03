@@ -8,109 +8,109 @@ import {
   Phone,
   ShieldCheck,
   Sparkles,
-  Stethoscope,
   Star,
+  Stethoscope,
 } from "lucide-react";
 import { DemoInquiryForm } from "@/components/demo/DemoInquiryForm";
 
 export const metadata: Metadata = {
   title:
-    "Grover Dental Clinic | Four Generations of Dental Care in Adarsh Nagar & Raja Park, Jaipur",
+    "Skinheal Clinic | Dr. Ankush Ajbani (MD Dermatology) · Skin, Hair & Laser Care in Gotri, Vadodara",
   description:
-    "Established in 1948, Grover Dental Clinic in Adarsh Nagar and Raja Park, Jaipur offers dental implants, braces, clear aligners, single-visit RCT, and restorative dentistry.",
+    "Skinheal Clinic led by Dr. Ankush Ajbani (MBBS, MD Dermatology) in Gotri, Vadodara offers medical dermatology, laser hair reduction, pigmentation care, chemical peels, HydraFacial, and hair loss treatments.",
 };
 
 const TREATMENTS = [
   {
     code: "01",
-    title: "Dental Implants & Prosthodontics",
+    title: "Clinical & Medical Dermatology",
     description:
-      "Precision single-tooth and full-arch dental implants planned by MDS prosthodontic specialists for natural chewing function and long-term durability.",
+      "Evidence-based diagnosis and treatment for acne, chronic fungal infections, eczema, dermatitis, and recurring skin allergies with clear follow-up plans.",
   },
   {
     code: "02",
-    title: "Braces & Clear Aligners",
+    title: "Pigmentation & Tone Correction",
     description:
-      "Modern orthodontic alignment programs including clear aligner trays and ceramic or metal braces tailored for teens and working adults.",
+      "Targeted dermatological protocols for melasma, post-acne marks, sun damage, and uneven skin tone tailored to Indian skin phototypes.",
   },
   {
     code: "03",
-    title: "Single-Visit Root Canal Treatment",
+    title: "Laser Hair Reduction",
     description:
-      "Pain-free endodontic therapy designed to preserve natural teeth comfortably with sterilized instruments and calm chairside care.",
+      "Supervised medical-grade laser sessions designed for safe, progressive hair reduction across facial and body zones with minimal downtime.",
   },
   {
     code: "04",
-    title: "Wisdom Tooth & Surgical Extractions",
+    title: "Chemical Peels & HydraFacial",
     description:
-      "Carefully managed impacted wisdom tooth removals and gentle extractions backed by clear post-operative guidance.",
+      "Dermatologist-calibrated clinical peels and HydraFacial medi-facials that restore skin clarity, hydration, and barrier balance.",
   },
   {
     code: "05",
-    title: "Post & Core Crowns and Bridges",
+    title: "Hair Loss & Alopecia Care",
     description:
-      "Custom-fitted ceramic and zirconia crowns, bridges, and restorative work engineered for accurate bite comfort and natural aesthetics.",
+      "Root-cause scalp evaluation and structured medical therapy for hair thinning, pattern hair loss, dandruff, and nail disorders.",
   },
   {
     code: "06",
-    title: "Preventive & Family Dentistry",
+    title: "Skin Tag & Mole Removal",
     description:
-      "Comprehensive oral check-ups, ultrasonic scaling, tooth-colored fillings, and long-term preventive guidance across generations.",
+      "Precision in-clinic dermatological procedures for safe removal of benign skin tags, warts, and unwanted growths under sterile conditions.",
   },
 ];
 
 const DIFFERENTIATORS = [
   {
-    icon: Award,
-    title: "Serving Jaipur Since 1948",
+    icon: Stethoscope,
+    title: "Led By Dr. Ankush Ajbani (MD Dermatology)",
     detail:
-      "Founded by Dr. M.L. Grover and carried forward across four generations including Dr. K.D. Grover, Dr. Vandana Grover, Dr. Mihir Grover, Dr. Harshpreet Grover, and Dr. Ishan Grover.",
+      "Every consultation is personally guided by Dr. Ankush Ajbani (MBBS, M.D. Dermatology, Aesthetic Physician), combining clinical dermatology with aesthetic precision.",
   },
   {
     icon: ShieldCheck,
-    title: "Modern Sterilization & Pain-Free Protocols",
+    title: "Medical-Grade Sterility & Honest Protocols",
     detail:
-      "Patients consistently recognize the spotless clinical environment, sterilized instrumentation, and gentle execution during root canals and extractions.",
-  },
-  {
-    icon: Stethoscope,
-    title: "Two Central Jaipur Clinics",
-    detail:
-      "Conveniently accessible at Bees Dukan in Adarsh Nagar (Acharya Kriplani Marg) and Raja Park (Corner of Deepak Marg) for families across East and Central Jaipur.",
+      "Patients consistently value straightforward diagnoses, transparent medication schedules, and zero unnecessary add-on procedures.",
   },
   {
     icon: Sparkles,
-    title: "5.0-Star Reputation Across 1,100+ Reviews",
+    title: "Dermatology + Aesthetics Under One Roof",
     detail:
-      "One of Jaipur's most trusted dental practices, maintaining a 5.0-star rating across over 1,100 patient reviews on Google and Justdial.",
+      "Seamless care spanning everyday skin and hair disorders alongside advanced laser reduction, chemical peels, and medi-facial treatments.",
+  },
+  {
+    icon: Award,
+    title: "4.9-Star Rating Across 1,000+ Reviews",
+    detail:
+      "Recognized across Vadodara with a 4.9 out of 5 rating across 1,000+ verified patient reviews on Google and Justdial.",
   },
 ];
 
 const PATIENT_REVIEWS = [
   {
-    category: "Gentle & Pain-Free Procedures",
+    category: "Thorough Clinical Diagnosis",
     quote:
-      "Patients consistently praise the doctors for calm, unhurried consultations and painless root canal treatments, scaling, and wisdom tooth extractions.",
+      "Patients consistently praise Dr. Ankush Ajbani for listening patiently, explaining root causes clearly, and prescribing effective skin and hair regimens.",
     source: "Google & Justdial Review Summary",
   },
   {
-    category: "Four Generations of Trust",
+    category: "Visible Acne & Pigmentation Results",
     quote:
-      "Jaipur families highlight decades of multi-generational care, clear treatment explanations, and honest clinical recommendations without unnecessary procedures.",
-    source: "Jaipur Patient Feedback",
+      "Reviewers across Gotri and West Vadodara highlight steady, lasting improvements in acne, fungal infections, and uneven pigmentation without harsh routines.",
+    source: "Vadodara Patient Feedback",
   },
   {
-    category: "5.0 Stars · 1,100+ Verified Reviews",
+    category: "4.9 Stars · 1,000+ Verified Reviews",
     quote:
-      "Maintains a 5.0 out of 5 rating across 1,100+ local reviews recognizing pristine hygiene, modern dental equipment, and attentive clinical staff.",
+      "Maintains a 4.9 out of 5 rating across more than 1,000 patient reviews recognizing clinic hygiene, attentive staff, and dependable aesthetic care.",
     source: "Verified Directory Benchmark",
   },
 ];
 
 const MAPS_URL =
-  "https://www.google.com/maps/search/?api=1&query=Grover+Dental+Clinic+633+Acharya+Kriplani+Marg+Bees+Dukan+Adarsh+Nagar+Jaipur";
+  "https://www.google.com/maps/search/?api=1&query=Skinheal+Clinic+402+Krisil+Tower+Gotri+Main+Road+Vadodara";
 
-export default function GroverDentalClinicPage() {
+export default function SkinhealClinicPage() {
   return (
     <div
       className="min-h-screen bg-[#F5FAF9] text-[#0F2926] antialiased selection:bg-[#0D9488] selection:text-white"
@@ -124,19 +124,19 @@ export default function GroverDentalClinicPage() {
               className="text-2xl font-semibold tracking-tight text-[#0F2926]"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Grover Dental Clinic
+              Skinheal Clinic
             </span>
             <span
               className="text-[10px] uppercase tracking-[0.22em] text-[#0D9488]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Est. 1948 · Adarsh Nagar &amp; Raja Park · Jaipur
+              Dr. Ankush Ajbani · Gotri · Vadodara
             </span>
           </a>
 
           <nav className="hidden items-center gap-8 text-xs font-semibold uppercase tracking-[0.15em] text-[#355A55] md:flex">
             <a href="#about" className="hover:text-[#0F2926] transition-colors">
-              Heritage
+              About
             </a>
             <a href="#services" className="hover:text-[#0F2926] transition-colors">
               Treatments
@@ -153,11 +153,11 @@ export default function GroverDentalClinicPage() {
           </nav>
 
           <a
-            href="tel:+917041539054"
+            href="tel:+917777907223"
             className="inline-flex items-center gap-2 rounded-xl bg-[#0F2926] px-4 py-2.5 text-xs font-semibold text-white hover:bg-[#0D9488] transition-colors"
           >
             <Phone className="h-3.5 w-3.5" />
-            <span>+91 70415 39054</span>
+            <span>+91 77779 07223</span>
           </a>
         </div>
       </header>
@@ -169,21 +169,22 @@ export default function GroverDentalClinicPage() {
           <div className="lg:col-span-7 flex flex-col justify-center">
             <div className="mb-6 inline-flex w-fit items-center gap-2.5 rounded-full border border-[#CBE0DB] bg-white px-4 py-1.5 text-xs font-medium text-[#284743]">
               <Star className="h-3.5 w-3.5 fill-[#0D9488] text-[#0D9488]" />
-              <span>5.0 / 5 Rating · 1,100+ Reviews · Serving Jaipur Since 1948</span>
+              <span>4.9 / 5 Rating · 1,000+ Patient Reviews · Gotri, Vadodara</span>
             </div>
 
             <h1
               className="text-4xl font-semibold leading-[1.08] tracking-tight text-[#0F2926] sm:text-6xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Four Generations Of{" "}
-              <span className="italic text-[#0D9488]">Precision Dentistry</span> In Jaipur.
+              Evidence-Based{" "}
+              <span className="italic text-[#0D9488]">Skin, Hair &amp; Laser</span> Care
+              In Vadodara.
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#355A55] sm:text-lg">
-              Founded in 1948 and trusted by Jaipur families across Adarsh Nagar and Raja
-              Park, Grover Dental Clinic pairs specialist prosthodontics, implants,
-              aligners, and single-visit root canals with gentle clinical care.
+              Led by Dr. Ankush Ajbani (MBBS, MD Dermatology) at Krisil Tower on Gotri
+              Main Road, Skinheal Clinic delivers clinical dermatology, hair restoration,
+              laser reduction, and medical aesthetic treatments grounded in honest science.
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-4">
@@ -191,15 +192,15 @@ export default function GroverDentalClinicPage() {
                 href="#contact"
                 className="inline-flex items-center gap-2 rounded-xl bg-[#0F2926] px-7 py-3.5 text-sm font-semibold text-white hover:bg-[#0D9488] transition-colors"
               >
-                <span>Book an Appointment</span>
+                <span>Book Consultation</span>
                 <ArrowUpRight className="h-4 w-4" />
               </a>
               <a
-                href="tel:+919024717319"
+                href="tel:+917777907223"
                 className="inline-flex items-center gap-2 rounded-xl border border-[#B7D6CE] bg-white px-6 py-3.5 text-sm font-semibold text-[#0F2926] hover:bg-[#E7F4F1] transition-colors"
               >
                 <Phone className="h-4 w-4 text-[#0D9488]" />
-                <span>Call +91 90247 17319</span>
+                <span>Call +91 77779 07223</span>
               </a>
             </div>
 
@@ -209,7 +210,7 @@ export default function GroverDentalClinicPage() {
                   className="text-2xl font-semibold text-[#0F2926] sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-serif), serif" }}
                 >
-                  5.0 / 5
+                  4.9 / 5
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-[#4D6D68]">
                   Patient Rating
@@ -220,7 +221,7 @@ export default function GroverDentalClinicPage() {
                   className="text-2xl font-semibold text-[#0F2926] sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-serif), serif" }}
                 >
-                  1,100+
+                  1,000+
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-[#4D6D68]">
                   Verified Reviews
@@ -231,10 +232,10 @@ export default function GroverDentalClinicPage() {
                   className="text-2xl font-semibold text-[#0F2926] sm:text-3xl"
                   style={{ fontFamily: "var(--font-demo-serif), serif" }}
                 >
-                  Est. 1948
+                  MD Skin
                 </p>
                 <p className="mt-1 text-xs uppercase tracking-wider text-[#4D6D68]">
-                  4th Gen Legacy
+                  Specialist Led
                 </p>
               </div>
             </div>
@@ -254,7 +255,7 @@ export default function GroverDentalClinicPage() {
                     className="mt-1 text-xl font-semibold text-[#0F2926]"
                     style={{ fontFamily: "var(--font-demo-serif), serif" }}
                   >
-                    Multi-Specialty Dental Team
+                    Dermatology &amp; Aesthetic Center
                   </h2>
                 </div>
                 <Sparkles className="h-6 w-6 text-[#0D9488]" />
@@ -263,20 +264,20 @@ export default function GroverDentalClinicPage() {
               <div className="mt-6 space-y-4">
                 {[
                   {
-                    title: "4 Generations of Dental Specialists",
-                    meta: "Dr. K.D., Dr. Vandana, Dr. Mihir (MDS), Dr. Harshpreet & Dr. Ishan Grover",
+                    title: "Dr. Ankush Ajbani (MD Dermatology)",
+                    meta: "Consultant Dermatologist, Venereologist & Aesthetic Physician",
                   },
                   {
-                    title: "Implants, Braces & Clear Aligners",
-                    meta: "Specialist restorative, orthodontic, and prosthodontic care",
+                    title: "Clinical Skin, Hair & Nail Care",
+                    meta: "Acne, pigmentation, eczema, alopecia & chronic skin conditions",
                   },
                   {
-                    title: "Single-Visit Root Canal & Extractions",
-                    meta: "Comfort-focused procedures with high sterilization standards",
+                    title: "Laser, Peels & Medi-Facials",
+                    meta: "Laser hair reduction, chemical peels, HydraFacial & tag removal",
                   },
                   {
-                    title: "Open 7 Days in Central Jaipur",
-                    meta: "Mon–Sat: 9:30 AM – 1:30 PM & 5:30 PM – 8:00 PM · Sun: 11 AM – 1:30 PM",
+                    title: "Mon – Sat Consultation Slots",
+                    meta: "1:15 PM – 2:00 PM & 5:20 PM – 8:00 PM (Sat till 8:15 PM)",
                   },
                 ].map((item) => (
                   <div
@@ -293,8 +294,8 @@ export default function GroverDentalClinicPage() {
               </div>
 
               <div className="mt-6 rounded-2xl border border-[#CBE0DB] bg-[#EBF7F4] p-4 text-xs leading-relaxed text-[#284743]">
-                Adarsh Nagar: 633, Acharya Kriplani Marg, Bees Dukan · Raja Park: 362/1,
-                Corner of Deepak Marg, Jaipur 302004
+                402, Krisil Tower, Near Iscon Heights, Above Kotak Mahindra Bank, Gotri
+                Main Road, Gotri, Vadodara 390007
               </div>
             </div>
           </div>
@@ -315,21 +316,21 @@ export default function GroverDentalClinicPage() {
               className="mt-3 text-3xl font-semibold tracking-tight text-[#0F2926] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              A 75+ Year Jaipur Legacy Built On Honest Clinical Excellence.
+              Specialist Dermatology Rooted In Clarity, Precision &amp; Trust.
             </h2>
           </div>
 
           <div className="lg:col-span-7 space-y-5 text-base leading-relaxed text-[#355A55]">
             <p>
-              Originally established in 1948 by Dr. M.L. Grover, Grover Dental Clinic &amp;
-              Smile Improvement Centre has cared for multiple generations of Jaipur
-              households across Adarsh Nagar, Bees Dukan, and Raja Park.
+              Located at Krisil Tower on Gotri Main Road in Vadodara, Skinheal Clinic is
+              dedicated to diagnosing and treating complex skin, hair, and nail disorders
+              alongside medically supervised aesthetic care.
             </p>
             <p>
-              Today, a multidisciplinary family team led by senior doctors and fourth-generation
-              specialists combines conservative diagnosis, digital precision, and strict
-              sterilization protocols across implants, clear aligners, single-visit RCTs,
-              and comprehensive family dentistry.
+              Under the guidance of Dr. Ankush Ajbani (MBBS, M.D. Dermatology), every
+              patient receives an unhurried clinical evaluation, realistic treatment
+              timelines, and customized care spanning medical prescriptions, targeted
+              chemical peels, HydraFacials, and laser hair reduction.
             </p>
           </div>
         </div>
@@ -343,13 +344,13 @@ export default function GroverDentalClinicPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#0D9488]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Clinical Services
+              Dermatology &amp; Aesthetic Services
             </p>
             <h2
               className="mt-3 text-3xl font-semibold tracking-tight text-[#0F2926] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Comprehensive Dental &amp; Smile Care Under One Roof.
+              Comprehensive Care For Healthy Skin, Hair &amp; Nails.
             </h2>
           </div>
 
@@ -388,13 +389,13 @@ export default function GroverDentalClinicPage() {
               className="text-xs font-semibold uppercase tracking-[0.22em] text-[#0D9488]"
               style={{ fontFamily: "var(--font-demo-mono), monospace" }}
             >
-              Why Choose Grover Dental
+              Why Choose Skinheal Clinic
             </p>
             <h2
               className="mt-3 text-3xl font-semibold tracking-tight text-[#0F2926] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Legacy Trust Paired With Modern Specialist Dentistry.
+              Trusted Across Vadodara For Honest Clinical Outcomes.
             </h2>
           </div>
 
@@ -442,7 +443,7 @@ export default function GroverDentalClinicPage() {
                 className="mt-3 text-3xl font-semibold tracking-tight text-[#0F2926] sm:text-4xl"
                 style={{ fontFamily: "var(--font-demo-serif), serif" }}
               >
-                5.0 Stars Across 1,100+ Jaipur Patient Ratings.
+                4.9 Stars Across 1,000+ Vadodara Patient Ratings.
               </h2>
             </div>
             <div className="inline-flex items-center gap-2 rounded-xl border border-[#CBE0DB] bg-white px-4 py-2.5 text-sm font-semibold text-[#0F2926]">
@@ -491,24 +492,22 @@ export default function GroverDentalClinicPage() {
               className="text-3xl font-semibold tracking-tight text-[#0F2926] sm:text-4xl"
               style={{ fontFamily: "var(--font-demo-serif), serif" }}
             >
-              Visit Grover Dental Clinic In Adarsh Nagar Or Raja Park.
+              Visit Skinheal Clinic In Gotri, Vadodara.
             </h2>
             <p className="text-sm leading-relaxed text-[#4D6D68]">
-              Call the clinic desk directly or submit an appointment request for dental
-              implants, braces and clear aligners, root canals, or family oral care.
+              Call the clinic desk directly or submit an appointment request for clinical
+              dermatology, hair loss evaluation, laser hair reduction, or skin
+              rejuvenation sessions.
             </p>
 
             <div className="space-y-4 pt-2">
               <div className="flex items-start gap-3.5 rounded-2xl border border-[#D8E7E3] bg-[#F5FAF9] p-4">
                 <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#0D9488]" />
                 <div className="text-sm">
-                  <p className="font-semibold text-[#0F2926]">Jaipur Clinic Locations</p>
+                  <p className="font-semibold text-[#0F2926]">Clinic Address</p>
                   <p className="mt-1 leading-relaxed text-[#4D6D68]">
-                    Adarsh Nagar: 633, Acharya Kriplani Marg, Anand Puri, Bees Dukan,
-                    Jaipur 302004
-                  </p>
-                  <p className="mt-1 leading-relaxed text-[#4D6D68]">
-                    Raja Park: 362/1, Raja Park, Corner of Deepak Marg, Jaipur 302004
+                    402, Krisil Tower, Near Iscon Heights, Above Kotak Mahindra Bank,
+                    Gotri Main Road, Gotri, Vadodara, Gujarat 390007
                   </p>
                 </div>
               </div>
@@ -516,21 +515,23 @@ export default function GroverDentalClinicPage() {
               <div className="flex items-start gap-3.5 rounded-2xl border border-[#D8E7E3] bg-[#F5FAF9] p-4">
                 <Clock className="mt-0.5 h-5 w-5 shrink-0 text-[#0D9488]" />
                 <div className="text-sm">
-                  <p className="font-semibold text-[#0F2926]">Clinic Timings</p>
+                  <p className="font-semibold text-[#0F2926]">Consultation Timings</p>
                   <p className="mt-1 text-[#4D6D68]">
-                    Mon – Sat: 9:30 AM – 1:30 PM &amp; 5:30 PM – 8:00 PM
+                    Mon – Fri: 1:15 PM – 2:00 PM &amp; 5:20 PM – 8:00 PM
                   </p>
-                  <p className="text-[#4D6D68]">Sunday: 11:00 AM – 1:30 PM</p>
+                  <p className="text-[#4D6D68]">
+                    Saturday: 1:15 PM – 2:00 PM &amp; 5:20 PM – 8:15 PM · Sunday: Closed
+                  </p>
                 </div>
               </div>
 
               <div className="flex flex-wrap gap-3 pt-2">
                 <a
-                  href="tel:+917041539054"
+                  href="tel:+917777907223"
                   className="inline-flex items-center gap-2 rounded-xl bg-[#0F2926] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white hover:bg-[#0D9488] transition-colors"
                 >
                   <Phone className="h-4 w-4" />
-                  <span>+91 70415 39054</span>
+                  <span>+91 77779 07223</span>
                 </a>
                 <a
                   href={MAPS_URL}
@@ -542,12 +543,12 @@ export default function GroverDentalClinicPage() {
                   <ArrowUpRight className="h-4 w-4" />
                 </a>
                 <a
-                  href="https://www.instagram.com/grover.dental.clinic/"
+                  href="https://www.instagram.com/skinhealvadodara/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-xl border border-[#CBE0DB] bg-white px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#0F2926] hover:bg-[#EBF7F4] transition-colors"
                 >
-                  <span>Instagram (@grover.dental.clinic)</span>
+                  <span>Instagram (@skinhealvadodara)</span>
                   <ArrowUpRight className="h-4 w-4 text-[#0D9488]" />
                 </a>
               </div>
@@ -556,15 +557,15 @@ export default function GroverDentalClinicPage() {
 
           <div className="lg:col-span-7">
             <DemoInquiryForm
-              businessName="Grover Dental Clinic"
-              phone="+91 70415 39054"
-              submitLabel="Request Dental Appointment"
+              businessName="Skinheal Clinic"
+              phone="+91 77779 07223"
+              submitLabel="Request Skin Consultation"
               serviceOptions={[
-                "Dental Implants & Prosthodontics",
-                "Braces & Clear Aligners",
-                "Single-Visit Root Canal Treatment",
-                "Wisdom Tooth & Extraction Care",
-                "Preventive Check-Up & Scaling",
+                "Acne, Fungal & Clinical Dermatology",
+                "Pigmentation & Uneven Skin Tone",
+                "Laser Hair Reduction",
+                "Chemical Peels & HydraFacial",
+                "Hair Loss & Scalp Treatment",
               ]}
               theme="clinical"
             />
@@ -573,7 +574,10 @@ export default function GroverDentalClinicPage() {
       </section>
 
       <footer className="border-t border-[#CBE0DB] py-8 text-center text-xs text-[#5B7B76]">
-        <p>Grover Dental Clinic · Est. 1948 · Adarsh Nagar &amp; Raja Park, Jaipur</p>
+        <p>
+          Skinheal Clinic · Dr. Ankush Ajbani (MD Dermatology) · Gotri Main Road,
+          Vadodara
+        </p>
       </footer>
     </div>
   );
