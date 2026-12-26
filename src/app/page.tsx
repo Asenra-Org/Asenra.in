@@ -204,8 +204,8 @@ export default function HomePage() {
               </ShowcaseCard>
             </section>
 
-            <LogoMarquee />
             <ClientBrands />
+            <LogoMarquee />
 
             {/* Spotlight */}
             <section aria-label="Engineering standard" className="px-5 pt-[100px] md:pt-[120px]">

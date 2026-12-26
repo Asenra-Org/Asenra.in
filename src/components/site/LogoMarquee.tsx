@@ -61,7 +61,7 @@ const marks: { name: string; path: React.ReactNode }[] = [
 
 export function LogoMarquee() {
   return (
-    <section aria-label="Technology" className="mx-auto max-w-[1200px] px-5 pt-20 md:pt-24">
+    <section aria-label="Technology" className="mx-auto max-w-[1200px] px-5 pt-14 md:pt-16">
       <p className="text-center text-[15px] text-muted">
         Built on industry-standard edge &amp; web infrastructure:
       </p>
