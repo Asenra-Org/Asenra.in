@@ -87,11 +87,11 @@ export default function VerifyPage() {
       <div className="relative z-10 mx-auto w-full max-w-3xl px-6 md:px-10">
         <div className="flex items-center justify-between gap-4 border-b border-white/[0.07] pb-6">
           <Link
-            href="/careers"
+            href="/"
             className="group inline-flex items-center gap-2 text-sm text-white/45 transition-colors hover:text-white"
           >
             <ArrowLeft className="size-4 transition-transform group-hover:-translate-x-0.5" />
-            <span>Back to careers</span>
+            <span>Back to asenra.in</span>
           </Link>
 
           <Link

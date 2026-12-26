@@ -1,4 +1,4 @@
-import { LegalPage, type LegalSection } from "@/components/ui/LegalPage";
+import { LegalPage, type LegalSection } from "@/components/site/LegalPage";
 
 const sections: LegalSection[] = [
   {
@@ -26,8 +26,7 @@ const sections: LegalSection[] = [
 export default function PrivacyPage() {
   return (
     <LegalPage
-      eyebrow="Legal"
-      title="Privacy policy."
+      title="Privacy policy"
       updated="April 2026"
       sections={sections}
     />

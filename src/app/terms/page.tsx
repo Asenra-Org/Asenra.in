@@ -1,9 +1,9 @@
-import { LegalPage, type LegalSection } from "@/components/ui/LegalPage";
+import { LegalPage, type LegalSection } from "@/components/site/LegalPage";
 
 const sections: LegalSection[] = [
   {
     title: "Agreement to Terms",
-    content: "These Terms of Service constitute a legally binding agreement made between you, whether personally or on behalf of an entity ('you') and Asenra Labs Inc. ('we', 'us', or 'our'), concerning your access to and use of the asenra.in website as well as any other media form, media channel, mobile website or mobile application related, linked, or otherwise connected thereto."
+    content: "These Terms of Service constitute a legally binding agreement made between you, whether personally or on behalf of an entity ('you') and Asenra ('we', 'us', or 'our'), concerning your access to and use of the asenra.in website as well as any other media form, media channel, mobile website or mobile application related, linked, or otherwise connected thereto."
   },
   {
     title: "Intellectual Property Rights",
@@ -26,8 +26,7 @@ const sections: LegalSection[] = [
 export default function TermsPage() {
   return (
     <LegalPage
-      eyebrow="Legal"
-      title="Terms of service."
+      title="Terms of service"
       updated="April 2026"
       sections={sections}
     />

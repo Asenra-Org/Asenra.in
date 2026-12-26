@@ -1,52 +1,131 @@
-import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Instrument_Serif, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/ui/Navbar";
-import PremiumFooter from "@/components/ui/premium-footer";
-import CookieConsent from "@/components/ui/CookieConsent";
-import { AuthProvider } from "@/lib/auth";
-import { socialProfiles } from "@/components/ui/SocialLinks";
+import { site } from "@/components/site/site";
 
-const inter = Inter({ subsets: ["latin"] });
+const instrumentSerif = Instrument_Serif({
+  subsets: ["latin"],
+  weight: "400",
+  style: ["normal", "italic"],
+  variable: "--font-instrument",
+  display: "swap",
+});
+
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter-face",
+  display: "swap",
+});
+
+/* Monospace is only used by the internal tooling screens. */
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-mono-face",
+  display: "swap",
+});
+
+const title = "Asenra — High-Speed Websites & Web Apps Engineered to Rank";
+const description =
+  "Asenra designs and builds fast, SEO/GEO/AEO-ready static websites, dynamic sites with admin dashboards, and custom web apps on Astro, Next.js, Cloudflare and Firebase. Honest pricing from ₹3,999 to ₹14,999.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://asenra.in"),
-  title: "Asenra | Enterprise AI Consulting & Intelligent Business Systems",
-  description: "We help ambitious businesses transform operations through enterprise AI, intelligent automation, and modern digital infrastructure.",
+  metadataBase: new URL(site.url),
+  title: {
+    default: title,
+    template: "%s — Asenra",
+  },
+  description,
+  applicationName: "Asenra",
+  keywords: [
+    "website development India",
+    "web app development India",
+    "Astro website agency",
+    "Next.js Firebase web app",
+    "Cloudflare edge website",
+    "technical SEO GEO AEO",
+    "fast business website India",
+    "affordable website maintenance",
+  ],
+  authors: [{ name: "Asenra", url: site.url }],
+  creator: "Asenra",
   icons: {
     icon: "/favicon.png",
     shortcut: "/favicon.ico",
     apple: "/apple-touch-icon.png",
   },
-  authors: [{ name: "Asenra Enterprise AI Team" }],
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "Asenra | Enterprise AI Consulting & Intelligent Systems",
-    description: "We help ambitious businesses transform operations through enterprise AI, intelligent automation, and modern digital infrastructure.",
-    url: "https://asenra.in",
+    type: "website",
+    url: site.url,
     siteName: "Asenra",
     locale: "en_IN",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Asenra | Enterprise AI Consulting & Intelligent Business Systems",
-      }
-    ],
-    type: "website",
+    title,
+    description,
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: title }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Asenra | Enterprise AI Consulting & Intelligent Business Systems",
-    description: "We help ambitious businesses transform operations through enterprise AI, intelligent automation, and modern digital infrastructure.",
+    title,
+    description,
     images: ["/og-image.png"],
   },
-  alternates: {
-    canonical: "/",
-    languages: {
-      "en-IN": "https://asenra.in",
-    },
+  robots: {
+    index: true,
+    follow: true,
   },
+  formatDetection: {
+    telephone: false,
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0A0A0A",
+  colorScheme: "dark",
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${site.url}/#organization`,
+      name: "Asenra",
+      url: site.url,
+      logo: `${site.url}/logo.png`,
+      email: site.email,
+      telephone: site.phone,
+      sameAs: site.socials.map((social) => social.href),
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": `${site.url}/#service`,
+      name: "Asenra",
+      url: site.url,
+      image: `${site.url}/og-image.png`,
+      description,
+      email: site.email,
+      telephone: site.phone,
+      priceRange: "₹",
+      address: {
+        "@type": "PostalAddress",
+        addressRegion: "Maharashtra",
+        addressCountry: "IN",
+      },
+      areaServed: { "@type": "Country", name: "India" },
+      serviceType: [
+        "Single-page static websites",
+        "Multi-page business websites",
+        "Dynamic websites with admin dashboard",
+        "Custom web applications",
+        "SEO, GEO and AEO optimization",
+        "Website and web app maintenance",
+      ],
+      parentOrganization: { "@id": `${site.url}/#organization` },
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -55,74 +134,26 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark scroll-smooth">
+    <html
+      lang="en-IN"
+      className={`${instrumentSerif.variable} ${inter.variable} ${jetbrainsMono.variable}`}
+    >
       <head>
-        {/*
-          Motion serialises each reveal's `initial` state into the SSR markup,
-          so without hydration those elements would stay at opacity 0. This
-          restores them when scripting is unavailable.
-        */}
-        <noscript>
-          <style>{`[data-reveal]{opacity:1!important;transform:none!important}`}</style>
-        </noscript>
+        <link rel="preconnect" href="https://api.fontshare.com" crossOrigin="" />
+        <link rel="preconnect" href="https://cdn.fontshare.com" crossOrigin="" />
+        <link
+          rel="stylesheet"
+          href="https://api.fontshare.com/v2/css?f[]=satoshi@400,401,500,501,700,701&display=swap"
+        />
       </head>
-      <body className={`${inter.className} min-h-screen bg-black font-sans antialiased text-zinc-50 overflow-x-hidden`}>
+      <body className="min-h-screen bg-canvas font-sans text-ink antialiased overflow-x-hidden">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@graph": [
-                {
-                  "@type": "Organization",
-                  "@id": "https://asenra.in/#organization",
-                  "name": "Asenra",
-                  "url": "https://asenra.in",
-                  "logo": {
-                    "@type": "ImageObject",
-                    "url": "https://asenra.in/logo.png"
-                  },
-                  "description": "Enterprise AI Consulting, Intelligent Business Automation, and Modern Digital Infrastructure.",
-                  "foundingDate": "2024",
-                  "areaServed": "Global",
-                  "sameAs": socialProfiles
-                },
-                {
-                  "@type": "ProfessionalService",
-                  "name": "Asenra",
-                  "image": "https://asenra.in/og-image.png",
-                  "@id": "https://asenra.in/#service",
-                  "url": "https://asenra.in",
-                  "priceRange": "₹₹₹",
-                  "telephone": "+91-8956634577",
-                  "address": {
-                    "@type": "PostalAddress",
-                    "addressCountry": "IN",
-                    "addressRegion": "Maharashtra"
-                  },
-                  "areaServed": [
-                    { "@type": "Country", "name": "Global" }
-                  ],
-                  "serviceType": [
-                    "Enterprise AI Consulting",
-                    "Enterprise AI Implementation",
-                    "Business Process Automation",
-                    "Intelligent Software",
-                    "Premium Digital Experiences"
-                  ],
-                  "description": "We help ambitious businesses transform operations through enterprise AI, intelligent automation, and modern digital infrastructure.",
-                  "sameAs": socialProfiles
-                }
-              ]
-            })
+            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
           }}
         />
-        <AuthProvider>
-          <Navbar />
-          {children}
-          <PremiumFooter />
-          <CookieConsent />
-        </AuthProvider>
+        {children}
       </body>
     </html>
   );

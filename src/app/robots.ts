@@ -11,7 +11,7 @@ export default function robots(): MetadataRoute.Robots {
        * real ones: staff tooling, the client portal, auth, the sales demo
        * generator, and the per-lead mock sites it produces.
        */
-      disallow: ["/admin", "/portal", "/auth", "/acquisition", "/demos"],
+      disallow: ["/admin", "/portal", "/auth", "/acquisition", "/demo", "/demos", "/api"],
     },
     sitemap: "https://asenra.in/sitemap.xml",
   };

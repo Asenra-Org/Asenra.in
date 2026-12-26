@@ -1,17 +1,11 @@
-import { Metadata } from "next";
+import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Terms of Service | Asenra Labs",
-  description: "Read the Asenra Terms of Service. Protocol and agreement for using our elite engineering systems and services.",
-  alternates: {
-    canonical: "/terms",
-  },
+  title: "Terms of Service",
+  description: "The terms that govern your use of asenra.in and Asenra's services.",
+  alternates: { canonical: "/terms" },
 };
 
-export default function TermsLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  return <>{children}</>;
+export default function TermsLayout({ children }: { children: React.ReactNode }) {
+  return children;
 }

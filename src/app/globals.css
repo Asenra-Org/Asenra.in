@@ -1,287 +1,165 @@
 @import "tailwindcss";
 @import "tw-animate-css";
-@import "shadcn/tailwind.css";
 
-@custom-variant dark (&:is(.dark *));
+/* -------------------------------------------------------------------
+   ASENRA — dark studio system (limitless.framer.photos match)
+   Canvas #0A0A0A · Surface #0D0D0D · Ink #FBFAFC · Muted #999999
+   Accent #E5481B · Live #1AFF75
+   Satoshi is loaded from Fontshare in layout.tsx; Instrument Serif,
+   Inter and JetBrains Mono come from next/font.
+---------------------------------------------------------------------- */
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-sans);
-  --font-mono: var(--font-geist-mono);
-  --font-heading: var(--font-sans);
-  --color-sidebar-ring: var(--sidebar-ring);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar: var(--sidebar);
-  --color-chart-5: var(--chart-5);
-  --color-chart-4: var(--chart-4);
-  --color-chart-3: var(--chart-3);
-  --color-chart-2: var(--chart-2);
-  --color-chart-1: var(--chart-1);
-  --color-ring: var(--ring);
-  --color-input: var(--input);
-  --color-border: var(--border);
-  --color-destructive: var(--destructive);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-accent: var(--accent);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-muted: var(--muted);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-secondary: var(--secondary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-primary: var(--primary);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-popover: var(--popover);
-  --color-card-foreground: var(--card-foreground);
-  --color-card: var(--card);
-  --radius-sm: calc(var(--radius) * 0.6);
-  --radius-md: calc(var(--radius) * 0.8);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) * 1.4);
-  --radius-2xl: calc(var(--radius) * 1.8);
-  --radius-3xl: calc(var(--radius) * 2.2);
-  --radius-4xl: calc(var(--radius) * 2.6);
-}
+@theme {
+  --font-sans: "Satoshi", var(--font-inter-face), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: var(--font-instrument), "Times New Roman", serif;
+  --font-inter: var(--font-inter-face), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono-face), ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
 
-:root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
-}
+  --color-canvas: #0a0a0a;
+  --color-surface: #0d0d0d;
+  --color-ink: #fbfafc;
+  --color-ink-soft: #fcfcfa;
+  --color-muted: #999999;
+  --color-line: rgba(255, 255, 255, 0.1);
+  --color-accent: #e5481b;
+  --color-live: #1aff75;
 
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  --tracking-display: -0.05em;
+  --tracking-body: -0.02em;
+
+  --animate-marquee: marquee var(--marquee-duration, 40s) linear infinite;
+  --animate-marquee-reverse: marquee var(--marquee-duration, 40s) linear infinite reverse;
+  --animate-drift: drift 18s ease-in-out infinite alternate;
+
+  @keyframes marquee {
+    from {
+      transform: translate3d(0, 0, 0);
+    }
+    to {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
+  @keyframes drift {
+    from {
+      transform: scale(1.02) translate3d(0, 0, 0);
+    }
+    to {
+      transform: scale(1.1) translate3d(-1.5%, -1%, 0);
+    }
+  }
 }
 
 @layer base {
-  * {
-    @apply border-border outline-ring/50;
-  }
-  body {
-    @apply bg-background text-foreground;
-  }
   html {
-    @apply font-sans;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    color-scheme: dark;
+  }
+
+  body {
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-weight: 500;
+    letter-spacing: var(--tracking-body);
+    line-height: 1.5;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+
+  [id] {
+    scroll-margin-top: 6.5rem;
   }
 }
 
-/* -------------------------------------------------------------------
-   ASENRA CINEMATIC DESIGN SYSTEM (Globalized)
----------------------------------------------------------------------- */
+@layer components {
+  /* Mixed-type display: Satoshi 500 at -0.05em, emphasis in Instrument Serif italic. */
+  .display {
+    font-family: var(--font-sans);
+    font-weight: 500;
+    letter-spacing: var(--tracking-display);
+    line-height: 1.05;
+    text-align: center;
+    color: var(--color-ink);
+  }
 
-:root {
-  --asenra-red: #EE0000;
-  --asenra-red-light: #FF3333;
-  --asenra-red-dark: #990000;
-  --asenra-red-glow: rgba(238, 0, 0, 0.4);
-}
+  .serif {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    letter-spacing: 0em;
+  }
 
-.text-glossy-red {
-  background: linear-gradient(180deg, #FF5555 0%, #EE0000 50%, #990000 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  filter: drop-shadow(0 4px 10px var(--asenra-red-glow));
-}
+  .glass {
+    background: rgba(13, 13, 13, 0.5);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+  }
 
-.bg-grid-theme {
-  background-size: 60px 60px;
-  background-image: 
-      linear-gradient(to right, color-mix(in srgb, var(--color-foreground) 5%, transparent) 1px, transparent 1px),
-      linear-gradient(to bottom, color-mix(in srgb, var(--color-foreground) 5%, transparent) 1px, transparent 1px);
-  mask-image: radial-gradient(ellipse at center, black 0%, transparent 70%);
-  -webkit-mask-image: radial-gradient(ellipse at center, black 0%, transparent 70%);
-  will-change: transform, opacity;
-  backface-visibility: hidden;
-}
+  .cta-primary {
+    background: var(--color-accent);
+    color: #ffffff;
+    box-shadow:
+      0 4px 10px -2px rgba(0, 0, 0, 0.05),
+      0 2px 2px -1px rgba(0, 0, 0, 0.1),
+      0 0 0 1px rgba(229, 72, 27, 0.18);
+  }
 
-.text-silver-matte {
-  background: linear-gradient(180deg, #FFFFFF 0%, #A1A1AA 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-@media (min-width: 768px) {
-  .text-silver-matte {
-    transform: translateZ(0);
-    will-change: transform, opacity;
-    filter: 
-        drop-shadow(0px 10px 20px rgba(255,255,255,0.15)) 
-        drop-shadow(0px 2px 4px rgba(255,255,255,0.1));
+  /* Shifts the obsidian + violet video loops to Signal Vermilion; blacks stay black. */
+  .video-tint {
+    filter: hue-rotate(128deg) saturate(1.15);
+  }
+
+  .cta-glass {
+    background: rgba(13, 13, 13, 0.5);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    color: var(--color-ink);
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08);
+  }
+
+  .gradient-panel {
+    background: linear-gradient(180deg, #0d0d0d 0%, #0a0a0a 100%);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  /* Horizontal fade on marquee tracks. */
+  .edge-fade {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+  }
+
+  .marquee-row:hover .marquee-track {
+    animation-play-state: paused;
   }
 }
 
-.premium-depth-card {
-  background: linear-gradient(145deg, #1A1A1A 0%, #000000 100%);
-  box-shadow: 
-      0 40px 100px -20px rgba(0, 0, 0, 0.9),
-      0 20px 40px -20px rgba(0, 0, 0, 0.8),
-      inset 0 1px 2px rgba(255, 255, 255, 0.2),
-      inset 0 -2px 4px rgba(0, 0, 0, 0.8);
-  border: 1px solid rgba(255, 255, 255, 0.04);
-  position: relative;
-  will-change: transform;
-  backface-visibility: hidden;
+/* Lenis smooth scroll (SmoothScroll.tsx) owns scrolling; no native smooth. */
+html.lenis,
+html.lenis body {
+  height: auto;
 }
 
-.card-sheen {
-  position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 50;
-  background: radial-gradient(800px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(255,255,255,0.06) 0%, transparent 40%);
-  mix-blend-mode: screen; transition: opacity 0.3s ease;
-  will-change: background;
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
 }
 
-.btn-modern-light, .btn-modern-dark {
-  transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
-  will-change: transform, box-shadow;
-}
-.btn-modern-light {
-  background: linear-gradient(180deg, #FFFFFF 0%, #F1F5F9 100%);
-  color: #0F172A !important;
-  box-shadow: 0 0 0 1px rgba(0,0,0,0.05), 0 2px 4px rgba(0,0,0,0.1), 0 12px 24px -4px rgba(0,0,0,0.3), inset 0 1px 1px rgba(255,255,255,1), inset 0 -3px 6px rgba(0,0,0,0.06);
-}
-.btn-modern-dark {
-  background: linear-gradient(180deg, #27272A 0%, #18181B 100%);
-  color: #FFFFFF !important;
-  box-shadow: 0 0 0 1px rgba(255,255,255,0.1), 0 2px 4px rgba(0,0,0,0.6), 0 12px 24px -4px rgba(0,0,0,0.9), inset 0 1px 1px rgba(255,255,255,0.15), inset 0 -3px 6px rgba(0,0,0,0.8);
-}
-.btn-modern-dark:hover {
-  transform: translateY(-3px);
-  background: linear-gradient(180deg, #3F3F46 0%, #27272A 100%);
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
 }
 
-/* Button sheen reflection sweep on hover */
-.btn-shine-effect {
-  position: relative;
+.lenis.lenis-stopped {
   overflow: hidden;
 }
 
-.btn-shine-effect::after {
-  content: '';
-  position: absolute;
-  top: -50%;
-  left: -60%;
-  width: 30%;
-  height: 200%;
-  background: rgba(255, 255, 255, 0.25);
-  transform: rotate(30deg);
-  transition: all 0.5s;
-  pointer-events: none;
-}
-
-.btn-shine-effect:hover::after {
-  left: 140%;
-  transition: all 0.7s ease-in-out;
-}
-
-/* -------------------------------------------------------------------
-   ENTERPRISE PREMIUM FOUNDATIONS
-   Tokens and guards for the refactored marketing surface.
----------------------------------------------------------------------- */
-
-:root {
-  /* Hairline borders. One value, so every 1px edge on the site matches. */
-  --edge: rgba(255, 255, 255, 0.08);
-  --edge-strong: rgba(255, 255, 255, 0.16);
-
-  /* Grid backdrop geometry. */
-  --grid-size: 72px;
-  --grid-line: rgba(255, 255, 255, 0.055);
-
-  /* Monochrome grain, inlined so it costs no request. */
-  --grain: url('data:image/svg+xml;utf8,<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(%23n)"/></svg>');
-}
-
-/*
- * A precise technical grid, radially masked so it fades out rather than
- * meeting the viewport edge. Distinct from the legacy `.bg-grid-theme`,
- * which 10 other files depend on and which is deliberately left alone.
- */
-.grid-backdrop {
-  background-image:
-    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
-  background-size: var(--grid-size) var(--grid-size);
-  mask-image: radial-gradient(ellipse 80% 60% at 50% 40%, #000 0%, transparent 100%);
-  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 40%, #000 0%, transparent 100%);
-}
-
-.grain-overlay {
-  background-image: var(--grain);
-  mix-blend-mode: overlay;
-}
-
-/*
- * Global reduced-motion guard.
- *
- * Nothing in this codebase honoured `prefers-reduced-motion` before. This
- * neutralises CSS animation and transition wholesale; JS-driven motion opts
- * out separately via `useReducedMotion()` in each client leaf.
- */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -289,54 +167,5 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
   }
-
-  html {
-    scroll-behavior: auto !important;
-  }
-}
-
-/* -------------------------------------------------------------------
-   HERO MESH
-   A slow monochrome drift behind the headline. Pure CSS on purpose:
-   it needs no state and no pointer input, so it costs zero JavaScript
-   and the global reduced-motion guard above already stills it.
----------------------------------------------------------------------- */
-
-.mesh-layer {
-  position: absolute;
-  border-radius: 9999px;
-  filter: blur(90px);
-  will-change: transform;
-  backface-visibility: hidden;
-}
-
-@keyframes mesh-drift-a {
-  0%   { transform: translate3d(-6%, -4%, 0) scale(1); }
-  100% { transform: translate3d(8%, 6%, 0) scale(1.15); }
-}
-
-@keyframes mesh-drift-b {
-  0%   { transform: translate3d(5%, 6%, 0) scale(1.1); }
-  100% { transform: translate3d(-7%, -5%, 0) scale(0.95); }
-}
-
-@keyframes mesh-drift-c {
-  0%   { transform: translate3d(0, 4%, 0) scale(0.95); }
-  100% { transform: translate3d(4%, -6%, 0) scale(1.2); }
-}
-
-.mesh-a { animation: mesh-drift-a 34s ease-in-out infinite alternate; }
-.mesh-b { animation: mesh-drift-b 46s ease-in-out infinite alternate; }
-.mesh-c { animation: mesh-drift-c 58s ease-in-out infinite alternate; }
-
-/*
- * The lattice canvas is masked so it dissolves toward the edges and never
- * competes with the headline sitting on the left of the fold.
- */
-.hero-canvas {
-  mask-image: radial-gradient(ellipse 85% 75% at 62% 45%, #000 10%, transparent 78%);
-  -webkit-mask-image: radial-gradient(ellipse 85% 75% at 62% 45%, #000 10%, transparent 78%);
-  opacity: 0.75;
 }
