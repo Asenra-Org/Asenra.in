@@ -7,6 +7,7 @@ import { Pricing } from "@/components/site/Pricing";
 import { Faq, type FaqItem } from "@/components/site/Faq";
 import { ProjectEnquiry } from "@/components/site/ProjectEnquiry";
 import { SmoothScroll } from "@/components/site/SmoothScroll";
+import { WelcomeIntro } from "@/components/site/WelcomeIntro";
 import { HeroParallax, Reveal, ShowcaseCard } from "@/components/site/Motion";
 import {
   AsenraSerif,
@@ -139,6 +140,7 @@ export default function HomePage() {
           __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c"),
         }}
       />
+      <WelcomeIntro />
       <SiteHeader />
 
       <SmoothScroll>
