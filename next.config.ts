@@ -28,7 +28,15 @@ const retiredRoutes: { source: string; destination: string }[] = [
 
 const nextConfig: NextConfig = {
   async redirects() {
-    return retiredRoutes.map((route) => ({ ...route, permanent: true }));
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.asenra.in" }],
+        destination: "https://asenra.in/:path*",
+        permanent: true,
+      },
+      ...retiredRoutes.map((route) => ({ ...route, permanent: true })),
+    ];
   },
 };
 

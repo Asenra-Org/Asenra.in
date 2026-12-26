@@ -90,6 +90,14 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": `${site.url}/#website`,
+      name: "Asenra",
+      alternateName: ["Asenra.in", "Asenra Studio"],
+      url: site.url,
+      publisher: { "@id": `${site.url}/#organization` },
+    },
+    {
       "@type": "Organization",
       "@id": `${site.url}/#organization`,
       name: "Asenra",
