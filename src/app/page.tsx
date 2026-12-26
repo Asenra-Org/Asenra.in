@@ -2,6 +2,7 @@ import Image from "next/image";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { LogoMarquee } from "@/components/site/LogoMarquee";
+import { ClientBrands } from "@/components/site/ClientBrands";
 import { WorkGrid } from "@/components/site/WorkGrid";
 import { Pricing } from "@/components/site/Pricing";
 import { Faq, type FaqItem } from "@/components/site/Faq";
@@ -204,6 +205,7 @@ export default function HomePage() {
             </section>
 
             <LogoMarquee />
+            <ClientBrands />
 
             {/* Spotlight */}
             <section aria-label="Engineering standard" className="px-5 pt-[100px] md:pt-[120px]">

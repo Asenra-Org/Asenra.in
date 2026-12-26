@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Instrument_Serif, Inter, JetBrains_Mono } from "next/font/google";
+import { Bodoni_Moda, Instrument_Serif, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { site } from "@/components/site/site";
 
@@ -14,6 +14,13 @@ const instrumentSerif = Instrument_Serif({
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter-face",
+  display: "swap",
+});
+
+const bodoniModa = Bodoni_Moda({
+  subsets: ["latin"],
+  weight: "500",
+  variable: "--font-skynt",
   display: "swap",
 });
 
@@ -144,7 +151,7 @@ export default function RootLayout({
   return (
     <html
       lang="en-IN"
-      className={`${instrumentSerif.variable} ${inter.variable} ${jetbrainsMono.variable}`}
+      className={`${instrumentSerif.variable} ${inter.variable} ${jetbrainsMono.variable} ${bodoniModa.variable}`}
     >
       <head>
         <link rel="preconnect" href="https://api.fontshare.com" crossOrigin="" />
